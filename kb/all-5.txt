@@ -123,112 +123,111 @@ FY2025/26 (May–Apr): 34,259.92 t (PA Report 1/2026 Table 20 (May 2025–Apr 20
 Full pack incl. block detail: https://umb-paras.netlify.app/kb/tanjung-nipis.txt
 PARAS ESTATE REPORT PACK — Tanjung Nipis Estate
 Company: Meridian Plantations Sdn Bhd · Group: United Malacca
-Latest reports: Planting Advisory Report 01/2026 (visit 2026-04-27); Agronomy Report 2/2026 (visit 2026-10-20)
+Latest reports: Planting Advisory Report 2/2026 (visit 2026-10-13); Agronomy Report 2/2026 (visit 2026-10-20)
 Dashboard: https://umb-paras.netlify.app/estate.html?e=tanjung-nipis
 Full reports (Google Drive): https://drive.google.com/drive/folders/1UjcnPtRLeqON8WxhIHr6FXRIzSeNCW1S
 Compiled by PARAS Sdn Bhd from its Planting Advisory (PA) and Agronomy reports. Figures as reported.
 
 REPORT EXTRACTS
-TANJUNG NIPIS ESTATE (TNE), Meridian Plantations Sdn Bhd, United Malacca Berhad (UMB) group. The estate has a Main Division and the Sg. Kaindangan Estate, also called the Tobe Division, acquired after long neglect and rehabilitated. Financial year runs May to April (FY2026/27 = May 2026 to April 2027). Fact pack from PA Report 01/2026 (Planting Advisor En. Adnan Bin Mustafa; visit 27-28 April 2026; review period May 2025 to April 2026, 12 months, FY2025/26) and Agronomy Advisory Report 2/2026 (Junior Agronomist Mr Alison Bin Janari, Senior Agronomist Mr Chong Kuan Ming; visit 20 October 2026; previous Agro visit 25 May 2026 = Agro 1/2026; manuring programme FY2027/28). Senior Manager Mr Phor Kok Beng. Estate Manager Mr Mark Mathew per PA (Agro: Mr Mark Anderson). FFB goes to Paitan Palm Oil Mill.
+TANJUNG NIPIS ESTATE (TNE), Meridian Plantations Sdn Bhd, United Malacca Berhad (UMB). Main Division plus the Sg. Kaindangan Estate Division (Tobe Division), acquired after long neglect and rehabilitated. Financial year May to April (FY2026/27 = May 2026 to Apr 2027). Sources: Planting Advisory Report 2/2026 (PA, En. Adnan Bin Mustafa; visit 13-14 Oct 2026; review May to Aug 2026, 4 months; previous PA visit 27-28 Apr 2026 = PA 01/2026, FY2025/26) and Agronomy Report 2/2026 (Agro, Mr Alison Bin Janari and Mr Chong Kuan Ming; visit 20 Oct 2026; manuring programme FY2027/28). Senior Regional Manager Mr Phor Kok Beng; Estate Manager Mr Mark Mathew (Agro: Mr Mark Anderson). FFB goes to Paitan Palm Oil Mill.
 
-AREA (PA Table 1 and 2, April 2026, after a GIS census): estate title 1,492.34 ha. Planted 1,347.33 ha: mature 1,267.32 ha, immature 80.01 ha, replanting 0. Mature fields (ha, PA SPH): 2004A 162.96 (132), 2005A 35.63 (119), 2005B 158.28 (133), 2005C 115.54 (131), 2005D 202.38 (141), 2006A 70.99 (124), 2009A 21.38 (111), 2019A 80.94 (139), 2008A 59.33 (124), 2010A 136.10 (115), 2010B 73.12 (114), 2016A 150.67 (122). Immature: 2023A 63.46 ha (23A4 34.02, 23A5 29.44), 2024A 8.74, 2025A 7.81.
-Agro 2/2026 (as of September 2026): planted 1,347.34 ha (88% of gross 1,524.67 ha); mature 1,296.76 ha; immature 50.58 ha per text 2.1 (Table 1 prints 90.14, which does not add up). Agro says Block 2023A5 was declared young mature in May 2026 (29.44 ha), but its harvesting table is for 23A4 (Agro 1/2026 said 23A04 was moved to mature).
-Palm census Sep 2026 (Agro 2/2026 Table 3, GIS team, whole estate; previous to current palms and SPH): 04A 21,993 to 21,649, 135 to 133 (-2%); 05A 4,239 to 4,130, 119 to 116 (-3%); 05B 20,981 to 20,568, 133 to 130 (-2%); 05C 15,157 to 14,506, 131 to 126 (-4%); 05D 28,465 to 27,345, 141 to 135 (-4%); 06A 8,831 to 8,619, 124 to 121 (-2%); 08A 7,482, 126 (0%); 09A 2,372 to 2,413, 111 to 113 (2%); 10A 15,609, 115; 10B 8,590, 117; 16A 18,913, 126; 19A 11,269 to 11,376, 139 to 141 (1%); 23A 6,455 to 7,220, 102 to 114 (12%); 24A 1,082 to 940, 124 to 108 (-13%); 25A 984 to 1,156, 126 to 148 (17%); total 170,516 palms, 127 SPH (previous printed 170,356, 126). Falls in old Main Division fields from dead palms and thinning of close-planted steep areas. 24A and 25A census uncertain, to be verified. Thinning of tall, close-planted palms continues.
-Age profile (Agro 1/2026): 55% (745.78 ha) aged 20-25 years vs ideal 24%; 39% (521.54 ha) prime 8-19 years; 6% (79.97 ha) 0-3 years.
-Replanting (Agro 2/2026 Table 4, updated 10 June 2026): 2005 blocks 63 (27.4 ha, 129 SPH), 64 (27.2 ha, 149 SPH), 65 (54.2 ha, 145 SPH), total 108.7 ha, felling May 2027 (FY27/28), palm age 22, IOI seed. Yields FY22/23, FY23/24, FY24/25, FY25/26 (t/ha): 63 20.53, 16.30, 14.00, 16.31; 64 15.07, 13.48, 13.27, 17.02; 65 8.41, 11.88, 10.92, 14.67. Chosen for steep land and improper terracing; Agro agrees.
+AREA (PA Tables 1-2, Aug 2026): title 1,524.67 ha; planted 1,356.24 ha (up 8.91 ha from newly reclaimed land): mature 1,296.76 ha (up 29.44 ha: 2023A5 declared mature May 2026), immature 59.48 ha (2023A4 34.02, 2024A6 8.74, 2025A7 7.81, new 2026A8 8.91). Sub-blocks: 04A 48-51, 05A 52, 05B 53-56, 05C 57-60, 05D 63-68, 06A 76-79, 08A 82-83, 09A 80, 10A 84-88, 10B 89-91, 16A 92-99 (all Tobe from 08A on except 09A), 19A A1-A3.
+Agro 2/2026 (Sep 2026): planted 1,347.34 ha, mature 1,296.76, immature 50.58 (text; Table 1 prints 90.14). GIS palm census (Table 3), palms and SPH previous to current: SPH 04A 133, 05A 116, 05B 130, 05C 126, 05D 135, 06A 121, 08A 126, 09A 113, 10A 115, 10B 117, 16A 126, 19A 141, 23A 114 (was 102); 24A 1,082 to 940 palms, 124 to 108; 25A 984 to 1,156, 126 to 148 (24A, 25A uncertain, to verify); total 170,516 palms, 127 SPH. Falls from dead palms and thinning of close-planted steep areas.
+REPLANTING: PA 2.4 and 14.1: blocks 2005D-63, 64, 65 (printed 63, 63, 65), 108.72 ha, felling and chipping in the second half of FY2026/27, because of extremely steep hilly land and inadequate terraces. Agro Table 4: 63 (27.4 ha, 129 SPH), 64 (27.2, 149), 65 (54.2, 145), felling May 2027 (FY27/28), palm age 22; FY25/26 yields 16.31, 17.02, 14.67 t/ha.
 
-STAFF AND LABOUR (PA, April 2026): Estate Manager Mark Mathew; Assistant Managers Erikly Effyfian Meyrick (Sg Kaindangan/Tobe) and Alexander Gaya (Main Division). 130 workers vs 133 required (7 local, 115 Indonesian, 8 Filipino), 1 worker per 10 ha. Harvesters 80 vs 84 required, 1 per 16 ha, 3 gangs. Sprayers 9 (req 10), manuring 11 (req 10), FFB loaders 2 (req 4), security 5 (req 4). Manuring labour raised from 19 to 29. Agro 2/2026: Tobe short of harvesters and of weeding workers.
+STAFF AND LABOUR (PA s.3-4, Aug 2026): staff adequate: Manager Mark Mathew; Assistant Manager Alexander Gaya (Main Division, 3 field conductors); Cadet Assistant Manager Walter Joseph (Tobe, 1 conductor); Field Conductor Calixtus Xavier Dairis transferred from Paitan Estate Jul 2026. Workers 120 vs 133 required (10 fewer than Apr 2026), 1 per 11 ha, adequate. Harvesters 72 vs 84 (1 per 19 ha; should be 1 per 16 ha for steep land and manual cut-and-carry). Manuring 10 vs 10 (1 per 136 ha); sprayers 9 vs 10 (1 per 151 ha); loaders 2 vs 3; gate security 4 vs 3.
 
-CROP FY2025/26 (PA Table 19, May 2025 to April 2026, 12 months): estate 22,111.368 t vs budget 26,990 t (-18%), 1,308.31 ha, 16.90 t/ha vs 20.63 budget (PA prints -14%); last year 13,632.529 t, 826.72 ha, 16.49 t/ha (Main Division only). Main Division 16,526.865 t vs 16,831, 848.10 ha, 19.49 t/ha vs 19.85. Kaindangan (Tobe) 5,584.503 t vs 10,159 (-45%), 460.21 ha, 12.13 t/ha vs 22.07.
-Agro 1/2026 Table 15 (full year, t/ha FY24/25 to FY25/26): 04A 17.79 to 21.44; 05A 10.83 to 13.47; 05B 17.72 to 23.28; 05C 15.03 to 17.84; 05D 13.41 to 17.58; 06A 17.71 to 20.10; 08A 0 to 12.67; 09A 15.51 to 15.18; 10A 0 to 10.95; 10B 0 to 9.92; 16A 0 to 15.45; 19A 11.69 to 18.49; total 16.35 to 17.12.
+CROP (PA Table 22, FY2026/27 to Aug 2026, 4 months): FFB 5,448.26 t vs budget 7,751.00 t (30% below; annual budget 26,800 t); yield 4.20 t/ha vs 6.12 (annual 21.14). Text 8.1 and 14.12 print 5,558.26 t. Same period last year (May-Aug 2025) 7,304.18 t, 5.58 t/ha. Last year 12 months (FY2025/26) 22,111.37 t, 16.35 t/ha (PA 01/2026 printed 16.90 t/ha; Agro 1/2026 17.12). CPO 1,089.87 t vs 1,499.82 budget, OER 20.00% vs 19.35% (last year 18.14%); kernel 265.29 t, KER 4.87% vs 5.00%. No significant direct crop loss seen.
+FY2025/26 (PA 01/2026, May 2025-Apr 2026): 22,111.368 t vs 26,990 t budget; Main Division 16,526.865 t (19.49 t/ha), Sg Kaindangan 5,584.503 t (12.13 t/ha vs 22.07 budget). FY2024/25 13,632.529 t was the Main Division only.
+Agro 1/2026 Table 15: estate FY24/25 16.35, FY25/26 17.12 t/ha (block figures in each block's yield history).
+Agro 2/2026 Table 20, Period 5 (May-Sep 2026 vs May-Sep 2025, t/ha): 04A 7.71 vs 8.99 (-14%); 05A 4.62 vs 5.76 (-20%); 05B 6.79 vs 9.98 (-32%); 05C 5.87 vs 7.25 (-19%); 05D 5.19 vs 7.25 (-28%); 06A 6.31 vs 8.3 (-24%); 08A 5.12 vs 4.71 (+9%); 09A 7.16 vs 5.97 (+20%); 10A 4.42 vs 4.13 (+7%); 10B 4.07 vs 2.76 (+47%); 16A 4.32 vs 6.59 (-34%); 19A 9.08 vs 8.94 (+2%); 23A 1.94 vs 0; total 5.76 vs 7.04 (-18%). Agro: possible causes are long intervals (worst in Tobe), late fertiliser, incomplete weeding, access and earlier waterlogging; prioritise 16A, 05B, 05D, 06A.
 
-YIELD FY2026/27 TO DATE (Agro 2/2026 Table 20, Period 5 = May to September 2026 vs May to September 2025, t/ha): 04A 8.99 to 7.71 (-14%); 05A 5.76 to 4.62 (-20%); 05B 9.98 to 6.79 (-32%); 05C 7.25 to 5.87 (-19%); 05D 7.25 to 5.19 (-28%); 06A 8.3 to 6.31 (-24%); 08A 4.71 to 5.12 (9%); 09A 5.97 to 7.16 (20%); 10A 4.13 to 4.42 (7%); 10B 2.76 to 4.07 (47%); 16A 6.59 to 4.32 (-34%); 19A 8.94 to 9.08 (2%); 23A 0 to 1.94; total 7.04 to 5.76 (-18%). No tonnage printed. Agro: apart from seasonal trend, potential limiting factors are prolonged harvesting intervals especially in Tobe, deviations from the manuring programme and weeding delays, plus access constraints, rehabilitation and earlier waterlogging (potential, not established causes). Prioritise 16A, 05B, 05D and 06A with detailed field inspections; keep intervals within 15 days, apply fertiliser on time, finish weeding, improve access, correct leaf deficiencies. Earlier: May 2026 (Period 1) was 1.14 t/ha vs 1.40 (Agro 1/2026 Table 16).
+COST OF PRODUCTION (PA Table 23, May-Aug 2026, RM per tonne FFB, actual vs budget to date, annual budget): general charges 141.55 vs 116.34 (102.41); upkeep and cultivation 273.72 vs 127.35 (153.40); harvesting and collection 122.61 vs 101.14 (101.77); total RM537.88/t vs RM344.83/t (357.58), 55% over, mainly the crop 30% below budget, plus transport, collection and vehicle costs. PA 01/2026 full FY2025/26: RM375.83/t vs RM325.05.
+GENERAL CHARGES (PA Table 5, Appendix 1, 1,347.33 ha): RM771,171.97 = RM572.37/ha vs RM662.58/ha budget to date (14% below; annual RM1,933.85/ha): staff RM252,807.82 (187.64/ha), labour overhead RM151,239.00 (112.25/ha vs 228.82), other expenses RM367,125.15 (272.48/ha vs 246.15). Over budget: staff accommodation +88%, lines electricity and water +76%, general office +30%, non-capitalised assets +330%, security +16%, water/electricity RM147,292.42 (+21%), transport and travelling +55%, building maintenance +26%.
+UPKEEP AND CULTIVATION (PA Table 6, RM/ha on 1,296.76 ha, actual vs budget to date, annual): supervision 6.81 vs 11.96; weeding 149.75 vs 84.18 (261.45); manuring 501.51 vs 514.73 (1,739.45); composting 16.28 vs 33.68; pests and diseases 29.42 vs 19.73 (61.10); census 2.73 vs 1.59; drains 57.92 vs 5.33 (17.55); roads and bridges 297.07 vs 245.04 (752.85); soil/water conservation 24.50 vs 31.39 (112.12); boundaries 1.36 vs 4.61; supplying 5.97 vs 1.55; pruning 51.73 vs 43.37 (130.82); tools 4.60 vs 1.87; total RM1,150/ha vs RM999 (annual 3,244); RM1,491,301 actual. Roads budget printed RM31,546 does not match RM245.04/ha.
+HARVEST AND COLLECTION (PA Table 21, RM/t vs budget to date): supervision 5.14 vs 4.45 (+16%, mandore commission); harvesting own FFB 57.45 vs 58.99; infield loading 10.00 vs 5.30 (+89%, grabber breakdowns, manual and backhoe loading); internal transport 25.46 vs 8.76 (+191%, FFB tractor tyres and parts); ramp 0.07; tools 2.44 vs 2.06; external transport 22.06 vs 21.28; total 122.62 vs 100.84 (+21%).
 
-COST OF PRODUCTION (PA Table 20, FY2025/26, RM per tonne FFB on 22,111 t actual, 26,990 t budget): general charges RM2,102,569 = RM95.09/t (budget 78.75); upkeep and cultivation RM3,496,857 = 158.15 (budget 140.73); harvesting and collection RM2,710,651 = 122.59 (budget 105.57); total RM8,310,077 = RM375.83/t vs RM325.05/t budget, 16% over, mainly from the 18% crop shortfall.
-GENERAL CHARGES (PA Table 5, Appendix 1, 1,374.51 ha): RM2,237,941 = RM1,628/ha vs RM1,613/ha budget. Overspends: staff accommodation +46%; lines electricity and water +75%; non-capitalised fixed assets +950%; quit rent +11%; computer maintenance +21%; entertainment +98%; security +15% (extra Tobe watchman and gate); transport and travelling +52%; other building maintenance +148%. Depreciation RM959,870 and amortisation RM420,417 excluded.
-UPKEEP AND CULTIVATION (PA Table 6, RM/ha actual vs budget): supervision 30 vs 35; weeding 268 vs 231; manuring 1,148 vs 1,588; composting 43 vs 0; pests and diseases 45 vs 35; census 3 vs 9; drains 76 vs 20 (+280%); roads and bridges 873 vs 759; soil/water conservation 13 vs 53; pruning 255 vs 149 (+71%, corrective pruning in Sg Kaindangan); tools 5 vs 4; total RM2,759/ha vs RM2,883.
-HARVEST AND COLLECTION (PA Table 18): RM122.59/t vs 105.57: harvesting 65.43, internal transport 20.34 vs 15.00, infield loading 7.77 (unbudgeted), despatch/selling 21.81 vs 20.63.
+HARVESTING. PA s.7: three teams (1 Tobe, 2 Main); manual cutter and carrier with wheelbarrows; farm tractor with grabber for platform loading into bins; lorry bins to Paitan mill outsourced at RM24.00-27.00/t; outsource platform loading and internal transport to the same contractor. Aug 2026 intervals 8 to 13 days, 2.0 to 3.0 rounds; 9 to 12 rounds to date (Table 19 average 2.5 and 9.8; 19A and 63 12 rounds; 94 and 99 7). Output 0.60-1.26 t/man-day (Table 20 0.57 in 64 to 1.40 in 90 and 93), rates RM41-61/t, earnings RM28.06 (block 80) to RM63.00 a day, below the RM65.38 minimum wage. Recommend pikul, wheelbarrows and mechanisation, teams of 5-8 harvesters on gotong-royong, EV mini crawler or EC tricycle. Shortfall not yet hurting intervals (low crop).
+Agro 2/2026: Main Division intervals May-Oct 2026 mostly within 15 days (Table 8), slight extension in Oct from weather, 05A and 05C up to 15-17 days; crop recovery acceptable, block 52 platforms 98-100% ripe. Tobe (Table 12): above 15 days in May-Jun (up to 20), 10-13 days Jul-Aug, 14-20 in Sep (10A 14-19, 10B 15-18, 16A 16-20, 08A 16); block 93 platforms up to 4% unripe. 19A 9-13 days. 23A4 9-11 days Jun-Sep.
 
-MANURING. PA (FY2025/26 to April 2026): 1,097.72 of 1,441.17 t (76%); second half only 224.43 of 538.53 t (42%); heavy rain Jan-Mar 2026 and few workers; output 2.59 ha/man-day; PA suggests wheelbarrows, small vehicles, mechanisation, no manuring Nov-Dec. Agro 1/2026: FY2025/26 completed in May 2026.
-Agro 2/2026 Table 5, FY2026/27 to September 2026 (first-half programme / applied t): Mix A 231.39 / 198.6 (86%); Mix B 275.04 / 183.85 (67%); NK 1 199.32 / 96.35 (48%); AS 30.17 / 30.2 (100%); BRP 89.99 / 58.95 (66%); CPD 28.92 / 13.8 (53%); Aruma 0.13 / 0.14 (108%); total 854.96 / 581.89 t = 68%, behind schedule, due to fertiliser delivery problems. All 854.97 t delivered. (Agro 1/2026 printed a first-half programme of 1,200.27 t.) Pending at September 2026 (Table 6): August programme Mix B in A01-A03 and A80, CPD in A5 and 23A4; September programme Mix B in 82-91, NK 1 in 53, 57-60, 66-68, BRP in 93-99. Delays under two months, manageable, but finish the August round promptly. Keep fertiliser away from terrace lips on hills. Stores acceptable; Tobe store housekeeping must improve; Mix A stored over three months at Tobe has caked. Old stock to use first (Table 7): Main store Mix A 4 bags, Mix C 27 bags, BRP 1 bag for block 80; Tobe store Mix A 251 bags for 84 and 85 at 2.00 kg/palm, Mix C 27 bags for A5.
-FERTILISER PROGRAMMES. FY2026/27 (Agro 1/2026 Appendix 1, unchanged): 2004A-2005D Mix A 2.0-2.2 kg (Jun, Dec), NK 1 2.0 (Sep), Mix A 2.0 (Mar), BRP 0.75 in some blocks (Jul); 2006A Mix A/NK 1 2.0 in May, Aug, Nov, Feb; 2019A and 2016 Mix B 2.2 four times plus AS 1.0 and BRP 1.0; 2008-2010 Mix B 2.0-2.2 four times plus BRP 0.75-1.0; 23A CPD 1.5, BRP 1.0, Mix B 1.5; 24A, 25A CPD 0.8-1.5 with BRP.
-FY2027/28 (Agro 2/2026 Appendix 1, grams per palm): Main Division mature (48-60, 66-68, 76-79) NK 1 2,000 in Jun 2027, Sep 2027, Dec 2027, Mar 2028, plus RP 1,500 in Aug 2027 in 49, 50, 51, 52, 55, 57, 60, 67. 19A Mix B 2,200 in May, Aug, Nov 2027 and Feb 2028, AS 1,000 in Jun, RP 1,750 (A1, A3) or 2,000 (A2) in Sep. 24A (A06) CPD 1,200 May and Jul, RP 2,000 Aug, CPD 1,500 Nov and Feb. 25A (A07) CPD 1,000 May and Jul, RP 1,750 Aug, CPD 1,200 Nov and Feb. Block 80 (09A) Mix B 8.00* kg in May 2027 (sub-soil application proposed because the block floods) and RP 1,500 Jul. 08A (82, 83) NK 1 2,000 Jun and Nov, RP 1,500 Jul, Mix B 2,000 Sep and Feb; 10A/10B (84-91) the same at 2,200. 16A (92-99) Mix B 2,200 Jun, Sep, Nov, Feb, RP 1,500 Jul. 23A (A4, A5) Mix B 1,500 May, Aug, Nov, Feb, RP 2,000 Jun. Replanting 63-65 (2027A): CRF 600 g and RP 500 g in hole. Grades: Mix A 9.45:0:24:4; NK 1 10.5:0:30; Mix B 9.45:0:24:3.7:0.48; RP 30%; CPD 14:13:9:2.5.
+MANURING. PA (to Aug 2026): Main Division Table 11: Jun Mix A 197.15 of 231.4 t, Jun Mix B 30.72, Jul BRP 20.51, Jul AS 11.27, Jul Auruma 0.13 completed; Aug NK 1 199.32 t in progress; Aug Mix B 29.53 not started; 259.78 of 522.88 t = 50%; year programme 990.66 t. Tobe Table 12: May Mix B 41.6, Jun Mix B 68.21, Jun AS 18.9, Jul BRP 29.81 = 158.52 t, 100%; year 613.82 t. Progress close to schedule; August programme completed during the visit. Buckets used on steep land; wheelbarrows where practical; mini crawler recommended. Cost RM501.51/ha, 3% below budget.
+Agro 2/2026 Table 5 (FY2026/27 to Sep 2026, programme / applied t): Mix A 231.39 / 198.6 (86%); Mix B 275.04 / 183.85 (67%); NK 1 199.32 / 96.35 (48%); AS 30.17 / 30.2; BRP 89.99 / 58.95 (66%); CPD 28.92 / 13.8 (53%); Aruma 0.13 / 0.14; total 854.96 / 581.89 t = 68%, behind schedule from fertiliser delivery problems. Pending (Table 6): Aug Mix B A01-A03, A80, CPD A5 and 23A4; Sep Mix B 82-91, NK 1 53, 57-60, 66-68, BRP 93-99. 14% of Mix A went to areas earlier programmed for replanting. Keep fertiliser away from terrace lips. Use old and caked stock first (Tobe Mix A 251 bags for 84, 85).
+FERTILISER PROGRAMME FY2027/28 (Agro 2/2026 Appendix 1, g/palm): Main Division mature (48-60, 66-68, 76-79) NK 1 2,000 in Jun, Sep, Dec 2027 and Mar 2028, plus RP 1,500 in Aug 2027 in 49-52, 55, 57, 60, 67. 19A Mix B 2,200 May, Aug, Nov, Feb, AS 1,000 Jun, RP 1,750 (A1, A3) or 2,000 (A2) Sep. 24A and 25A CPD 1,000-1,500 four times plus RP 1,750-2,000 Aug. Block 80 Mix B 8.00* kg May 2027 (sub-soil, block floods), RP 1,500 Jul. 08A NK 1 2,000 Jun, Nov, RP 1,500 Jul, Mix B 2,000 Sep, Feb; 10A/10B same at 2,200. 16A Mix B 2,200 Jun, Sep, Nov, Feb, RP 1,500 Jul. 23A Mix B 1,500 May, Aug, Nov, Feb, RP 2,000 Jun. Replanting 63-65: CRF 600 g and RP 500 g in hole.
 
-HARVESTING. PA: manual cut and carry with wheelbarrows; mini crawler damaged; tractor grabber to bins; external transport outsourced at RM24-27/t; Feb 2026 intervals mostly 10-16 days, blocks 48-49 16-21; harvester rates RM41-61/t, output 0.44-4.09 t/man-day.
-Agro 2/2026 Main Division intervals FY2026/27 (Table 8, days, May to Oct 2026): 04A 11-12, 11-16, 10-14, 10-13, 12-16, 12-15; 05A 10-13, 12-13, 10-12, 11-13, 14, 15-17; 05B 10-12, 10-16, 11-13, 10-12, 13-16, 12-16; 05C 10-13, 11-14, 10-14, 10-12, 10-15, 15-17; 05D 10-14, 10-14, 10-12, 10-13, 12-15, 15-16; 06A 10-13, 12-15, 8-11, 10-12, 13-16, 15-16; 09A 9-13, 12-15, 10-11, 10-13, 14-16, 15-16. Mostly within the 15-day standard; slight delays in October from weather. Crop recovery acceptable, no missed bunches, loose fruit collection improved. Block 52 platforms 100%, 100% and 98% ripe (2% unripe).
-Tobe intervals (Table 12, May to Sep 2026): 08A 16-20, 12-18, 10-12, 13, 16; 10A 16-20, 12-19, 11-12, 11-12, 14-19; 10B 15-20, 13-19, 10-12, 11-13, 15-18; 16A 19-20, 12-19, 11-13, 12-13, 16-20. Above 15 days in May-June (up to 20), 10-13 in July-August, up again in September (19-20 days in 10A, 10B, 16A). Crop recovery acceptable; block 93 platforms 98%, 99%, 96% ripe (2%, 1%, 4% unripe); unripe bunches a concern, closer supervision needed. 19A (Table 16) 9-13 days, within standard; watch unripe bunches. 23A4 (Table 19) Jun 11, Jul 10-11, Aug 9-11, Sep 9 days.
+WEEDING. PA (FY2026/27 to Aug 2026, 3 rounds a year): circle and path 1,185.55 of 3,883.68 ha = 0.9 rounds (31%): Main Division 848.1 ha (33%, 1.0 round), Tobe 337.45 ha (25%); blocks 87, 94, 95, 98, 99 not yet sprayed; circles and terrace paths weed-free; CKS low-volume Inter Pump with Glyphosate, 4.50 ha/man-day, RM18.00/ha, RM81.00 a day. Selective inter-row 1,191.82 ha = 0.9 rounds (31%): Main 1.0 round; Tobe 343.72 ha (26%), 2.0 rounds in 82, 83, 85, 86, none yet in 87, 89, 90, 93-99 (bare inter-rows); mist blower Trichlopyr + Metsulfuron methyl; 3.0 ha/man-day at RM24.00/ha, RM72.00 a day, should be 4.5. Broadleaf weeds, Asystasia, VOP, Stenochlaena and sedges still dominate inter-rows. Six-round programme recommended (Table 10). Weeding cost RM149.75/ha, 57% of the year's RM261.45, high from herbicide prices.
+Agro 2/2026 (to Sep 2026): Main Division selective and circle 50% each (1 of 2 rounds due), started only Jul 2026; isolated Clidemia hirta, sedges, giant grass; soft grasses and Nephrolepis in 48, 49, 55, 56, 58; VOP programme not fully implemented. Tobe selective 48%, circle 19% (08A 96%/13%, 10A 53%/16%, 10B 40%/26%, 16A 28%/21%), short of workers and heavy rain; woody weeds and Clidemia on hilly inter-terraces. 19A round 1 done. 23A, 24A, 25A spraying outstanding; Giant Grass in 24A/25A.
 
-WEEDING. PA FY2025/26: circle and path 2,841.10 of 4,110.24 ha = 69% (2.1 of 3 rounds); inter-row selective 2,586.68 ha = 63% (1.9 rounds); inter-row 3.0 ha/man-day vs 4.5 target; Clidemia, Eupatorium, Hedyotis, Melastoma, Asystasia, VOP, Stenochlaena still dominant.
-Agro 2/2026 FY2026/27 to September 2026: Main Division (Table 11) blanket/selective 50% and circle 50% in every field, one round of two scheduled; programme only started July 2026 (carry-forward work, late fertiliser); quality acceptable; isolated Clidemia hirta, sedges, giant grass; soft grasses and Nephrolepis in 48, 49, 55, 56, 58; VOPs still a concern, VOP programme not fully implemented before. Weed condition (Oct 2026): circles Good except 66 and 67 Fair; inter-rows Good, with Good/Fair in 51, 53, 54, 57, 60 and Fair in 63. Tobe (Table 14) selective 48%, circle 19% (08A 96%/13%, 10A 53%/16%, 10B 40%/26%, 16A 28%/21%), short of workers and heavy rain; woody weeds and overgrown Clidemia hirta in hilly inter-terraces. 19A (Table 18) inter-row and circle round 1 100% in A1-A3; inter-rows have grasses, VOPs, broadleaf and woody weeds. 23A, 24A, 25A: circle and inter-row spraying outstanding; Giant Grass in 24A/25A inter-rows.
+PRUNING. PA: progressive, 4 payments a year. Main Division round 1 109,001 of 113,301 palms (96%; 65 only 76%), round 2 33,943 (30%); Tobe round 1 34,052 of 48,744 (69%; 93 not started, 91 1,711 of 2,464, 87 and 90 52%), round 2 14,082 (28%). Appearance satisfactory; stack fronds in patches within 4 palms on flat land. Cost RM51.73/ha, 40% of RM130.82. Agro 2/2026: Main Division 99% (05C 85%), Tobe 74%; over-pruning in 82 and 93.
 
-PRUNING. PA FY2025/26: 749,037 vs 650,264 palms (115%, 4.6 rounds), corrective pruning in Sg Kaindangan. Agro 2/2026 FY2026/27 to Sep 2026: Main Division (Table 10) 173,876 of 176,441 palms (99%): 04A 100%, 05A 98%, 05B 100%, 05C 85% (work done, payment pending), 05D 105%, 06A 99%, 09A 102%; two rounds done; quality acceptable; steep inaccessible areas with etiolated palms unpruned. Tobe (Table 13) 60,238 of 81,798 (74%): 08A 77%, 10A 68%, 10B 80%, 16A 76%; over-pruning in blocks 82 and 93; stacking improved. 23A: basal pruning needed around supply palms.
+PESTS AND DISEASES. PA: rat baiting 1 round on 1,308.31 ha with ARAKUS, 1 bait per palm, damage not significant; no bagworm; no Oryctes; one Ganoderma palm among 2004 and 2005 plantings, census done, results next visit; cost RM29.42/ha (48% of year budget). Agro: pests under control; minimal localised rat damage in Tobe and 19A; rhinoceros beetle damage in 24A/25A not fully recovered.
 
-LEAF ANALYSIS (Agro 2/2026 Tables 9, 15, 17; Oct 2026 visit; sampling date not printed): N and P need attention. N low (L) in 49 (2.35%), 50 (2.33), 51 (2.46), 59 (2.42), 67 (2.43) and 19A1 (2.43); most Tobe samples marginally low (2.51-2.57). P marginally low in many blocks (0.151-0.159%), high in 65, 66, 76, 97, 19A3. K 0.98-1.09% normal to high. Mg 0.30-0.40% high in all samples. Ca 0.43-0.56% marginally low to normal. B 14-17.7 ppm mostly high. Palm appearance generally acceptable; earlier deficient hilly areas greener; block 80 much improved. 19A A01/A02 suspected Mg deficiency (yellow-orange lower fronds) on sandy soil over hardpan; EFB and drainage started, A19-01 greener, A19-02 and A19-03 better after drainage. Tobe palms still thin-trunked after under two years of fertiliser; access and terraces being improved.
+LEAF ANALYSIS (Agro 2/2026, Oct 2026 visit; sampling date not printed; 38 of 41 sub-block results identical to Agro 2/2025, possibly reprinted): N low in 49 (2.35%), 50 (2.33), 51 (2.46), 59 (2.42), 67 (2.43), 19A1 (2.43); most Tobe marginally low (2.51-2.57). P marginally low in many blocks (0.151-0.159%). K 0.98-1.09% normal to high; Mg 0.30-0.40% high; Ca 0.43-0.56%; B 14-17.7 ppm mostly high. Block 80 much improved. 19A A01/A02 suspected Mg deficiency on sandy soil over hardpan; EFB and drainage started.
 
-PESTS (PA): rat baiting one round on 1,308.31 ha with STORM, programme complete; census every 3 months, bait above 10%; no bagworm treatment, watch for it; odd Ganoderma palms, no census. Agro 2/2026: pests under control; minimal localised rat damage in Tobe and 19A, regular census recommended; rhinoceros beetle-damaged palms in 24A/25A not fully recovered; flood-hit palms near block 48 to be supplied.
+ROADS, DRAINS, CONSERVATION, SECURITY, VEHICLES (PA s.6.5-6.8, 10). Grading 14 ft 1,014 of 1,770 chains (57%) at RM29.17/chain, 16 ft 1,122 of 1,500 (75%) at RM33.19/chain; red stone 984.60 of 3,225.77 t (31%) at RM69.74/t vs 57.46 (+21%, material, machine hire, diesel); excavator 264 hours at RM80. Main road fully surfaced; unsurfaced agricultural roads soggy and slippery, surface the busiest first. Roads RM297.07/ha, 39% of RM752.85. Drains: desilting 6,510.76 m (4x3x2 ft), 3,749.18 m (6x4x3), 3,128.96 m (8x6x4), focused on the Tobe immature low-lying area and 2019A; drains satisfactory, more needed in Tobe immature area; RM57.92/ha vs RM17.55 year budget. Soil conservation: EFB mulching in Tobe (make it systematic), soil mounding in low-lying 2019A; RM24.50/ha. Security: three divisions bordered by private and settlement plantations sharing roads; guards to watch for FFB theft; no harvested FFB at the boundary overnight. Vehicles: running costs over budget from repairs (e.g. Kubota M8540DT-2017 RM56.92/hr vs 14.02); sell or write off damaged vehicles, move unused ones to sister estates.
 
-ROADS, DRAINS, VEHICLES (PA): grading 873 of 5,927 chains (15%); gravelling 385 chains; roads RM873/ha vs 759; drains RM76/ha vs 20; farm tractors over 40% above budget; damaged mini crawlers to be written off. PA concluding: focus on inter-row weeds, worker productivity and mechanisation; consider a package harvesting contract starting with Tobe.
+IMMATURE AREAS (PA s.11-13). 2023A (Tobe): 2023A4 34.02 ha immature, 2023A5 29.44 ha mature by May 2026; rehabilitation completed (jungle trees and bushes excavated, terraces repaired and added); Lalang, bamboo grass, Giant Paspalum much reduced but follow-up spraying needed, then Garlon and Ally by CKS; drain desilted, build new drains where waterlogged; expedite supplying; GIS stand census; ablation not practical, do basal frond pruning and immature harvesting where ready. 2024A6 (8.74 ha, formerly part of 2024A-81, 17.37 ha): planting started Nov 2025, complete, palms 9 months; supply flood-killed palms near the river; Oryctes minimal, cypermethrin still needed; ablation from 16 months, 3 rounds at 2-month intervals; spray broadleaf with Trichlopyr and Ally 20DF; cost to maturity RM10,150.08/ha. 2025A7 (7.81 ha): planted Oct 2025, 10 months; resume cypermethrin; expedite supplying; cost to maturity RM9,718.76/ha (supplying RM1,375.21/ha to date, unbudgeted). 2026A8 8.91 ha new (reclaimed land).
 
-RAINFALL (Agro 1/2026, mm and wet days by FY): FY20/21 3,745/190; FY21/22 3,763.5/190; FY22/23 3,432.5/188; FY23/24 2,864/179; FY24/25 4,137/203; FY25/26 4,122/203 (Main Division; Jan 2026 780 mm, Feb 2026 870 mm); May 2026 168 mm/12 days. Agro 2/2026 prints no rainfall table; it blames weather for October 2026 interval delays and heavy rain for Tobe weeding delays.
+RAINFALL (Agro 1/2026): FY24/25 4,137 mm/203 days; FY25/26 4,122 mm/203 days. Neither 2/2026 report prints rainfall.
 
-IMMATURE AND YOUNG MATURE (Agro 2/2026): 24A and 25A (16.55 ha, next to blocks 48, 49, 66) growing satisfactorily; spraying outstanding; supplying needed. 23A: 29.44 ha declared mature May 2026, bunches not uniform, some small; immature part (23A-5 in Tobe) has rebuilt access and terraces but weeds and woody growth remain, growth below expectation, vacant points to supply, some sections still hard to reach.
+PA CONCLUSION (s.14): performance improving; focus on field ground condition, worker and harvester productivity, mechanised harvesting and manuring, and road and terrace access.
 
 TOP 5 YIELD-LIMITING FACTORS (ranked by likely cost in lost crop)
-1. Long Tobe harvesting intervals: Tobe intervals up to 20 days in May–Jun 2026 and 19–20 days in 10A, 10B, 16A in Sep 2026 (15-day standard); 16A yield -34% May–Sep 2026. Few harvesters, poor access. (Agro 2/2026 Tables 12, 20)
-2. Manuring behind programme: FY2026/27 manuring 68% (581.89 of 854.96 t) at Sep 2026; Aug–Sep Mix B, NK 1, BRP and CPD rounds still pending. FY2025/26 programme only finished in May 2026. (Agro 2/2026 Tables 5, 6 · Agro 1/2026)
-3. Weeding behind schedule: Main Division 50% (1 of 2 rounds) and Tobe circle 19%, selective 48% at Sep 2026; Main programme only started Jul 2026. VOPs, Clidemia and woody weeds remain. (Agro 2/2026 Tables 11, 14)
-4. Leaf nitrogen and phosphorus short: Leaf N low in 49, 50, 51, 59, 67 and 19A1 and mostly marginally low in Tobe; P marginally low in many blocks (Oct 2026 visit). Suspected Mg deficiency in 19A A01/A02. (Agro 2/2026 Tables 9, 15, 17)
-5. Old palms on steep land: 55% (745.78 ha) aged 20–25 years vs ideal 24%; steep, inaccessible areas with etiolated palms left unpruned; 108.7 ha (blocks 63–65) to be felled May 2027. (Agro 1/2026 · Agro 2/2026 Table 4)
+1. FY2026/27 manuring running late: 581.89 of 854.96 t applied (68%) to Sep 2026; NK 1 96.35 of 199.32 t (48%), Mix B 67%; Aug–Sep rounds pending (Agro). Main Division 50% to Aug 2026 (PA). (Agro 2/2026 Tables 5–6 · PA 2/2026 s.6.2)
+2. Long intervals and too few harvesters: Tobe intervals 14–20 days in Sep 2026 (10A, 10B, 16A up to 19–20); 05A and 05C up to 17 days in Oct 2026 (Agro). Harvesters 72 vs 84 required, Aug 2026 (PA). (Agro 2/2026 · PA 2/2026 s.4, 7)
+3. Weeding behind, broadleaf dominant: Circle and selective 0.9 of 3 rounds (31%) May–Aug 2026, broadleaf weeds, VOP, Stenochlaena dominate inter-rows (PA); Tobe circle 19%, selective 48% to Sep 2026 (Agro). (PA 2/2026 s.6.1 · Agro 2/2026 Table 14)
+4. Steep land, poor terraces and roads: Blocks 63–65 (108.72 ha) to be replanted for steep land and inadequate terraces; unsurfaced agricultural roads soggy and slippery (PA, Oct 2026). (PA 2/2026 s.2.4, 6.5)
+5. Low leaf nitrogen and phosphorus: Leaf N low in 49 (2.35%), 50 (2.33), 51, 59, 67 and 19A1; most Tobe marginally low; P marginally low in many blocks (0.151–0.159%) (Agro 2/2026, Oct 2026 visit; sampling date not printed, values match Agro 2/2025). (Agro 2/2026 Tables 9, 15, 17)
 
 TOP 5 PA ISSUES (main matters raised in the latest PA report)
-1. Crop 18% below budget: 22,111.368 t FFB vs 26,990 t budget, FY2025/26; Tobe (Sg Kaindangan) 5,584.503 t vs 10,159 t (-45%); Main Division 16,526.865 t vs 16,831 t (-2%). (PA 1/2026 Table 19)
-2. Cost per tonne 16% over budget: RM375.83/t vs RM325.05/t, FY2025/26, mainly from the low crop; harvesting and collection RM122.59/t vs RM105.57/t. (PA 1/2026 Tables 18, 20)
-3. Roads, pruning, drains overspent: Roads RM873/ha vs 759, pruning RM255/ha vs 149 (+71%, Tobe corrective pruning), drains RM76/ha vs 20 (+280%), FY2025/26; grading only 873 of 5,927 chains done. (PA 1/2026 Table 6, s.6)
-4. Manuring behind and slow: 1,097.72 of 1,441.17 t (76%) by Apr 2026 after heavy rain Jan–Mar 2026 and few workers; output only 2.59 ha/man-day. Bring bags closer to palms, consider mechanisation. (PA 1/2026 Table 10)
-5. Inter-row spraying slow: Inter-row 2,586.68 ha, 1.9 of 3 rounds (63%), FY2025/26; sprayers do 3.0 ha/man-day vs 4.5 target. Clidemia, Asystasia, VOP, Stenochlaena still dominant. (PA 1/2026 Tables 8, 9)
+1. Crop 30% below budget: 5,448.26 t vs 7,751 t budget, May–Aug 2026; 4.20 vs 6.12 t/ha budget and 5.58 t/ha in May–Aug 2025. (PA 2/2026 s.8)
+2. Cost per tonne 55% over budget: RM537.88/t FFB vs RM344.83 budget, May–Aug 2026, mainly the low crop; upkeep RM273.72/t vs 127.35, general charges RM141.55 vs 116.34. (PA 2/2026 s.9)
+3. Low harvester productivity: 72 harvesters vs 84 needed; 0.60–1.26 t/man-day and earnings RM28.06–63.00 vs RM65.38 minimum wage, to Aug 2026; mechanise with mini crawler or EC tricycle. (PA 2/2026 s.4, 7)
+4. Collection and transport costs high: Internal transport RM25.46/t vs 8.76 (+191%, tractor repairs); infield loading RM10.00 vs 5.30 (+89%, grabber breakdowns), May–Aug 2026; outsource both. (PA 2/2026 s.7.12–7.13, 10)
+5. Inter-row weeds and slow sprayers: Selective 0.9 of 3 rounds to Aug 2026; sprayers 3.0 ha/man-day vs 4.5; weeding RM149.75/ha, 57% of the RM261.45 year budget. (PA 2/2026 s.6.1)
 
-OPERATING COST PER TONNE FFB (RM/t), May 2025–Apr 2026 (FY2025/26, 12 months), from PA Report 1/2026, Tables 5, 6, 18, 20 and Appendix 1 (sections 5, 6, 7, 9) (actual / budget; * = worked out from report RM amounts / FFB tonnes)
-Harvest & collection: 122.59 / 105.57
-  - FFB supervision: 5.38 / 5.25
-  - Harvesting own FFB: 65.43 / 63.98
-  - Loose fruit collection: 0.05 / 0.00
-  - Infield loading: 7.77 / 0.00
-  - Ramp maintenance: 0.25 / 0.00
-  - Internal transport: 20.34 / 15.00
-  - Harvesting tools / implements: 1.56 / 0.72
-  - Despatching & selling charges (external transport): 21.81 / 20.63
-Upkeep & cultivation: 158.15 / 140.73
-  - Upkeep supervision: 1.70 / 1.71 *
-  - Weeding: 15.37 / 11.27 *
-  - Manuring: 65.81 / 77.52 *
-  - Composting: 2.44 / 0.00 *
-  - Pests & diseases: 2.56 / 1.68 *
-  - Census & thinning out: 0.19 / 0.44 *
-  - Drains: 4.37 / 0.98 *
-  - Roads & bridges: 50.02 / 37.04 *
-  - Soil / water conservation: 0.74 / 2.59 *
-  - Boundaries, survey, fences: 0.04 / 0.04 *
-  - Pruning: 14.63 / 7.26 *
-  - Tools: 0.29 / 0.19 *
-General charges: 95.09 / 78.75
-  - Staff salary & allowance: 20.69 / 19.37 *
-  - Staff bonus: 4.83 / 3.95 *
-  - Staff EPF: 3.95 / 3.12 *
-  - Labour wages & allowance: 2.74 / 0.00 *
-  - Labour welfare & benefit: 5.21 / 4.12 *
-  - Labour recruitment: 6.11 / 9.31 *
-  - Labour paid leave: 8.00 / 6.34 *
-  - General office expenses: 3.09 / 2.39 *
-  - Cess / rate / rent: 2.53 / 1.86 *
-  - Security: 5.67 / 4.05 *
-  - Water / electricity: 16.37 / 13.27 *
-  - Transport & travelling: 5.29 / 2.84 *
-  - Other building maintenance: 3.64 / 1.20 *
-  - Other (26 items): 13.09 / 12.69 *
-Total operating cost: 375.83 / 325.05
+OPERATING COST PER TONNE FFB (RM/t), May–Aug 2026 (FY2026/27, 4 months), from Planting Advisory Report 2/2026, section 9 Table 23 (group totals), Table 21 (harvesting RM/t), Table 6 and Appendix 1 (RM amounts) (actual / budget; * = worked out from report RM amounts / FFB tonnes)
+Harvest & collection: 122.61 / 101.14
+  - FFB supervision: 5.14 / 4.45
+  - Harvesting own FFB: 57.45 / 58.99
+  - Infield loading: 10.00 / 5.30
+  - Internal transport: 25.46 / 8.76
+  - Ramp maintenance: 0.07 / 0.00
+  - Harvesting tools/implements: 2.44 / 2.06
+  - External transport: 22.06 / 21.28
+Upkeep & cultivation: 273.72 / 127.35
+  - Upkeep supervision: 1.62 / 1.96 *
+  - Weeding: 35.64 / 13.76 *
+  - Manuring: 119.37 / 84.16 *
+  - Composting: 3.88 / 5.51 *
+  - Pests & diseases: 7.00 / 3.23 *
+  - Census & thinning out: 0.65 / 0.26 *
+  - Drains: 13.79 / 0.87 *
+  - Roads & bridges: 70.71 / 4.07 *
+  - Soil/water conservation: 5.91 / 5.13 *
+  - Boundaries, survey, fences: 0.32 / 0.75 *
+  - Supplying: 1.42 / 0.25 *
+  - Pruning: 12.31 / 7.09 *
+  - Tools: 1.10 / 0.30 *
+General charges: 141.55 / 116.34
+  - Staff salary & allowance: 31.15 / 22.07 *
+  - Staff bonus: 6.70 / 4.71 *
+  - Staff EPF: 5.32 / 3.70 *
+  - Labour welfare & benefit: 6.78 / 5.88 *
+  - Labour medical: 2.28 / 1.67 *
+  - Labour paid leave: 13.36 / 8.68 *
+  - General office expenses: 5.16 / 2.80 *
+  - Insurance & road tax: 2.05 / 1.24 *
+  - Security: 9.27 / 5.60 *
+  - Water/electricity: 27.03 / 15.70 *
+  - Transport & travelling: 10.82 / 4.91 *
+  - Other building maintenance: 4.47 / 2.49 *
+  - Compound & beautification: 2.89 / 1.74 *
+  - Other (27 items): 14.25 / 35.29 *
+Total operating cost: 537.88 / 344.83
 
 FFB PRODUCTION (tonnes, whole estate, as printed in the reports)
-FY2025/26 (May–Apr): 22,111.37 t (PA Report 01/2026 Table 19 / 8.1 (May 2025–Apr 2026, 12 months; Main Division 16,526.865 t + Sg Kaindangan/Tobe 5,584.503 t))
+FY2025/26 (May–Apr): 22,111.37 t (PA Report 01/2026 Table 19 / 8.1 (May 2025–Apr 2026, 12 months; Main Division 16,526.865 t + Sg Kaindangan/Tobe 5,584.503 t); PA 2/2026 Table 22 prints the same year as 22,111.37 t (last year actual 12 months))
+FY2026/27 May–Aug: 5,448.26 t (PA Report 2/2026 Table 22 (actual to date May–Aug 2026; budget to date 7,751 t; annual budget 26,800 t))
 
 ===== ESTATE: tengkarasan =====
 Full pack incl. block detail: https://umb-paras.netlify.app/kb/tengkarasan.txt
