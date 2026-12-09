@@ -18,9 +18,9 @@
    "url": "https://drive.google.com/file/d/1DBws7E-KU3L1vB6TYPP4YwQTSefG6_3V/view"
   },
   "agro": {
-   "title": "Agronomy Report 1/2026",
-   "visit": "2026-04-23",
-   "url": "https://drive.google.com/file/d/1wmrRFJvjR-UdAy5ciXt0efNwYMlQ01kn/view"
+   "title": "Agronomy Report 2/2026",
+   "visit": "2026-10-21",
+   "url": "https://drive.google.com/file/d/1qMMB6nLPSbjlDUUTRKIiSW-dcSsb927q/view"
   }
  },
  "area": {
@@ -37,7 +37,7 @@
   "ffbPeriod": "May 2025–Apr 2026 (FY2025/26)",
   "yph": 19.04,
   "yphBudget": 18.34,
-  "yphPrevSame": 14.84,
+  "yphPrevSame": 18.15,
   "cop": 270.1,
   "copBudget": 338.63,
   "copPeriod": "May 2025–Apr 2026 (FY2025/26)",
@@ -51,9 +51,9 @@
   "workersReq": 125,
   "harvesters": 53,
   "harvestersReq": 63,
-  "harvestInterval": "10–19 days (PA, 12 months to Apr 2026); 8–11 days in Apr 2026 for P01, P02, P05 (Agro)",
+  "harvestInterval": "10–19 days (PA, 12 months to Apr 2026); FY2026/27 May–Sep 2026: 10–14 days in P01, P02, P05 but up to 19–20 days in P18 and P20 and 17–19 days in P22 in Sep 2026 (Agro 2/2026)",
   "manuringPct": 88,
-  "manuringNote": "893.82 of 1,019.17 mt, FY2025/26 to Apr 2026 (PA); Agro Table 5 (Mar 2026) shows mature 1,461.61 mt applied vs 593.16 mt estimated and many missed rounds, records to be validated",
+  "manuringNote": "893.82 of 1,019.17 mt, FY2025/26 to Apr 2026 (PA). FY2026/27 first half: 506.8 of 1,028.65 mt applied (49%) at the Oct 2026 visit (Agro 2/2026 Table 5)",
   "circlePct": 92,
   "selectivePct": 98,
   "pruningPct": 100
@@ -419,14 +419,14 @@
    "sph": null,
    "planted": "1998",
    "status": "Replant",
-   "ytd": 17.18,
+   "ytd": null,
    "est": null,
-   "prevYtd": 12.43,
+   "prevYtd": null,
    "fert": null,
    "notes": [
     {
-     "src": "Agro 1/2026",
-     "text": "Table 16 lists 154.59 ha at 17.18 t/ha in FY2025/26 vs 12.43 in FY2024/25 (+38%; Agro prints +27.65%); gain mainly because low-yielding blocks were phased out."
+     "src": "Agro 2/2026",
+     "text": "Completely replanted in FY2025/26 (now PR26A–C); no yield in the FY2026/27 table."
     },
     {
      "src": "PA 1/2026",
@@ -494,7 +494,8 @@
       ],
       "pts": [
        "Gain mainly from phasing out low-yielding blocks with poor stand and severe Ganoderma"
-      ]
+      ],
+      "hide": true
      },
      {
       "k": "Yield May–Nov 2025",
@@ -551,6 +552,11 @@
     ],
     "field": [
      {
+      "k": "Status Oct 2026",
+      "v": "P98 completely replanted during FY2025/26 and redesignated PR26A, PR26B and PR26C; excluded from the yield analysis (Table 13).",
+      "src": "Agro 2/2026"
+     },
+     {
       "k": "Status 2026",
       "v": "No mature 1998 area left in the area statement as of Apr 2026: 1998A, B, E were replanted as PR2025 (planted by Jun 2025) and 1998C (23.61 ha) and 1998D (29.78 ha) as PR2026A–C (FY2025/26 replant, planting completed by Jun 2026).",
       "src": "PA 1/2026",
@@ -569,10 +575,13 @@
    },
    "yhist": {
     "years": {
+     "2022": 14.14,
+     "2023": 16.29,
+     "2024": 9.46,
      "2025": 12.43,
      "2026": 17.18
     },
-    "src": "Agro 1/2026 Table 16 (FY2024/25–FY2025/26); Agro 2/2025 Table 12 is May–Nov only"
+    "src": "Agro 2/2024 Appendix 3 (FY2021/22–FY2023/24, whole year) · Agro 1/2026 Table 16 (FY2024/25–FY2025/26)"
    }
   },
   {
@@ -581,14 +590,14 @@
    "sph": null,
    "planted": "2000",
    "status": "Replant",
-   "ytd": 15.54,
+   "ytd": null,
    "est": null,
-   "prevYtd": 12.43,
+   "prevYtd": null,
    "fert": null,
    "notes": [
     {
-     "src": "Agro 1/2026",
-     "text": "Table 16 lists 114.18 ha at 15.54 t/ha vs 12.43 (+25%; Agro prints +20.01%), still the lowest-yielding planting."
+     "src": "Agro 2/2026",
+     "text": "Last 39.77 ha (2000C) being replanted under the FY2026/27 programme (PR26D–G); no FY2026/27 yield."
     },
     {
      "src": "PA 1/2026",
@@ -645,7 +654,8 @@
        "Still the lowest-yielding planting",
        "Gain mainly from phasing out low-yielding blocks",
        "Scheduled for full replanting in FY2026/27"
-      ]
+      ],
+      "hide": true
      },
      {
       "k": "Yield May–Nov 2025",
@@ -724,6 +734,11 @@
     ],
     "field": [
      {
+      "k": "Status Oct 2026",
+      "v": "Remaining P00 (2000C, 39.77 ha, shown <39.77> as undergoing replanting in Table 2) is being replanted under the FY2026/27 programme as part of PR26D–G; excluded from the yield analysis. Low palm density was evident in P00.",
+      "src": "Agro 2/2026"
+     },
+     {
       "k": "Status 2026",
       "v": "2000A went into PR2025, 2000B (48.19 ha) into PR2026A–C, and the last 39.77 ha (2000C) was felled with 139.83 ha of field 2001 and redesignated PR2026D–G (planting Sep 2026 programme; PA advises Oct–Nov 2026). Mature 2000 area nil as of Apr 2026.",
       "src": "PA 1/2026",
@@ -756,26 +771,33 @@
    },
    "yhist": {
     "years": {
+     "2022": 13.3,
+     "2023": 17.08,
+     "2024": 10.65,
      "2025": 12.43,
      "2026": 15.54
     },
-    "src": "Agro 1/2026 Table 16 (FY2024/25–FY2025/26); Agro 2/2025 Table 12 is May–Nov only"
+    "src": "Agro 2/2024 Appendix 3 (FY2021/22–FY2023/24, whole year) · Agro 1/2026 Table 16 (FY2024/25–FY2025/26)"
    }
   },
   {
    "id": "P2001",
    "ha": 224.99,
-   "sph": 105,
+   "sph": 98,
    "planted": "2001",
    "status": "Mature",
-   "ytd": 19.26,
+   "ytd": 6.77,
    "est": null,
-   "prevYtd": 18.29,
+   "prevYtd": 10.05,
    "fert": "C, D: NK Mix 2500 g (May) + NK Mix 2500 g (Nov); A, B, E, F, G no manuring (replanting) (FY2026/27)",
    "notes": [
     {
-     "src": "Agro 1/2026",
-     "text": "FY2025/26 19.26 t/ha vs 18.29 (+5.3%) on 364.82 ha; sparse stands noted in P01D."
+     "src": "Agro 2/2026",
+     "text": "May–Sep 2026 6.77 t/ha vs 10.05 same months 2025 (-32.62%); stand down to 98 palms/ha (Sep 2026 census)."
+    },
+    {
+     "src": "Agro 2/2026",
+     "text": "2001B, E, F due for replanting FY2027/28 and C, D 2028/29, so no FY2027/28 fertiliser."
     },
     {
      "src": "PA 1/2026",
@@ -784,10 +806,6 @@
     {
      "src": "PA 1/2026",
      "text": "Only 2.0 circle rounds (69%) and 2.8 selective rounds in 12 months; harvesters 2.74 t/man-day at RM36/t, RM90.80/day."
-    },
-    {
-     "src": "Agro 1/2026",
-     "text": "Estate census shows rat damage over 80% in P01 in Aug–Sep 2025, which the agronomist calls questionable."
     }
    ],
    "detail": {
@@ -810,7 +828,12 @@
     ],
     "spraying": [
      {
-      "k": "Circle & path spraying (May 2025–Apr 2026)",
+      "k": "Weeding Oct 2026",
+      "v": "Satisfactory inter-row conditions in P01E and weeded palm circles in P01C; second round of circle weeding completed in P01 by Sep 2026.",
+      "src": "Agro 2/2026"
+     },
+     {
+      "k": "Circle & path spraying FY2025/26 (from May 2025)",
       "v": "287.55 ha: 594.19 of 862.65 ha done (69%), 2.0 of 3 rounds in 12 months to Apr 2026. Delay was intentional as palm circles stayed weed-free.",
       "src": "PA 1/2026",
       "stats": [
@@ -834,7 +857,8 @@
        "Two inter-row rounds done in all sub-blocks; third selective in progress, due end Apr 2026",
        "Two circle rounds done; final circle round (Jan, Mar or Apr) not yet done",
        "Weed growth insignificant in inspected blocks"
-      ]
+      ],
+      "hide": true
      },
      {
       "k": "Weeding to Nov 2025",
@@ -863,9 +887,33 @@
        ]
       },
       "note": "3-round programme on 364.82 ha. Two rounds done; soft grasses dominant, undesirable weeds much reduced"
+     },
+     {
+      "k": "Spraying FY2025/26 (from May 2025)",
+      "v": "May 2025–Apr 2026: Selective spraying 93% (802.03 of 862.65 ha · 2.8 of 3 rds).",
+      "src": "PA 1/2026",
+      "tbl": {
+       "cols": [
+        "Type",
+        "%",
+        "Detail"
+       ],
+       "rows": [
+        [
+         "Selective",
+         "93%",
+         "802.03 of 862.65 ha · 2.8 of 3 rds"
+        ]
+       ]
+      }
      }
     ],
     "pests": [
+     {
+      "k": "Ganoderma Oct 2026",
+      "v": "Fallen palms suspected to be infected by Ganoderma seen in P01C. Ganoderma census still not completed.",
+      "src": "Agro 2/2026"
+     },
      {
       "k": "Rat census Aug 2025–Jan 2026",
       "v": "Estate census shows damage of 89–100%: 2001A 89% (Aug), 99% (Sep); B 100%, 99%; C 98%, 100%; D 98% (Sep); E 100% (Sep), 100% (Jan 2026); F 97% (Aug), 100% (Sep), 88% (Dec), 99% (Jan 2026); G 100% (Sep). Agronomist calls these questionable and asks the estate to verify; for tall palms census may be done on a platform basis with a 20% threshold.",
@@ -959,6 +1007,28 @@
     ],
     "yield": [
      {
+      "k": "Yield May–Sep 2026 vs May–Sep 2025",
+      "v": "P01: 6.77 t/ha in May–Sep 2026 (FY2026/27, 5 months) vs 10.05 t/ha in May–Sep 2025 (-32.62% printed); area 244.46 ha in the table. All older plantings fell more than 20% vs the same period last year; crop recovery generally acceptable with minimal losses.",
+      "src": "Agro 2/2026",
+      "stats": [
+       {
+        "l": "FFB yield",
+        "v": "6.77 t/ha",
+        "d": "May–Sep 2026 · 10.05 May–Sep 2025"
+       },
+       {
+        "l": "Change",
+        "v": "-32.62%",
+        "d": "as printed"
+       }
+      ],
+      "note": "Agro Table 13, 244.46 ha (excl. field roads)",
+      "pts": [
+       "All older plantings down more than 20% on last year",
+       "Crop recovery acceptable, minimal losses"
+      ]
+     },
+     {
       "k": "Yield FY2025/26 (May 2025–Apr 2026)",
       "v": "19.26 t/ha on 364.82 ha vs 18.29 t/ha in FY2024/25 (+5.04% printed); satisfactory for the age.",
       "src": "Agro 1/2026",
@@ -973,7 +1043,8 @@
         "v": "364.82 ha"
        }
       ],
-      "note": "364.82 ha; satisfactory for the age"
+      "note": "364.82 ha; satisfactory for the age",
+      "hide": true
      },
      {
       "k": "Yield May–Nov 2025",
@@ -1032,6 +1103,56 @@
      }
     ],
     "harvesting": [
+     {
+      "k": "Harvest interval May–Sep 2026",
+      "v": "Field 2001 monthly harvesting interval (Table 6, FY2026/27): May 2026 11-13 days, Jun 2026 11-13 days, Jul 2026 12-13 days, Aug 2026 10-11 days, Sep 2026 12-13 days.",
+      "src": "Agro 2/2026",
+      "tbl": {
+       "cols": [
+        "Month",
+        "Interval"
+       ],
+       "rows": [
+        [
+         "May 2026",
+         "11-13 days"
+        ],
+        [
+         "Jun 2026",
+         "11-13 days"
+        ],
+        [
+         "Jul 2026",
+         "12-13 days"
+        ],
+        [
+         "Aug 2026",
+         "10-11 days"
+        ],
+        [
+         "Sep 2026",
+         "12-13 days"
+        ]
+       ]
+      },
+      "note": "Estate records, FY2026/27"
+     },
+     {
+      "k": "Harvesting rounds May–Sep 2026",
+      "v": "Field 2001: 13 cumulative harvesting rounds to Sep 2026 (5 months), 104% of target.",
+      "src": "Agro 2/2026",
+      "stats": [
+       {
+        "l": "Rounds to Sep 2026",
+        "v": "13",
+        "d": "5 months"
+       },
+       {
+        "l": "Of target",
+        "v": "104%"
+       }
+      ]
+     },
      {
       "k": "Harvesting FY2025/26 (May 2025–Apr 2026)",
       "v": "2.70 rounds in Apr 2026, 24.10 rounds to date, interval 14–18 days. Harvesters 2.74 t/man-day at RM36.00/t, earning RM90.80/day.",
@@ -1119,6 +1240,19 @@
     ],
     "pruning": [
      {
+      "k": "Pruning 1st half FY2026/27 (Oct 2026)",
+      "v": "Progressive pruning 224.99 of 224.99 ha done (100%) in the first half; no corrective pruning planned this year. Pruned conditions acceptable in P01C and P01E, minimal over-pruning.",
+      "src": "Agro 2/2026",
+      "stats": [
+       {
+        "l": "Progressive pruning",
+        "v": "224.99 ha",
+        "d": "100%, 1st half FY2026/27"
+       }
+      ],
+      "note": "Acceptable in P01C and P01E"
+     },
+     {
       "k": "Pruning FY2025/26 (May 2025–Apr 2026)",
       "v": "Rounds 1–3 done on 364.82 ha (100%); round 4 on 224.99 ha (100%). Agro table for the 224.99 ha remaining: 4 rounds of 224.99 ha, 100% each; progressive pruning paid every 3 months.",
       "src": "PA 1/2026",
@@ -1144,17 +1278,94 @@
        "Palms free of excess fronds; minimal over-pruning",
        "Retain one subtending frond in P01",
        "Where fronds snap early, remove only dry hanging fronds"
-      ]
+      ],
+      "hide": true
      }
     ],
     "nutrients": [
      {
       "k": "Leaf analysis 2026",
+      "v": "Leaf nutrient analysis considered unnecessary for P01 (over 23 years old, scheduled for replanting soon).",
+      "src": "Agro 2/2026"
+     },
+     {
+      "k": "Leaf analysis 2026",
       "v": "Not done for P01: palms over 23 years old and due for replanting; tall palms make sampling hard.",
-      "src": "Agro 1/2026"
+      "src": "Agro 1/2026",
+      "hide": true
      }
     ],
     "field": [
+     {
+      "k": "Palm census Sep 2026",
+      "v": "Field 2001: 26,000 palms; stand 98 palms/ha now vs 120 previous (-18.33%), census data updated for all mature plantings (Table 4). Low palm density in P01, to be addressed by the replanting programme.",
+      "src": "Agro 2/2026",
+      "stats": [
+       {
+        "l": "Palms",
+        "v": "26,000"
+       },
+       {
+        "l": "SPH now",
+        "v": "98",
+        "d": "120 previous (-18.33%)"
+       }
+      ],
+      "note": "Agronomist: 'previous SPH' differs from the 1-2026 data; estate to re-verify census",
+      "pts": [
+       "Low palm density in P01, to be addressed by the replanting programme."
+      ]
+     },
+     {
+      "k": "Replanting plan Oct 2026",
+      "v": "Table 3: 2001A 62.56 ha, 2001G 57.80 ha and 2001B 19.47 ha in FY2026/27 (PR26D–G); 2001B 38.37 ha, 2001F 30.51 ha and 2001E 33.42 ha in FY2027/28. Appendix 1 marks 2001C and 2001D 'to be replanted in 2028/29'. Fertiliser for the remaining P01 blocks was withdrawn for FY2026/27.",
+      "src": "Agro 2/2026",
+      "tbl": {
+       "cols": [
+        "Sub-block",
+        "Ha",
+        "Replant"
+       ],
+       "rows": [
+        [
+         "2001A",
+         "62.56",
+         "FY2026/27"
+        ],
+        [
+         "2001G",
+         "57.80",
+         "FY2026/27"
+        ],
+        [
+         "2001B (part)",
+         "19.47",
+         "FY2026/27"
+        ],
+        [
+         "2001B (rest)",
+         "38.37",
+         "FY2027/28"
+        ],
+        [
+         "2001F",
+         "30.51",
+         "FY2027/28"
+        ],
+        [
+         "2001E",
+         "33.42",
+         "FY2027/28"
+        ],
+        [
+         "2001C, D",
+         "–",
+         "2028/29"
+        ]
+       ]
+      },
+      "note": "Table 3 and Appendix 1; Table 1 gives 2001E as 41.87 ha"
+     },
      {
       "k": "Area and replanting 2026",
       "v": "139.83 ha of 2001 (2001A 62.56, 2001G 57.80, part of 2001B 19.47 ha) felled with 2000C for PR2026D–G; 224.99 ha left mature (105 SPH). 102.30 ha more (2001B 38.37, 2001F 30.51, 2001E 33.42 ha) programmed for planting in FY2027/28.",
@@ -1274,61 +1485,107 @@
      ]
     },
     "progress": {
-     "manuring": [
-      {
-       "k": "NK Mix rd 2 · Nov (C, D)",
-       "pct": 100,
-       "note": "done 3 months late",
-       "src": "Agro 1/2026",
-       "calc": false
-      }
-     ],
-     "manuringPeriod": "FY2025/26 rounds, estate records to Mar 2026 (FY2026/27 not yet reported)",
      "spraying": [
       {
-       "k": "Circle & path spraying",
-       "pct": 69,
-       "note": "594.19 of 862.65 ha · 2.0 of 3 rds",
-       "src": "PA 1/2026",
+       "k": "Inter-row weeding rd 1",
+       "pct": 100,
+       "note": "1st round",
+       "src": "Agro 2/2026",
        "calc": false
       },
       {
-       "k": "Selective spraying",
-       "pct": 93,
-       "note": "802.03 of 862.65 ha · 2.8 of 3 rds",
-       "src": "PA 1/2026",
+       "k": "Circle weeding rd 1",
+       "pct": 100,
+       "note": "1st round",
+       "src": "Agro 2/2026",
+       "calc": false
+      },
+      {
+       "k": "Circle weeding rd 2",
+       "pct": 100,
+       "note": "2nd round",
+       "src": "Agro 2/2026",
        "calc": false
       }
      ],
-     "sprayingPeriod": "FY2025/26 (May 2025–Apr 2026), latest the reports cover"
+     "sprayingPeriod": "FY2026/27 to Sep 2026"
+    },
+    "fertNext": {
+     "year": "FY2027/28",
+     "rows": [
+      {
+       "k": "Note: C, D",
+       "v": "Marked 'to be replanted in 2028/29': no manuring in FY2027/28 (fertiliser stopped for blocks due for replanting in FY2027/28 and FY2028/29).",
+       "src": "Agro 2/2026"
+      },
+      {
+       "k": "Note: E, F",
+       "v": "Marked 'to be replanted in 2027/28': no manuring; new planting gets CRF 600 g + RP 500 g in the planting hole.",
+       "src": "Agro 2/2026"
+      },
+      {
+       "k": "Note: A, B, G",
+       "v": "Marked 'to be replanted in 2026/27' (2001A 52.56 ha, 2001B 57.84 ha, 2001G 57.81 ha): CRF 600 g + RP 500 g in the planting hole.",
+       "src": "Agro 2/2026"
+      }
+     ]
+    },
+    "fertPrev": {
+     "year": "FY2025/26",
+     "rows": [
+      {
+       "k": "May '25",
+       "v": "NK Mix 2,500 g/palm (A, B, C, D, E)",
+       "src": "Agro 2/2024"
+      },
+      {
+       "k": "Jun '25",
+       "v": "NK Mix 2,500 g/palm (F, G)",
+       "src": "Agro 2/2024"
+      },
+      {
+       "k": "Nov '25",
+       "v": "NK Mix 2,500 g/palm (A, B, C, D, E)",
+       "src": "Agro 2/2024"
+      },
+      {
+       "k": "Jan '26",
+       "v": "NK Mix 2,500 g/palm (F, G)",
+       "src": "Agro 2/2024"
+      },
+      {
+       "k": "Note: compost",
+       "v": "Compost 10 mt/ha scheduled for April 2025 and 2026.",
+       "src": "Agro 2/2024"
+      }
+     ]
     }
    },
    "yhist": {
     "years": {
+     "2022": 15.31,
+     "2023": 21.52,
+     "2024": 15.98,
      "2025": 18.29,
      "2026": 19.26
     },
-    "src": "Agro 1/2026 Table 16 (FY2024/25–FY2025/26); Agro 2/2025 Table 12 is May–Nov only"
+    "src": "Agro 2/2024 Appendix 3 (FY2021/22–FY2023/24, whole year) · Agro 1/2026 Table 16 (FY2024/25–FY2025/26)"
    }
   },
   {
    "id": "P2002",
    "ha": 281.35,
-   "sph": 107,
+   "sph": 100,
    "planted": "2002",
    "status": "Mature",
-   "ytd": 19.84,
+   "ytd": 7.15,
    "est": null,
-   "prevYtd": 19.64,
+   "prevYtd": 9.51,
    "fert": "NK Mix 2500 g (Jun) + NK Mix 2000–2500 g (Oct) + NK Mix 2000–2500 g (Feb) (FY2026/27; C, D, E higher rates)",
    "notes": [
     {
-     "src": "Agro 1/2026",
-     "text": "FY2025/26 19.84 t/ha vs 19.64 (+1.0%); sparse stands in P02A and P02B."
-    },
-    {
-     "src": "Agro 1/2026",
-     "text": "Ageratum in palm circles in parts of P02 (P02A); first NK Mix round of June 2025 not applied in P02D, F, G."
+     "src": "Agro 2/2026",
+     "text": "May–Sep 2026 7.15 t/ha vs 9.51 (-24.77%); 100 palms/ha; Ganoderma palms in P02C and P02D; pale canopies in P02D."
     },
     {
      "src": "PA 1/2026",
@@ -1349,6 +1606,11 @@
     ],
     "spraying": [
      {
+      "k": "Weeding Oct 2026",
+      "v": "Satisfactory inter-row conditions and weeded palm circles in P02C and P02D.",
+      "src": "Agro 2/2026"
+     },
+     {
       "k": "Weeding status Mar 2026",
       "v": "Two inter-row rounds done in all sub-blocks; third selective round in progress. Two circle rounds done; final round not yet done. Ageratum conyzoides proliferating in palm circles in parts of P02 (P02A).",
       "src": "Agro 1/2026",
@@ -1356,7 +1618,8 @@
        "Two inter-row rounds done in all sub-blocks; third selective in progress",
        "Two circle rounds done; final round not yet done",
        "Ageratum conyzoides proliferating in palm circles (P02A)"
-      ]
+      ],
+      "hide": true
      },
      {
       "k": "Field check Jun 2026",
@@ -1395,9 +1658,38 @@
        ]
       },
       "note": "Two rounds done; inter-rows satisfactory in P02C and P02E"
+     },
+     {
+      "k": "Spraying FY2025/26 (from May 2025)",
+      "v": "May 2025–Apr 2026: Circle & path spraying 100% (844.05 ha · 3 rds); Selective spraying 100% (844.05 ha · 3 rds).",
+      "src": "PA 1/2026",
+      "tbl": {
+       "cols": [
+        "Type",
+        "%",
+        "Detail"
+       ],
+       "rows": [
+        [
+         "Circle & path",
+         "100%",
+         "844.05 ha · 3 rds"
+        ],
+        [
+         "Selective",
+         "100%",
+         "844.05 ha · 3 rds"
+        ]
+       ]
+      }
      }
     ],
     "pests": [
+     {
+      "k": "Ganoderma Oct 2026",
+      "v": "Ganoderma-infected palms detected in P02C and P02D; fallen palm suspected infected in P02C. Census still not completed.",
+      "src": "Agro 2/2026"
+     },
      {
       "k": "Rat census Aug 2025–Feb 2026",
       "v": "Estate census: 2002A 99% (Sep), 88% (Feb 2026); B 100% (Sep); C 99% (Aug), 100% (Sep); D 100% (Aug), 100% (Sep), 99% (Dec); E 100% (Aug); F 97% (Sep); G 100% (Sep), 100% (Dec), 94% (Feb 2026). Agronomist calls these questionable and asks for verification.",
@@ -1491,6 +1783,24 @@
     ],
     "yield": [
      {
+      "k": "Yield May–Sep 2026 vs May–Sep 2025",
+      "v": "P02: 7.15 t/ha in May–Sep 2026 (FY2026/27, 5 months) vs 9.51 t/ha in May–Sep 2025 (-24.77% printed); area 281.25 ha in the table.",
+      "src": "Agro 2/2026",
+      "stats": [
+       {
+        "l": "FFB yield",
+        "v": "7.15 t/ha",
+        "d": "May–Sep 2026 · 9.51 May–Sep 2025"
+       },
+       {
+        "l": "Change",
+        "v": "-24.77%",
+        "d": "as printed"
+       }
+      ],
+      "note": "Agro Table 13, 281.25 ha (excl. field roads)"
+     },
+     {
       "k": "Yield FY2025/26 (May 2025–Apr 2026)",
       "v": "19.84 t/ha on 281.35 ha vs 19.64 t/ha in FY2024/25 (+1.01% printed); satisfactory for the age.",
       "src": "Agro 1/2026",
@@ -1505,7 +1815,8 @@
         "v": "281.35 ha"
        }
       ],
-      "note": "Satisfactory for the age"
+      "note": "Satisfactory for the age",
+      "hide": true
      },
      {
       "k": "Yield May–Nov 2025",
@@ -1564,6 +1875,56 @@
      }
     ],
     "harvesting": [
+     {
+      "k": "Harvest interval May–Sep 2026",
+      "v": "Field 2002 monthly harvesting interval (Table 6, FY2026/27): May 2026 10-11 days, Jun 2026 13-14 days, Jul 2026 10-12 days, Aug 2026 10-11 days, Sep 2026 10-13 days.",
+      "src": "Agro 2/2026",
+      "tbl": {
+       "cols": [
+        "Month",
+        "Interval"
+       ],
+       "rows": [
+        [
+         "May 2026",
+         "10-11 days"
+        ],
+        [
+         "Jun 2026",
+         "13-14 days"
+        ],
+        [
+         "Jul 2026",
+         "10-12 days"
+        ],
+        [
+         "Aug 2026",
+         "10-11 days"
+        ],
+        [
+         "Sep 2026",
+         "10-13 days"
+        ]
+       ]
+      },
+      "note": "Estate records, FY2026/27"
+     },
+     {
+      "k": "Harvesting rounds May–Sep 2026",
+      "v": "Field 2002: 13 cumulative harvesting rounds to Sep 2026 (5 months), 104% of target.",
+      "src": "Agro 2/2026",
+      "stats": [
+       {
+        "l": "Rounds to Sep 2026",
+        "v": "13",
+        "d": "5 months"
+       },
+       {
+        "l": "Of target",
+        "v": "104%"
+       }
+      ]
+     },
      {
       "k": "Harvesting FY2025/26 (May 2025–Apr 2026)",
       "v": "3.10 rounds in Apr 2026, 24.70 rounds to date, interval 13–17 days. Harvesters 2.56 t/man-day at RM36.00/t, earning RM91.80/day.",
@@ -1661,6 +2022,18 @@
     ],
     "pruning": [
      {
+      "k": "Pruning 1st half FY2026/27 (Oct 2026)",
+      "v": "Progressive pruning 281.35 of 281.35 ha done (100%) in the first half; pruned conditions acceptable in P02C and P02D.",
+      "src": "Agro 2/2026",
+      "stats": [
+       {
+        "l": "Progressive pruning",
+        "v": "281.35 ha",
+        "d": "100%, 1st half FY2026/27"
+       }
+      ]
+     },
+     {
       "k": "Pruning FY2025/26 (May 2025–Apr 2026)",
       "v": "4 rounds on 281.35 ha, 100% each; progressive pruning paid every 3 months.",
       "src": "PA 1/2026"
@@ -1672,10 +2045,21 @@
       "pts": [
        "Palms free of excess fronds; minimal over-pruning",
        "Retain one subtending frond in P02"
-      ]
+      ],
+      "hide": true
      }
     ],
     "nutrients": [
+     {
+      "k": "Leaf & palm appearance Oct 2026",
+      "v": "Leaf analysis considered unnecessary for P02 (over 23 years, replanting soon). Localized pale green canopies in P02D; regular drainage inspections and desilting advised.",
+      "src": "Agro 2/2026",
+      "pts": [
+       "Leaf analysis not needed: P02 over 23 years, replanting soon",
+       "Localized pale green canopies in P02D",
+       "Inspect drains regularly; desilt where needed"
+      ]
+     },
      {
       "k": "Palm appearance 2026",
       "v": "Suboptimal palm appearance in low-lying sections of P02A. No leaf analysis for P02 (over 23 years old, due for replanting).",
@@ -1683,10 +2067,31 @@
       "pts": [
        "Suboptimal palm appearance in low-lying sections of P02A",
        "No leaf analysis for P02: over 23 years old, due for replanting"
-      ]
+      ],
+      "hide": true
      }
     ],
     "field": [
+     {
+      "k": "Palm census Sep 2026",
+      "v": "Field 2002: 30,114 palms; stand 100 palms/ha now vs 116 previous (-13.79%), census data updated for all mature plantings (Table 4). Low palm density in P02, to be addressed by replanting.",
+      "src": "Agro 2/2026",
+      "stats": [
+       {
+        "l": "Palms",
+        "v": "30,114"
+       },
+       {
+        "l": "SPH now",
+        "v": "100",
+        "d": "116 previous (-13.79%)"
+       }
+      ],
+      "note": "Agronomist: 'previous SPH' differs from the 1-2026 data; estate to re-verify census",
+      "pts": [
+       "Low palm density in P02, to be addressed by replanting."
+      ]
+     },
      {
       "k": "Sub-blocks Mar 2026",
       "v": "A 50.64, B 34.89, C 45.27, D 36.04, E 45.72, F 32.97, G 35.82 ha (281.35 ha; 107 SPH in PA Table 1). Appendix 1 lists B as 17.68 ha and C as 62.48 ha.",
@@ -1799,49 +2204,97 @@
     "progress": {
      "spraying": [
       {
-       "k": "Circle & path spraying",
+       "k": "Inter-row weeding rd 1",
        "pct": 100,
-       "note": "844.05 ha · 3 rds",
-       "src": "PA 1/2026",
+       "note": "1st round",
+       "src": "Agro 2/2026",
        "calc": false
       },
       {
-       "k": "Selective spraying",
+       "k": "Circle weeding rd 1",
        "pct": 100,
-       "note": "844.05 ha · 3 rds",
-       "src": "PA 1/2026",
+       "note": "1st round",
+       "src": "Agro 2/2026",
        "calc": false
       }
      ],
-     "sprayingPeriod": "FY2025/26 (May 2025–Apr 2026), latest the reports cover"
+     "sprayingPeriod": "FY2026/27 to Sep 2026"
+    },
+    "fertNext": {
+     "year": "FY2027/28",
+     "rows": [
+      {
+       "k": "Jun '27",
+       "v": "MIX A 2,000 g/palm (A, B, F, G); 2,500 g/palm (C, D, E)",
+       "src": "Agro 2/2026"
+      },
+      {
+       "k": "Oct '27",
+       "v": "NK Mix 2,000 g/palm (A, B, F, G); 2,500 g/palm (C, D, E)",
+       "src": "Agro 2/2026"
+      },
+      {
+       "k": "Feb '28",
+       "v": "NK Mix 2,000 g/palm (C, D, E only)",
+       "src": "Agro 2/2026"
+      },
+      {
+       "k": "Note: areas",
+       "v": "A 50.64, B 17.68, C 62.48, D 36.04, E 45.72, F 32.97, G 35.82 ha. Qty per round: A 13.56, B 4.37, C 16.76 (Feb 13.40), D 10.15 (Feb 8.12), E 11.38 (Feb 9.10), F 9.52, G 9.55 mt. MIX A is not defined in the report's nutrient specifications.",
+       "src": "Agro 2/2026"
+      }
+     ]
+    },
+    "fertPrev": {
+     "year": "FY2025/26",
+     "rows": [
+      {
+       "k": "Jun '25",
+       "v": "NK Mix 2,500 g/palm (A–G)",
+       "src": "Agro 2/2024"
+      },
+      {
+       "k": "Jan '26",
+       "v": "NK Mix 2,500 g/palm (A–G)",
+       "src": "Agro 2/2024"
+      },
+      {
+       "k": "Note: compost",
+       "v": "Compost 10 mt/ha scheduled for April 2025 and 2026.",
+       "src": "Agro 2/2024"
+      }
+     ]
     }
    },
    "yhist": {
     "years": {
+     "2022": 15.73,
+     "2023": 21.13,
+     "2024": 16.9,
      "2025": 19.64,
      "2026": 19.84
     },
-    "src": "Agro 1/2026 Table 16 (FY2024/25–FY2025/26); Agro 2/2025 Table 12 is May–Nov only"
+    "src": "Agro 2/2024 Appendix 3 (FY2021/22–FY2023/24, whole year) · Agro 1/2026 Table 16 (FY2024/25–FY2025/26)"
    }
   },
   {
    "id": "P2005",
    "ha": 206.24,
-   "sph": 127,
+   "sph": 119,
    "planted": "2005",
    "status": "Mature",
-   "ytd": 19.64,
+   "ytd": 5.51,
    "est": null,
-   "prevYtd": 19.13,
+   "prevYtd": 9.6,
    "fert": "MIX A 2000 g (Jun) + MIX A 2000 g (Sep) + MIX A 2000 g (Dec) + MIX A 2000 g (Mar) (FY2026/27)",
    "notes": [
     {
-     "src": "Agro 1/2026",
-     "text": "FY2025/26 19.64 t/ha vs 19.13 (+2.7%); prime planting with Ganoderma mounding done."
+     "src": "Agro 2/2026",
+     "text": "May–Sep 2026 5.51 t/ha vs 9.60 (-42.61%), the steepest fall; leaf nutrients within range (Apr 2026)."
     },
     {
-     "src": "Agro 1/2026",
-     "text": "Pale canopies and waterlogging in low-lying P05E; mild N and K deficiency in laterite P05D; NK Mix rounds 2 and 3 still pending in P05."
+     "src": "Agro 2/2026",
+     "text": "EFB at 40 mt/ha replaces compost, starting in P05; Mix A round 1 two months late in P05C and P05D."
     },
     {
      "src": "PA 1/2026",
@@ -1850,6 +2303,11 @@
    ],
    "detail": {
     "manuring": [
+     {
+      "k": "EFB from Oct 2026",
+      "v": "Compost discontinued and replaced by EFB at 40 mt/ha, starting with P05; spread evenly, marginal soils first; inorganic rates may be adjusted where EFB is applied regularly.",
+      "src": "Agro 2/2026"
+     },
      {
       "k": "RP P05A, B (status Mar 2026)",
       "v": "Completed two months behind schedule in P05A and P05B (estate records to Mar 2026).",
@@ -1883,6 +2341,11 @@
     ],
     "spraying": [
      {
+      "k": "Weeding Oct 2026",
+      "v": "Weeds generally insignificant except localized patches of broadleaf woody weeds, particularly Clidemia hirta, in sections of P05. Satisfactory inter-row in P05B, P05D, P05E.",
+      "src": "Agro 2/2026"
+     },
+     {
       "k": "Weeding status Mar 2026",
       "v": "Two inter-row rounds done in all sub-blocks; third selective round in progress. Two circle rounds done; final round not yet done. Notable improvement in P05D where Clidemia hirta and wild brinjal patches were seen before; finish them with the second selective round. Satisfactory soft-grass cover in P05D and P05E.",
       "src": "Agro 1/2026",
@@ -1890,7 +2353,8 @@
        "Two inter-row rounds done; third selective in progress; final circle round not done",
        "P05D much improved; finish Clidemia and wild brinjal patches with 2nd selective round",
        "Satisfactory soft-grass cover in P05D and P05E"
-      ]
+      ],
+      "hide": true
      },
      {
       "k": "Field check Jun 2026",
@@ -1924,9 +2388,38 @@
        ]
       },
       "note": "One round of each done; Clidemia and wild brinjal patches in P05D"
+     },
+     {
+      "k": "Spraying FY2025/26 (from May 2025)",
+      "v": "May 2025–Apr 2026: Circle & path spraying 100% (618.72 ha · 3 rds); Selective spraying 100% (618.72 ha · 3 rds).",
+      "src": "PA 1/2026",
+      "tbl": {
+       "cols": [
+        "Type",
+        "%",
+        "Detail"
+       ],
+       "rows": [
+        [
+         "Circle & path",
+         "100%",
+         "618.72 ha · 3 rds"
+        ],
+        [
+         "Selective",
+         "100%",
+         "618.72 ha · 3 rds"
+        ]
+       ]
+      }
      }
     ],
     "pests": [
+     {
+      "k": "Ganoderma Oct 2026",
+      "v": "Palm mounding was done earlier in P05 as mitigation. Ganoderma census still not completed.",
+      "src": "Agro 2/2026"
+     },
      {
       "k": "Ganoderma census (data reported 2025)",
       "v": "Field 2005, 207.65 ha: 23,743 healthy, 4,040 dead (13%), 2,534 Ganoderma palms (10%). No update since.",
@@ -1993,6 +2486,28 @@
     ],
     "yield": [
      {
+      "k": "Yield May–Sep 2026 vs May–Sep 2025",
+      "v": "P05: 5.51 t/ha in May–Sep 2026 (FY2026/27, 5 months) vs 9.60 t/ha in May–Sep 2025 (-42.61% printed); area 206.24 ha in the table. Biggest fall of the older plantings; Agro links the decline to the Jun–Aug 2025 dry spell (regional trend).",
+      "src": "Agro 2/2026",
+      "stats": [
+       {
+        "l": "FFB yield",
+        "v": "5.51 t/ha",
+        "d": "May–Sep 2026 · 9.60 May–Sep 2025"
+       },
+       {
+        "l": "Change",
+        "v": "-42.61%",
+        "d": "as printed"
+       }
+      ],
+      "note": "Agro Table 13, 206.24 ha (excl. field roads)",
+      "pts": [
+       "Biggest fall of the older plantings",
+       "Agro links decline to the Jun–Aug 2025 dry spell"
+      ]
+     },
+     {
       "k": "Yield FY2025/26 (May 2025–Apr 2026)",
       "v": "19.64 t/ha on 206.24 ha vs 19.13 t/ha in FY2024/25 (+2.60% printed); satisfactory for the age.",
       "src": "Agro 1/2026",
@@ -2007,7 +2522,8 @@
         "v": "206.24 ha"
        }
       ],
-      "note": "Satisfactory for the age"
+      "note": "Satisfactory for the age",
+      "hide": true
      },
      {
       "k": "Yield May–Nov 2025",
@@ -2056,6 +2572,61 @@
      }
     ],
     "harvesting": [
+     {
+      "k": "Harvest interval May–Sep 2026",
+      "v": "Field 2005 monthly harvesting interval (Table 6, FY2026/27): May 2026 11-13 days, Jun 2026 11-12 days, Jul 2026 10-11 days, Aug 2026 10-12 days, Sep 2026 10-13 days.",
+      "src": "Agro 2/2026",
+      "tbl": {
+       "cols": [
+        "Month",
+        "Interval"
+       ],
+       "rows": [
+        [
+         "May 2026",
+         "11-13 days"
+        ],
+        [
+         "Jun 2026",
+         "11-12 days"
+        ],
+        [
+         "Jul 2026",
+         "10-11 days"
+        ],
+        [
+         "Aug 2026",
+         "10-12 days"
+        ],
+        [
+         "Sep 2026",
+         "10-13 days"
+        ]
+       ]
+      },
+      "note": "Estate records, FY2026/27"
+     },
+     {
+      "k": "Harvesting rounds May–Sep 2026",
+      "v": "Field 2005: 13.8 cumulative harvesting rounds to Sep 2026 (5 months), 110% of target.",
+      "src": "Agro 2/2026",
+      "stats": [
+       {
+        "l": "Rounds to Sep 2026",
+        "v": "13.8",
+        "d": "5 months"
+       },
+       {
+        "l": "Of target",
+        "v": "110%"
+       }
+      ]
+     },
+     {
+      "k": "Crop recovery Oct 2026",
+      "v": "Ripe bunches spotted in P05B; no harvesting delays or crop backlog; loose fruit collection satisfactory.",
+      "src": "Agro 2/2026"
+     },
      {
       "k": "Harvesting FY2025/26 (May 2025–Apr 2026)",
       "v": "3.00 rounds in Apr 2026, 25.00 rounds to date, interval 13–17 days. Harvesters 2.85 t/man-day at RM31.00/t, earning RM90.21/day.",
@@ -2143,6 +2714,22 @@
     ],
     "pruning": [
      {
+      "k": "Pruning 1st half FY2026/27 (Oct 2026)",
+      "v": "Progressive pruning 206.24 of 206.24 ha done (100%) in the first half; pruned conditions acceptable in P05B and P05E. Frond stacking in parts of P05E affected by periodic flooding: field sanitation and restacking advised.",
+      "src": "Agro 2/2026",
+      "stats": [
+       {
+        "l": "Progressive pruning",
+        "v": "206.24 ha",
+        "d": "100%, 1st half FY2026/27"
+       }
+      ],
+      "pts": [
+       "Pruned conditions acceptable in P05B and P05E",
+       "Flooding disturbed frond stacks in P05E: sanitation and restacking"
+      ]
+     },
+     {
       "k": "Pruning FY2025/26 (May 2025–Apr 2026)",
       "v": "4 rounds on 206.24 ha, 100% each. Satisfactory pruned appearance in 2005E.",
       "src": "PA 1/2026"
@@ -2155,10 +2742,77 @@
        "Retain one subtending frond in P05",
        "P05E flooded earlier in 2026: poor stacking, pruned fronds in circles",
        "Sanitation and restacking needed"
-      ]
+      ],
+      "hide": true
      }
     ],
     "nutrients": [
+     {
+      "k": "Leaf analysis Apr 2026",
+      "v": "Leaf samples taken Apr 2026 (Budi-JS Laboratory, received 30 Apr 2026, results sent 13 Jun 2026; % DM, B ppm): A N 2.78, P 0.159, K 1.02, Mg 0.31, Ca 0.60, B 17.51; B N 2.67, P 0.162, K 1.06, Mg 0.32, Ca 0.53, B 17.12; C N 2.60, P 0.162, K 1.08, Mg 0.32, Ca 0.54, B 17.64; D N 2.61, P 0.164, K 1.06, Mg 0.33, Ca 0.54, B 17.71; E N 2.59, P 0.164, K 1.06, Mg 0.33, Ca 0.56, B 17.91. Agronomist: levels generally within the desired ranges across P05; no apparent deficiency symptoms.",
+      "src": "Agro 2/2026",
+      "tbl": {
+       "cols": [
+        "Sub-block",
+        "N %",
+        "P %",
+        "K %",
+        "Mg %"
+       ],
+       "rows": [
+        [
+         "A",
+         "2.78",
+         "0.159",
+         "1.02",
+         "0.31"
+        ],
+        [
+         "B",
+         "2.67",
+         "0.162",
+         "1.06",
+         "0.32"
+        ],
+        [
+         "C",
+         "2.60",
+         "0.162",
+         "1.08",
+         "0.32"
+        ],
+        [
+         "D",
+         "2.61",
+         "0.164",
+         "1.06",
+         "0.33"
+        ],
+        [
+         "E",
+         "2.59",
+         "0.164",
+         "1.06",
+         "0.33"
+        ]
+       ]
+      },
+      "note": "Sampled Apr 2026. Ca A 0.60, B 0.53, C 0.54, D 0.54, E 0.56; B ppm A 17.51, B 17.12, C 17.64, D 17.71, E 17.91",
+      "pts": [
+       "Levels generally within desired ranges across P05",
+       "No apparent deficiency symptoms"
+      ]
+     },
+     {
+      "k": "Palm appearance Oct 2026",
+      "v": "Pale green canopies in low-lying sections of P05, possibly nutrient leaching or mild waterlogging; regular drainage inspections and desilting advised. EFB strongly recommended in sandy and lateritic areas.",
+      "src": "Agro 2/2026",
+      "pts": [
+       "Pale canopies in low-lying P05: leaching or mild waterlogging",
+       "Inspect and desilt drains",
+       "EFB on sandy and lateritic areas"
+      ]
+     },
      {
       "k": "Leaf analysis Jun 2025",
       "v": "Sampled 21 Jun 2025 (% DM; B ppm): P05/B N 2.48, P 0.166, K 1.08, Mg 0.32, Ca 0.58, B 18.17; P05/C N 2.63, P 0.163, K 1.08, Mg 0.29, Ca 0.53, B 17.63; P05/D N 2.59, P 0.166, K 1.08, Mg 0.31, Ca 0.52, B 16.32; P05/E N 2.46, P 0.163, K 1.04, Mg 0.28, Ca 0.60, B 14.94. Judged acceptable but marginally low N (Dec 2025); Apr 2026 report says no disorders detected.",
@@ -2226,10 +2880,28 @@
        "Low-lying P05E: pale green, smaller canopies (leaching or mild waterlogging)",
        "Mild N and K deficiency on laterite; K symptoms in P05D",
        "Desilt drains; EFB on sandy and laterite non-flood areas; no manuring when saturated"
-      ]
+      ],
+      "hide": true
      }
     ],
     "field": [
+     {
+      "k": "Palm census Sep 2026",
+      "v": "Field 2005: 26,277 palms; stand 119 palms/ha now vs 131 previous (-9.16%), census data updated for all mature plantings (Table 4).",
+      "src": "Agro 2/2026",
+      "stats": [
+       {
+        "l": "Palms",
+        "v": "26,277"
+       },
+       {
+        "l": "SPH now",
+        "v": "119",
+        "d": "131 previous (-9.16%)"
+       }
+      ],
+      "note": "Agronomist: 'previous SPH' differs from the 1-2026 data; estate to re-verify census"
+     },
      {
       "k": "Sub-blocks Mar 2026",
       "v": "A 47.78, B 30.87, C 37.85, D 45.80, E 43.94 ha (206.24 ha; 127 SPH in PA Table 1).",
@@ -2272,7 +2944,8 @@
      {
       "k": "Waterlogging 2026",
       "v": "Stagnant water in a section of P05E after flooding earlier in 2026.",
-      "src": "Agro 1/2026"
+      "src": "Agro 1/2026",
+      "hide": true
      },
      {
       "k": "Compost FY2025/26 (May 2025–Apr 2026)",
@@ -2329,65 +3002,124 @@
      ]
     },
     "progress": {
-     "manuring": [
-      {
-       "k": "NK Mix rd 2 · Oct",
-       "pct": 0,
-       "note": "pending in P05A–E",
-       "src": "Agro 1/2026",
-       "calc": false
-      }
-     ],
-     "manuringPeriod": "FY2025/26 rounds, estate records to Mar 2026 (FY2026/27 not yet reported)",
      "spraying": [
       {
-       "k": "Circle & path spraying",
+       "k": "Inter-row weeding rd 1",
        "pct": 100,
-       "note": "618.72 ha · 3 rds",
-       "src": "PA 1/2026",
+       "note": "1st round",
+       "src": "Agro 2/2026",
        "calc": false
       },
       {
-       "k": "Selective spraying",
+       "k": "Circle weeding rd 1",
        "pct": 100,
-       "note": "618.72 ha · 3 rds",
-       "src": "PA 1/2026",
+       "note": "1st round",
+       "src": "Agro 2/2026",
        "calc": false
       }
      ],
-     "sprayingPeriod": "FY2025/26 (May 2025–Apr 2026), latest the reports cover"
+     "sprayingPeriod": "FY2026/27 to Sep 2026",
+     "manuring": [
+      {
+       "k": "Mix A rd 1 (Jun)",
+       "pct": 100,
+       "note": "P05C, P05D done 2 months late",
+       "src": "Agro 2/2026",
+       "calc": false
+      }
+     ],
+     "manuringPeriod": "FY2026/27 first half (Oct 2026 visit)"
+    },
+    "fertNext": {
+     "year": "FY2027/28",
+     "rows": [
+      {
+       "k": "Jun '27",
+       "v": "MIX A 2,000 g/palm (A–E)",
+       "src": "Agro 2/2026"
+      },
+      {
+       "k": "Sep '27",
+       "v": "NK Mix 2,000 g/palm",
+       "src": "Agro 2/2026"
+      },
+      {
+       "k": "Dec '27",
+       "v": "MIX A 2,000 g/palm",
+       "src": "Agro 2/2026"
+      },
+      {
+       "k": "Mar '28",
+       "v": "NK Mix 2,000 g/palm",
+       "src": "Agro 2/2026"
+      },
+      {
+       "k": "Note: areas",
+       "v": "A 47.78 ha (12.02 mt per round), B 30.87 (8.03), C 37.85 (10.14), D 45.80 (11.56), E 43.94 (10.80). EFB at 40 mt/ha starting with P05; inorganic rates may be adjusted where EFB is applied regularly.",
+       "src": "Agro 2/2026"
+      }
+     ]
+    },
+    "fertPrev": {
+     "year": "FY2025/26",
+     "rows": [
+      {
+       "k": "Jun '25",
+       "v": "NK Mix 2,000 g/palm (A–E)",
+       "src": "Agro 2/2024"
+      },
+      {
+       "k": "Aug '25",
+       "v": "RP 2,000 g/palm (A, B)",
+       "src": "Agro 2/2024"
+      },
+      {
+       "k": "Oct '25",
+       "v": "NK Mix 2,000 g/palm",
+       "src": "Agro 2/2024"
+      },
+      {
+       "k": "Feb '26",
+       "v": "NK Mix 2,000 g/palm",
+       "src": "Agro 2/2024"
+      },
+      {
+       "k": "Note: compost",
+       "v": "Compost 10 mt/ha scheduled for May 2025 and 2026.",
+       "src": "Agro 2/2024"
+      }
+     ]
     }
    },
    "yhist": {
     "years": {
+     "2022": 15.51,
+     "2023": 24.94,
+     "2024": 16.43,
      "2025": 19.13,
      "2026": 19.64
     },
-    "src": "Agro 1/2026 Table 16 (FY2024/25–FY2025/26); Agro 2/2025 Table 12 is May–Nov only"
+    "src": "Agro 2/2024 Appendix 3 (FY2021/22–FY2023/24, whole year) · Agro 1/2026 Table 16 (FY2024/25–FY2025/26)"
    }
   },
   {
    "id": "P2018",
    "ha": 100.68,
-   "sph": 190,
+   "sph": 179,
    "planted": "2018",
    "status": "Mature",
-   "ytd": 25.71,
+   "ytd": 10.83,
    "est": null,
-   "prevYtd": 27.69,
+   "prevYtd": 11.77,
    "fert": "Mix B 2200 g (May) + Mix B 2200 g (Aug) + RP 2000 g (Sep) + Mix B 2200 g (Nov) + Mix B 2200 g (Feb) (FY2026/27, AAR clone)",
    "notes": [
     {
-     "src": "Agro 1/2026",
-     "text": "Only planting to fall: 25.71 t/ha vs 27.69 (-7.2%; Agro prints -7.70%), but near potential; best block on the estate."
+     "src": "Agro 2/2026",
+     "text": "May–Sep 2026 10.83 t/ha vs 11.77 (-7.94%); 10 rounds (80% of target), intervals up to 19–20 days in Sep 2026."
     },
     {
-     "src": "Agro 1/2026",
-     "text": "High density (170 SPH census) so hexagonal thinning recommended; palms identified for removal."
-    },
-    {
-     "src": "Agro 1/2026",
-     "text": "Rat damage over 20% in random census; circle weeding only 4% (1st round not finished) as of Mar 2026."
+     "src": "Agro 2/2026",
+     "text": "Rat damage 36% in Jul 2026, 9% in Sep after Aug baiting; thinning still recommended (179 SPH)."
     },
     {
      "src": "PA 1/2026",
@@ -2433,6 +3165,11 @@
     ],
     "spraying": [
      {
+      "k": "Weeding Oct 2026",
+      "v": "Soft grasses dominant in inter-rows; Clidemia, wild brinjal, VOPs and lalang much reduced; acceptable circles in P18A and satisfactory inter-rows in P18A, P18B, P18C.",
+      "src": "Agro 2/2026"
+     },
+     {
       "k": "Weeding status Mar 2026",
       "v": "Estate progress report: inter-row/selective 97%, palm circle 4% (first circle round not completed). Circle condition still generally acceptable; scattered Clidemia hirta, wild brinjal, VOPs and lalang to be eradicated (P18C). Harvesting paths roto-slashed (P18A).",
       "src": "Agro 1/2026",
@@ -2448,7 +3185,8 @@
         "d": "first round not complete"
        }
       ],
-      "note": "Estate progress report. Circles generally acceptable; scattered Clidemia, wild brinjal, VOPs, lalang to eradicate (P18C)"
+      "note": "Estate progress report. Circles generally acceptable; scattered Clidemia, wild brinjal, VOPs, lalang to eradicate (P18C)",
+      "hide": true
      },
      {
       "k": "Weeding Dec 2025",
@@ -2458,9 +3196,66 @@
        "Two selective rounds done; circle weeding 0%",
        "Ageratum and overgrown grasses in palm circles"
       ]
+     },
+     {
+      "k": "Spraying FY2025/26 (from May 2025)",
+      "v": "May 2025–Apr 2026: Circle & path spraying 100% (302.04 ha · 3 rds); Selective spraying 100% (302.04 ha · 3 rds).",
+      "src": "PA 1/2026",
+      "tbl": {
+       "cols": [
+        "Type",
+        "%",
+        "Detail"
+       ],
+       "rows": [
+        [
+         "Circle & path",
+         "100%",
+         "302.04 ha · 3 rds"
+        ],
+        [
+         "Selective",
+         "100%",
+         "302.04 ha · 3 rds"
+        ]
+       ]
+      }
      }
     ],
     "pests": [
+     {
+      "k": "Rat census Jul–Sep 2026",
+      "v": "Field 2018 (100.58 ha in table): 36% damage in Jul 2026, baiting in Aug 2026 with second-generation rodenticides, 9% in Sep 2026. Mild rat damage in P18A and freshly damaged bunches on P18 platforms at the visit; continue control and follow-up baiting.",
+      "src": "Agro 2/2026",
+      "stats": [
+       {
+        "l": "Jul 2026",
+        "v": "36%"
+       },
+       {
+        "l": "Aug 2026",
+        "v": "Baiting"
+       },
+       {
+        "l": "Sep 2026",
+        "v": "9%"
+       }
+      ],
+      "pts": [
+       "Mild damage in P18A; fresh damage on P18 platforms",
+       "Keep monitoring and follow-up baiting"
+      ]
+     },
+     {
+      "k": "Ganoderma Oct 2026",
+      "v": "Fallen palm found in P18B; Ganoderma symptoms (fruiting bodies, unopened spears, hanging fronds) seen in young mature areas: debole severely infected or dead palms; regular census.",
+      "src": "Agro 2/2026"
+     },
+     {
+      "k": "Bagworm Oct 2026",
+      "v": "No recurrence of bagworm since 2025.",
+      "src": "Agro 2/2026"
+     },
      {
       "k": "Rats Apr 2026",
       "v": "Rat attacks prevalent; random census at the visit above 20%. Estate censuses in P18 not done regularly. Rat-damaged bunches in P18A. Immediate systematic baiting programme advised.",
@@ -2469,7 +3264,8 @@
        "Rat attacks prevalent; random census at the visit above 20%",
        "Estate censuses in P18 not done regularly; rat-damaged bunches in P18A",
        "Immediate systematic baiting programme advised"
-      ]
+      ],
+      "hide": true
      },
      {
       "k": "Rat baiting (May 2025–Apr 2026)",
@@ -2514,6 +3310,28 @@
     ],
     "yield": [
      {
+      "k": "Yield May–Sep 2026 vs May–Sep 2025",
+      "v": "P18: 10.83 t/ha in May–Sep 2026 (FY2026/27, 5 months) vs 11.77 t/ha in May–Sep 2025 (-7.94% printed); area 100.68 ha in the table. Only prime mature planting; nearly 11 t/ha in five months is acceptable. Thinning recommended for canopy and leaf area index.",
+      "src": "Agro 2/2026",
+      "stats": [
+       {
+        "l": "FFB yield",
+        "v": "10.83 t/ha",
+        "d": "May–Sep 2026 · 11.77 May–Sep 2025"
+       },
+       {
+        "l": "Change",
+        "v": "-7.94%",
+        "d": "as printed"
+       }
+      ],
+      "note": "Agro Table 13, 100.68 ha (excl. field roads)",
+      "pts": [
+       "Only prime mature planting; nearly 11 t/ha in five months is acceptable",
+       "Thinning recommended for canopy and leaf area index"
+      ]
+     },
+     {
       "k": "Yield FY2025/26 (May 2025–Apr 2026)",
       "v": "25.71 t/ha on 100.68 ha vs 27.69 t/ha in FY2024/25 (-7.70% printed); the only planting to fall but close to its potential. Thinning recommended to lift leaf area index and sustain yields.",
       "src": "Agro 1/2026",
@@ -2531,7 +3349,8 @@
       "pts": [
        "Only planting to fall, but close to its potential",
        "Thinning recommended to lift leaf area index and sustain yields"
-      ]
+      ],
+      "hide": true
      },
      {
       "k": "Yield May–Nov 2025",
@@ -2571,6 +3390,66 @@
     ],
     "harvesting": [
      {
+      "k": "Harvest interval May–Sep 2026",
+      "v": "Field 2018 monthly harvesting interval (Table 9, FY2026/27): May 2026 10-11 days, Jun 2026 10-13 days, Jul 2026 13-15 days, Aug 2026 15-18 days, Sep 2026 19-20 days.",
+      "src": "Agro 2/2026",
+      "tbl": {
+       "cols": [
+        "Month",
+        "Interval"
+       ],
+       "rows": [
+        [
+         "May 2026",
+         "10-11 days"
+        ],
+        [
+         "Jun 2026",
+         "10-13 days"
+        ],
+        [
+         "Jul 2026",
+         "13-15 days"
+        ],
+        [
+         "Aug 2026",
+         "15-18 days"
+        ],
+        [
+         "Sep 2026",
+         "19-20 days"
+        ]
+       ]
+      },
+      "note": "Estate records, FY2026/27"
+     },
+     {
+      "k": "Harvesting rounds May–Sep 2026",
+      "v": "Field 2018: 10 cumulative harvesting rounds to Sep 2026 (5 months), 80% of target.",
+      "src": "Agro 2/2026",
+      "stats": [
+       {
+        "l": "Rounds to Sep 2026",
+        "v": "10",
+        "d": "5 months"
+       },
+       {
+        "l": "Of target",
+        "v": "80%"
+       }
+      ]
+     },
+     {
+      "k": "Crop recovery Oct 2026",
+      "v": "Intervals extended up to 20 days Jul–Sep 2026 per estate records, but satisfactory at the visit; no delays in random checks of P18B and P18C; acceptable crop quality in P18B. Keep intervals at 12 days or less.",
+      "src": "Agro 2/2026",
+      "pts": [
+       "Intervals up to 20 days Jul–Sep 2026 (estate records)",
+       "No delays seen in P18B, P18C; crop quality acceptable in P18B",
+       "Target 12 days or less"
+      ]
+     },
+     {
       "k": "Harvesting FY2025/26 (May 2025–Apr 2026)",
       "v": "3.00 rounds in Apr 2026, 29.00 rounds to date, interval 10–13 days. Harvesters 2.35 t/man-day at RM38.00/t, earning RM100.27/day.",
       "src": "PA 1/2026",
@@ -2605,6 +3484,16 @@
     ],
     "pruning": [
      {
+      "k": "Pruning Oct 2026",
+      "v": "Pruning up to date; over-pruning has noticeably declined in P18. Sporadic premature frond snapping in the lowest whorl in P18C, probably dry weather; prune carefully there. Frond stacking unsatisfactory on terraces (P18, P20, P22).",
+      "src": "Agro 2/2026",
+      "pts": [
+       "Up to date; over-pruning noticeably reduced",
+       "Premature frond snapping in P18C (lowest whorl, likely dry weather)",
+       "Poor frond stacking on terraces"
+      ]
+     },
+     {
       "k": "Pruning FY2025/26 (May 2025–Apr 2026)",
       "v": "4 rounds on 100.68 ha, 100% each.",
       "src": "PA 1/2026"
@@ -2621,6 +3510,62 @@
      }
     ],
     "nutrients": [
+     {
+      "k": "Leaf analysis Apr 2026",
+      "v": "Leaf samples taken Apr 2026 (Budi-JS Laboratory, received 30 Apr 2026, results sent 13 Jun 2026; % DM, B ppm): A N 2.79, P 0.161, K 1.06, Mg 0.33, Ca 0.53, B 16.06; B N 2.80, P 0.161, K 1.02, Mg 0.33, Ca 0.57, B 16.72; C N 2.80, P 0.159, K 1.00, Mg 0.29, Ca 0.56, B 17.18. Agronomist: leaf N improved in P18; P slightly suboptimal in P18C; no K or Mg deficiency; B acceptable.",
+      "src": "Agro 2/2026",
+      "tbl": {
+       "cols": [
+        "Element",
+        "A",
+        "B",
+        "C"
+       ],
+       "rows": [
+        [
+         "N %",
+         "2.79",
+         "2.80",
+         "2.80"
+        ],
+        [
+         "P %",
+         "0.161",
+         "0.161",
+         "0.159"
+        ],
+        [
+         "K %",
+         "1.06",
+         "1.02",
+         "1.00"
+        ],
+        [
+         "Mg %",
+         "0.33",
+         "0.33",
+         "0.29"
+        ],
+        [
+         "Ca %",
+         "0.53",
+         "0.57",
+         "0.56"
+        ],
+        [
+         "B ppm",
+         "16.06",
+         "16.72",
+         "17.18"
+        ]
+       ]
+      },
+      "note": "Sampled Apr 2026, results 13 Jun 2026 (% DM)",
+      "pts": [
+       "Leaf N improved in P18; P slightly suboptimal in P18C",
+       "No K or Mg deficiency; B acceptable"
+      ]
+     },
      {
       "k": "Leaf analysis Jun 2025",
       "v": "Sampled 21 Jun 2025 (% DM; B ppm): P18/A N 2.51, P 0.163, K 1.04, Mg 0.31, Ca 0.57, B 18.02; P18/B N 2.77, P 0.166, K 1.02, Mg 0.29, Ca 0.53, B 18.17; P18/C N 2.52, P 0.160, K 1.04, Mg 0.33, Ca 0.60, B 18.40. Agronomist: N below the desired range; P, K, Mg, B acceptable, P and K improved.",
@@ -2667,7 +3612,7 @@
          "B ppm",
          "18.02",
          "18.17",
-         "18.40."
+         "18.40"
         ]
        ]
       },
@@ -2676,7 +3621,8 @@
      {
       "k": "Leaf sampling Apr 2026",
       "v": "Leaf samples taken from each young mature field in Apr 2026; results to come in the next report.",
-      "src": "Agro 1/2026"
+      "src": "Agro 1/2026",
+      "hide": true
      },
      {
       "k": "K deficiency Dec 2025",
@@ -2685,6 +3631,33 @@
      }
     ],
     "field": [
+     {
+      "k": "Palm census Sep 2026",
+      "v": "Field 2018: 19,138 palms; stand 179 palms/ha now vs 182 previous (-1.65%), census data updated for all mature plantings (Table 4). High density from close planting; systematic thinning when canopies overlap (8–10 years); estate identifying palms and reviewing patterns.",
+      "src": "Agro 2/2026",
+      "stats": [
+       {
+        "l": "Palms",
+        "v": "19,138"
+       },
+       {
+        "l": "SPH now",
+        "v": "179",
+        "d": "182 previous (-1.65%)"
+       }
+      ],
+      "note": "Agronomist: 'previous SPH' differs from the 1-2026 data; estate to re-verify census",
+      "pts": [
+       "High density from close planting",
+       "Thin when canopies overlap (8–10 years)",
+       "Estate identifying palms and reviewing thinning patterns"
+      ]
+     },
+     {
+      "k": "Laterite areas Oct 2026",
+      "v": "Growth restricted in lateritic, gravelly areas (smaller canopies, shorter trunks) in P18 and P20; apply EFB or compost there.",
+      "src": "Agro 2/2026"
+     },
      {
       "k": "Palm density and thinning 2026",
       "v": "Census 18 Jul 2024: 170 palms/ha vs 190 previously (-11%); PA Table 1 still shows 190 SPH. Hexagonal thinning recommended (target 160 palms/ha per PA); palms marked for removal; remove abnormal and unproductive palms first.",
@@ -2776,72 +3749,134 @@
      ]
     },
     "progress": {
-     "manuring": [
-      {
-       "k": "Mix B rd 1 · May",
-       "pct": 100,
-       "note": "done 5 months late",
-       "src": "Agro 1/2026",
-       "calc": false
-      },
-      {
-       "k": "Mix B rd 4",
-       "pct": 0,
-       "note": "pending in P18A–C",
-       "src": "Agro 1/2026",
-       "calc": false
-      }
-     ],
-     "manuringPeriod": "FY2025/26 rounds, estate records to Mar 2026 (FY2026/27 not yet reported)",
      "spraying": [
       {
-       "k": "Circle & path spraying",
+       "k": "Inter-row weeding rd 1",
        "pct": 100,
-       "note": "302.04 ha · 3 rds",
-       "src": "PA 1/2026",
+       "note": "1st round",
+       "src": "Agro 2/2026",
        "calc": false
       },
       {
-       "k": "Selective spraying",
+       "k": "Circle weeding rd 1",
        "pct": 100,
-       "note": "302.04 ha · 3 rds",
-       "src": "PA 1/2026",
+       "note": "1st round",
+       "src": "Agro 2/2026",
        "calc": false
       }
      ],
-     "sprayingPeriod": "FY2025/26 (May 2025–Apr 2026), latest the reports cover"
+     "sprayingPeriod": "FY2026/27 to Sep 2026",
+     "manuring": [
+      {
+       "k": "Mix B rd 1 (May)",
+       "pct": 100,
+       "note": "P18A–C done 2–3 months late",
+       "src": "Agro 2/2026",
+       "calc": false
+      }
+     ],
+     "manuringPeriod": "FY2026/27 first half (Oct 2026 visit)"
+    },
+    "fertNext": {
+     "year": "FY2027/28",
+     "rows": [
+      {
+       "k": "May '27",
+       "v": "Mix B 2,500 g/palm (A, B, C; AAR clone)",
+       "src": "Agro 2/2026"
+      },
+      {
+       "k": "Aug '27",
+       "v": "Mix B 2,200 g/palm",
+       "src": "Agro 2/2026"
+      },
+      {
+       "k": "Sep '27",
+       "v": "RP 2,000 g/palm",
+       "src": "Agro 2/2026"
+      },
+      {
+       "k": "Nov '27",
+       "v": "Mix B 2,500 g/palm",
+       "src": "Agro 2/2026"
+      },
+      {
+       "k": "Feb '28",
+       "v": "Mix B 2,200 g/palm",
+       "src": "Agro 2/2026"
+      },
+      {
+       "k": "Note: areas",
+       "v": "A 28.00 ha (12.98 / 11.42 / 10.39 mt), B 39.33 ha (18.96 / 16.68 / 15.16 mt), C 33.35 ha (15.91 / 14.00 / 12.73 mt) for the 2,500 g, 2,200 g and RP rounds.",
+       "src": "Agro 2/2026"
+      }
+     ]
+    },
+    "fertPrev": {
+     "year": "FY2025/26",
+     "rows": [
+      {
+       "k": "May '25",
+       "v": "Mix B 1,750 g/palm (A, B, C)",
+       "src": "Agro 2/2024"
+      },
+      {
+       "k": "Aug '25",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 2/2024"
+      },
+      {
+       "k": "Sep '25",
+       "v": "RP 2,000 g/palm",
+       "src": "Agro 2/2024"
+      },
+      {
+       "k": "Nov '25",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 2/2024"
+      },
+      {
+       "k": "Feb '26",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 2/2024"
+      },
+      {
+       "k": "Note: compost",
+       "v": "Compost 10 mt/ha scheduled for December 2024 and 2025.",
+       "src": "Agro 2/2024"
+      }
+     ]
     }
    },
    "yhist": {
     "years": {
+     "2022": 8.83,
+     "2023": 15.98,
+     "2024": 24.85,
      "2025": 27.69,
      "2026": 25.71
     },
-    "src": "Agro 1/2026 Table 16 (FY2024/25–FY2025/26); Agro 2/2025 Table 12 is May–Nov only"
+    "src": "Agro 2/2024 Appendix 3 (FY2021/22–FY2023/24, whole year) · Agro 1/2026 Table 16 (FY2024/25–FY2025/26)"
    }
   },
   {
    "id": "P2020",
    "ha": 139.2,
-   "sph": 137,
+   "sph": 138,
    "planted": "2020",
    "status": "Young mature",
-   "ytd": 18.94,
+   "ytd": 8.67,
    "est": null,
-   "prevYtd": 13.41,
+   "prevYtd": 8.14,
    "fert": "A, B: Mix B 2000 g (May, Aug) + RP 2000 g (Sep) + Mix B 2000 g (Nov, Feb); C: Mix B 1700 g (May, Aug) + RP 2000 g + Mix B 2000 g (Nov, Feb) (FY2026/27)",
    "notes": [
     {
-     "src": "Agro 1/2026",
-     "text": "FY2025/26 18.94 t/ha vs 13.41 (+41%; Agro prints +29.20%); target over 22 t/ha in FY2026/27."
+     "src": "Agro 2/2026",
+     "text": "May–Sep 2026 8.67 t/ha vs 8.14 (+6.48%); expected over 22 t/ha in FY2026/27; 9.6 rounds (77% of target)."
     },
     {
-     "src": "Agro 1/2026",
-     "text": "Small palms on gravelly hill soils; K and Mg deficiency in P20B and P20D; over-pruning and fronds in circles."
-    },
-    {
-     "src": "Agro 1/2026",
-     "text": "Circle weeding 33% and inter-row 63% as of Mar 2026; dense grasses block crop evacuation in low-lying parts."
+     "src": "Agro 2/2026",
+     "text": "Rat damage 42% in Jul 2026, 12% in Sep; over-pruning and loose fruit left in P20C."
     }
    ],
    "detail": {
@@ -2883,7 +3918,12 @@
     ],
     "spraying": [
      {
-      "k": "Circle & path spraying (May 2025–Apr 2026)",
+      "k": "Weeding Oct 2026",
+      "v": "Acceptable circles in P20A and P20C; satisfactory inter-rows in P20A and P20C. Path spraying with glyphosate advised in low-lying areas with dense soft grasses.",
+      "src": "Agro 2/2026"
+     },
+     {
+      "k": "Circle & path spraying FY2025/26 (from May 2025)",
       "v": "139.2 ha: 417.60 of 417.6 ha (100%), 3 of 3 rounds in 12 months to Apr 2026. Clean palm circles in 2020A.",
       "src": "PA 1/2026",
       "stats": [
@@ -2915,7 +3955,8 @@
         "d": "one round done"
        }
       ],
-      "note": "Estate progress report. Circles acceptable. Dense soft grasses in low-lying P20A, P20B obstruct crop evacuation; knapsack glyphosate path spraying advised"
+      "note": "Estate progress report. Circles acceptable. Dense soft grasses in low-lying P20A, P20B obstruct crop evacuation; knapsack glyphosate path spraying advised",
+      "hide": true
      },
      {
       "k": "Weeding Dec 2025",
@@ -2925,13 +3966,58 @@
        "One inter-row round done; circle weeding 50% (one of two rounds)",
        "Ageratum and overgrown grasses in palm circles"
       ]
+     },
+     {
+      "k": "Spraying FY2025/26 (from May 2025)",
+      "v": "May 2025–Apr 2026: Selective spraying 100% (417.6 ha · 3 rds).",
+      "src": "PA 1/2026",
+      "tbl": {
+       "cols": [
+        "Type",
+        "%",
+        "Detail"
+       ],
+       "rows": [
+        [
+         "Selective",
+         "100%",
+         "417.6 ha · 3 rds"
+        ]
+       ]
+      }
      }
     ],
     "pests": [
      {
+      "k": "Rat census Jul–Sep 2026",
+      "v": "Field 2020 (139.2 ha): 42% damage in Jul 2026, baiting in Aug 2026, 12% in Sep 2026. Fresh rat damage still sighted in P20A.",
+      "src": "Agro 2/2026",
+      "stats": [
+       {
+        "l": "Jul 2026",
+        "v": "42%"
+       },
+       {
+        "l": "Aug 2026",
+        "v": "Baiting"
+       },
+       {
+        "l": "Sep 2026",
+        "v": "12%"
+       }
+      ],
+      "note": "Fresh damage in P20A at the visit"
+     },
+     {
+      "k": "Ganoderma Oct 2026",
+      "v": "Fallen palm found in P20C; debole severely infected or dead palms; regular census.",
+      "src": "Agro 2/2026"
+     },
+     {
       "k": "Rats Apr 2026",
       "v": "Rat-damaged bunches in P20A and P20B; estate censuses in P20 not done regularly. Systematic baiting advised.",
-      "src": "Agro 1/2026"
+      "src": "Agro 1/2026",
+      "hide": true
      },
      {
       "k": "Rat baiting (May 2025–Apr 2026)",
@@ -2958,6 +4044,27 @@
     ],
     "yield": [
      {
+      "k": "Yield May–Sep 2026 vs May–Sep 2025",
+      "v": "P20: 8.67 t/ha in May–Sep 2026 (FY2026/27, 5 months) vs 8.14 t/ha in May–Sep 2025 (+6.48% printed); area 138.8 ha in the table. Satisfactory; expected to exceed 22 t/ha in FY2026/27.",
+      "src": "Agro 2/2026",
+      "stats": [
+       {
+        "l": "FFB yield",
+        "v": "8.67 t/ha",
+        "d": "May–Sep 2026 · 8.14 May–Sep 2025"
+       },
+       {
+        "l": "Change",
+        "v": "+6.48%",
+        "d": "as printed"
+       }
+      ],
+      "note": "Agro Table 13, 138.8 ha (excl. field roads)",
+      "pts": [
+       "Satisfactory; expected to exceed 22 t/ha in FY2026/27."
+      ]
+     },
+     {
       "k": "Yield FY2025/26 (May 2025–Apr 2026)",
       "v": "18.94 t/ha on 139.2 ha vs 13.41 t/ha in FY2024/25 (+29.20% printed), largely age-related; target over 22 t/ha in FY2026/27.",
       "src": "Agro 1/2026",
@@ -2975,7 +4082,8 @@
       "pts": [
        "Largely age-related",
        "Target over 22 t/ha in FY2026/27"
-      ]
+      ],
+      "hide": true
      },
      {
       "k": "Yield May–Nov 2025",
@@ -3026,6 +4134,66 @@
     ],
     "harvesting": [
      {
+      "k": "Harvest interval May–Sep 2026",
+      "v": "Field 2020 monthly harvesting interval (Table 9, FY2026/27): May 2026 10-11 days, Jun 2026 11-13 days, Jul 2026 13-17 days, Aug 2026 14-16 days, Sep 2026 19-20 days.",
+      "src": "Agro 2/2026",
+      "tbl": {
+       "cols": [
+        "Month",
+        "Interval"
+       ],
+       "rows": [
+        [
+         "May 2026",
+         "10-11 days"
+        ],
+        [
+         "Jun 2026",
+         "11-13 days"
+        ],
+        [
+         "Jul 2026",
+         "13-17 days"
+        ],
+        [
+         "Aug 2026",
+         "14-16 days"
+        ],
+        [
+         "Sep 2026",
+         "19-20 days"
+        ]
+       ]
+      },
+      "note": "Estate records, FY2026/27"
+     },
+     {
+      "k": "Harvesting rounds May–Sep 2026",
+      "v": "Field 2020: 9.6 cumulative harvesting rounds to Sep 2026 (5 months), 77% of target.",
+      "src": "Agro 2/2026",
+      "stats": [
+       {
+        "l": "Rounds to Sep 2026",
+        "v": "9.6",
+        "d": "5 months"
+       },
+       {
+        "l": "Of target",
+        "v": "77%"
+       }
+      ]
+     },
+     {
+      "k": "Crop recovery Oct 2026",
+      "v": "No harvesting delays in random checks of P20C and acceptable crop quality, but loose fruits left in palm circles in P20C; tighten supervision. Keep intervals at 12 days or less.",
+      "src": "Agro 2/2026",
+      "pts": [
+       "Loose fruits left in P20C palm circles",
+       "Crop quality acceptable in P20C",
+       "Target interval 12 days or less"
+      ]
+     },
+     {
       "k": "Harvesting FY2025/26 (May 2025–Apr 2026)",
       "v": "3.30 rounds in Apr 2026, 27.80 rounds to date, interval 10–13 days. Listed as field 2019: harvesters 1.53 t/man-day at RM65.00/t, earning RM109.38/day.",
       "src": "PA 1/2026",
@@ -3059,6 +4227,16 @@
     ],
     "pruning": [
      {
+      "k": "Pruning Oct 2026",
+      "v": "Pruning up to date and quality improved, but over-pruning still evident in P20 (keep at least two fronds below the lowest bunch). Frond stacking unsatisfactory on terraces.",
+      "src": "Agro 2/2026",
+      "pts": [
+       "Up to date; quality improved",
+       "Over-pruning still evident: keep two subtending fronds",
+       "Poor frond stacking on terraces"
+      ]
+     },
+     {
       "k": "Pruning FY2025/26 (May 2025–Apr 2026)",
       "v": "4 rounds on 139.2 ha, 100% each.",
       "src": "PA 1/2026"
@@ -3071,10 +4249,73 @@
        "Up to date, but over-pruning in P20; pruned fronds left in circles (P20B)",
        "Keep at least two fronds below the lowest bunches; cut close to trunk",
        "Stack on terrace lips or between palms on backslopes"
-      ]
+      ],
+      "hide": true
      }
     ],
     "nutrients": [
+     {
+      "k": "Leaf analysis Apr 2026",
+      "v": "Leaf samples taken Apr 2026 (Budi-JS Laboratory, received 30 Apr 2026, results sent 13 Jun 2026; % DM, B ppm): A N 2.63, P 0.163, K 1.06, Mg 0.34, Ca 0.57, B 17.71; B N 2.74, P 0.163, K 1.08, Mg 0.34, Ca 0.54, B 16.39; C N 2.70, P 0.163, K 1.06, Mg 0.33, Ca 0.56, B 17.05; D N 2.75, P 0.163, K 1.06, Mg 0.35, Ca 0.56, B 17.38. Agronomist: leaf N improved in P20; no significant deficiency.",
+      "src": "Agro 2/2026",
+      "tbl": {
+       "cols": [
+        "Element",
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "rows": [
+        [
+         "N %",
+         "2.63",
+         "2.74",
+         "2.70",
+         "2.75"
+        ],
+        [
+         "P %",
+         "0.163",
+         "0.163",
+         "0.163",
+         "0.163"
+        ],
+        [
+         "K %",
+         "1.06",
+         "1.08",
+         "1.06",
+         "1.06"
+        ],
+        [
+         "Mg %",
+         "0.34",
+         "0.34",
+         "0.33",
+         "0.35"
+        ],
+        [
+         "Ca %",
+         "0.57",
+         "0.54",
+         "0.56",
+         "0.56"
+        ],
+        [
+         "B ppm",
+         "17.71",
+         "16.39",
+         "17.05",
+         "17.38"
+        ]
+       ]
+      },
+      "note": "Sampled Apr 2026, results 13 Jun 2026 (% DM)",
+      "pts": [
+       "Agronomist: leaf N improved in P20; no significant deficiency."
+      ]
+     },
      {
       "k": "Leaf analysis Jun 2025",
       "v": "Sampled 21 Jun 2025 (% DM; B ppm): P20/A N 2.69, P 0.164, K 1.12, Mg 0.30, Ca 0.61, B 16.56; P20/B N 2.64, P 0.163, K 1.06, Mg 0.33, Ca 0.65, B 26.57; P20/C N 2.66, P 0.170, K 1.00, Mg 0.33, Ca 0.69, B 26.80. Agronomist: N below the desired range; P, K, Mg, B acceptable.",
@@ -3130,15 +4371,42 @@
      {
       "k": "Deficiency symptoms 2026",
       "v": "Mild K and Mg deficiency in localised areas (Mg in P20B and P20D), likely leaching; boron symptoms minimal.",
-      "src": "Agro 1/2026"
+      "src": "Agro 1/2026",
+      "hide": true
      },
      {
       "k": "Leaf sampling Apr 2026",
       "v": "Leaf samples taken from each young mature field in Apr 2026; results to come in the next report.",
-      "src": "Agro 1/2026"
+      "src": "Agro 1/2026",
+      "hide": true
      }
     ],
     "field": [
+     {
+      "k": "Palm census Sep 2026",
+      "v": "Field 2020: 19,062 palms; stand 138 palms/ha now vs 125 previous (+10.40%), census data updated for all mature plantings (Table 4). SPH up after supplying and infilling, but still below the 148 palms/ha target.",
+      "src": "Agro 2/2026",
+      "stats": [
+       {
+        "l": "Palms",
+        "v": "19,062"
+       },
+       {
+        "l": "SPH now",
+        "v": "138",
+        "d": "125 previous (+10.40%)"
+       }
+      ],
+      "note": "Agronomist: 'previous SPH' differs from the 1-2026 data; estate to re-verify census",
+      "pts": [
+       "SPH up after supplying and infilling, but still below the 148 palms/ha target."
+      ]
+     },
+     {
+      "k": "Laterite areas Oct 2026",
+      "v": "Growth restricted in lateritic, gravelly areas (smaller canopies, shorter trunks); apply EFB or compost there.",
+      "src": "Agro 2/2026"
+     },
      {
       "k": "Hilly areas 2026",
       "v": "Palms on gravelly hill and laterite soils noticeably small for their age, short trunks, low sex ratio; EFB mulching or compost strongly recommended.",
@@ -3146,7 +4414,8 @@
       "pts": [
        "Palms on gravelly hill and laterite soils small for age; short trunks; low sex ratio",
        "EFB mulching or compost strongly recommended"
-      ]
+      ],
+      "hide": true
      },
      {
       "k": "Palm census and supplying 2026",
@@ -3156,7 +4425,8 @@
        "Census 18 Jul 2024: 146 palms/ha (PA Table 1: 137 SPH)",
        "Vacant points supplied in P20A; update census after supplying",
        "Supplies get CRF and RP at planting, half main-field dose in year two"
-      ]
+      ],
+      "hide": true
      },
      {
       "k": "Sub-blocks Mar 2026",
@@ -3245,79 +4515,132 @@
      ]
     },
     "progress": {
-     "manuring": [
-      {
-       "k": "Mix B rd 1 · May",
-       "pct": 100,
-       "note": "done 5 months late",
-       "src": "Agro 1/2026",
-       "calc": false
-      },
-      {
-       "k": "Mix B rd 3",
-       "pct": 100,
-       "note": "done 2 months late",
-       "src": "Agro 1/2026",
-       "calc": false
-      },
-      {
-       "k": "Mix B rd 4",
-       "pct": 0,
-       "note": "pending in P20A–D",
-       "src": "Agro 1/2026",
-       "calc": false
-      }
-     ],
-     "manuringPeriod": "FY2025/26 rounds, estate records to Mar 2026 (FY2026/27 not yet reported)",
      "spraying": [
       {
-       "k": "Circle & path spraying",
+       "k": "Inter-row weeding rd 1",
        "pct": 100,
-       "note": "417.6 ha · 3 rds",
-       "src": "PA 1/2026",
+       "note": "1st round",
+       "src": "Agro 2/2026",
        "calc": false
       },
       {
-       "k": "Selective spraying",
+       "k": "Circle weeding rd 1",
        "pct": 100,
-       "note": "417.6 ha · 3 rds",
-       "src": "PA 1/2026",
+       "note": "1st round",
+       "src": "Agro 2/2026",
        "calc": false
       }
      ],
-     "sprayingPeriod": "FY2025/26 (May 2025–Apr 2026), latest the reports cover"
+     "sprayingPeriod": "FY2026/27 to Sep 2026",
+     "manuring": [
+      {
+       "k": "Mix B rd 1 (May)",
+       "pct": 100,
+       "note": "P20C done 2–3 months late",
+       "src": "Agro 2/2026",
+       "calc": false
+      }
+     ],
+     "manuringPeriod": "FY2026/27 first half (Oct 2026 visit)"
+    },
+    "fertNext": {
+     "year": "FY2027/28",
+     "rows": [
+      {
+       "k": "May '27",
+       "v": "Mix B 2,200 g/palm (A, B); 2,000 g/palm (C)",
+       "src": "Agro 2/2026"
+      },
+      {
+       "k": "Aug '27",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 2/2026"
+      },
+      {
+       "k": "Sep '27",
+       "v": "RP 2,000 g/palm",
+       "src": "Agro 2/2026"
+      },
+      {
+       "k": "Nov '27",
+       "v": "Mix B 2,200 g/palm (A, B); 2,000 g/palm (C)",
+       "src": "Agro 2/2026"
+      },
+      {
+       "k": "Feb '28",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 2/2026"
+      },
+      {
+       "k": "Note: areas",
+       "v": "A 57.73 ha, B 38.93 ha, C 42.54 ha (planted Jan 2020). Qty: A 16.11 mt (2,200 g rounds) and 14.65 mt; B 12.55 and 11.41 mt; C 12.07 mt per round.",
+       "src": "Agro 2/2026"
+      }
+     ]
+    },
+    "fertPrev": {
+     "year": "FY2025/26",
+     "rows": [
+      {
+       "k": "May '25",
+       "v": "Mix B 1,500 g/palm (A–D)",
+       "src": "Agro 2/2024"
+      },
+      {
+       "k": "Aug '25",
+       "v": "Mix B 1,750 g/palm",
+       "src": "Agro 2/2024"
+      },
+      {
+       "k": "Sep '25",
+       "v": "RP 2,000 g/palm",
+       "src": "Agro 2/2024"
+      },
+      {
+       "k": "Nov '25",
+       "v": "Mix B 1,750 g/palm",
+       "src": "Agro 2/2024"
+      },
+      {
+       "k": "Feb '26",
+       "v": "Mix B 1,750 g/palm",
+       "src": "Agro 2/2024"
+      },
+      {
+       "k": "Note: compost",
+       "v": "Compost 10 mt/ha scheduled for December 2024 / January 2025 and 2026.",
+       "src": "Agro 2/2024"
+      }
+     ]
     }
    },
    "yhist": {
     "years": {
+     "2024": 7.51,
      "2025": 13.41,
      "2026": 18.94
     },
-    "src": "Agro 1/2026 Table 16 (FY2024/25–FY2025/26); Agro 2/2025 Table 12 is May–Nov only"
+    "src": "Agro 2/2024 Appendix 3 (FY2021/22–FY2023/24, whole year) · Agro 1/2026 Table 16 (FY2024/25–FY2025/26)"
    }
   },
   {
    "id": "P2022",
    "ha": 157.52,
-   "sph": 149,
+   "sph": 142,
    "planted": "2022",
    "status": "Young mature",
-   "ytd": 13.17,
+   "ytd": 7.35,
    "est": null,
-   "prevYtd": 1.07,
+   "prevYtd": 5.88,
    "fert": "Mix B 1500 g (May) + RP 2000 g (Jul) + Mix B 1700 g (Aug) + Mix B 1700 g (Nov) + Mix B 1700 g (Feb) (FY2026/27)",
    "notes": [
     {
-     "src": "Agro 1/2026",
-     "text": "First full harvesting year: 13.17 t/ha vs 1.07 (Agro prints +91.90%); stunted palms on silty waterlogged soils with low N, P, Mg."
+     "src": "Agro 2/2026",
+     "text": "May–Sep 2026 7.35 t/ha vs 5.88 (+24.93%); at least 18 t/ha expected in FY2026/27."
     },
     {
-     "src": "Agro 1/2026",
-     "text": "Under-pruned with long frond butts and fronds in circles; Nephrolepis in circles; inter-row weeding only 13%."
-    },
-    {
-     "src": "Agro 1/2026",
-     "text": "Heavy rat damage; one baiting round on 15 Apr 2026 with no bait replacement; no census done."
+     "src": "Agro 2/2026",
+     "text": "Pruning still below standard; silty waterlogged patches with limited drainage progress; rat damage 38% to 8% after Aug baiting."
     },
     {
      "src": "PA 1/2026",
@@ -3362,6 +4685,15 @@
     ],
     "spraying": [
      {
+      "k": "Weeding Oct 2026",
+      "v": "Broadleaf weeds and noxious fern still sporadic, particularly in P22A (spot spray); Nephrolepis biserrata in P22 palm circles effectively reduced.",
+      "src": "Agro 2/2026",
+      "pts": [
+       "Broadleaf weeds and noxious fern in P22A: spot spray",
+       "Nephrolepis in P22 circles effectively reduced"
+      ]
+     },
+     {
       "k": "Weeding status Mar 2026",
       "v": "Estate progress report: inter-row/selective 13% (two rounds done), palm circle 120% (five rounds, one more than budget). Circles not fully satisfactory: Nephrolepis biserrata (ferns) encroaching in P22A, B, C and obstructing harvesting; scattered Clidemia hirta, wild brinjal, VOPs and lalang in P22A–C.",
       "src": "Agro 1/2026",
@@ -3377,7 +4709,8 @@
         "d": "five rounds, one over budget"
        }
       ],
-      "note": "Estate progress report. Nephrolepis biserrata encroaching in P22A, B, C and obstructing harvesting; scattered Clidemia, wild brinjal, VOPs, lalang"
+      "note": "Estate progress report. Nephrolepis biserrata encroaching in P22A, B, C and obstructing harvesting; scattered Clidemia, wild brinjal, VOPs, lalang",
+      "hide": true
      },
      {
       "k": "Weeding Dec 2025",
@@ -3388,9 +4721,53 @@
        "Circles encroached by Mucuna or overgrown; Mucuna dieback from over-spraying",
        "Lalang and wild brinjal where Mucuna absent"
       ]
+     },
+     {
+      "k": "Spraying FY2025/26 (from May 2025)",
+      "v": "May 2025–Apr 2026: Circle & path spraying 100% (472.56 ha · 3 rds); Selective spraying 100% (472.56 ha · 3 rds).",
+      "src": "PA 1/2026",
+      "tbl": {
+       "cols": [
+        "Type",
+        "%",
+        "Detail"
+       ],
+       "rows": [
+        [
+         "Circle & path",
+         "100%",
+         "472.56 ha · 3 rds"
+        ],
+        [
+         "Selective",
+         "100%",
+         "472.56 ha · 3 rds"
+        ]
+       ]
+      }
      }
     ],
     "pests": [
+     {
+      "k": "Rat census Jul–Sep 2026",
+      "v": "Field 2022 (157.52 ha): 38% damage in Jul 2026, baiting in Aug 2026, 8% in Sep 2026. Fresh rat damage still sighted in P22A.",
+      "src": "Agro 2/2026",
+      "stats": [
+       {
+        "l": "Jul 2026",
+        "v": "38%"
+       },
+       {
+        "l": "Aug 2026",
+        "v": "Baiting"
+       },
+       {
+        "l": "Sep 2026",
+        "v": "8%"
+       }
+      ],
+      "note": "Fresh damage in P22A at the visit"
+     },
      {
       "k": "Rats Apr 2026",
       "v": "Rat attacks prevalent; random census at the visit above 20%. No rat census done in P22. One baiting round on 15 Apr 2026 with no bait replacement since. Follow the baiting SOP: start after a harvesting round, 2nd-generation bait one per palm, replace every 7 days until uptake below 20%, systematic block-by-block baiting.",
@@ -3399,12 +4776,14 @@
        "Rat attacks prevalent; random census at the visit above 20%; no census in P22",
        "One baiting round on 15 Apr 2026; no bait replacement since",
        "SOP: start after harvesting, 2nd-gen bait one per palm, replace every 7 days until uptake below 20%"
-      ]
+      ],
+      "hide": true
      },
      {
       "k": "Bagworm 2026",
       "v": "Bagworm found in 2025 controlled by Dipel (Bt) fogging; no fresh signs in P22 at the Apr 2026 visit.",
-      "src": "Agro 1/2026"
+      "src": "Agro 1/2026",
+      "hide": true
      },
      {
       "k": "Dura palms (2024 census)",
@@ -3423,6 +4802,27 @@
     ],
     "yield": [
      {
+      "k": "Yield May–Sep 2026 vs May–Sep 2025",
+      "v": "P22: 7.35 t/ha in May–Sep 2026 (FY2026/27, 5 months) vs 5.88 t/ha in May–Sep 2025 (+24.93% printed); area 157.52 ha in the table. Rising with maturity; at least 18 t/ha expected in FY2026/27.",
+      "src": "Agro 2/2026",
+      "stats": [
+       {
+        "l": "FFB yield",
+        "v": "7.35 t/ha",
+        "d": "May–Sep 2026 · 5.88 May–Sep 2025"
+       },
+       {
+        "l": "Change",
+        "v": "+24.93%",
+        "d": "as printed"
+       }
+      ],
+      "note": "Agro Table 13, 157.52 ha (excl. field roads)",
+      "pts": [
+       "Rising with maturity; at least 18 t/ha expected in FY2026/27."
+      ]
+     },
+     {
       "k": "Yield FY2025/26 (May 2025–Apr 2026)",
       "v": "First full harvesting year: 13.17 t/ha on 157.52 ha vs 1.07 t/ha in FY2024/25 (difference printed 91.90%). Projected to rise in FY2026/27 if agronomic shortfalls are fixed. Low sex ratio and reduced bunch weight in stunted palms.",
       "src": "Agro 1/2026",
@@ -3440,7 +4840,8 @@
       "pts": [
        "First full harvesting year; projected to rise in FY2026/27 if agronomic shortfalls fixed",
        "Low sex ratio and reduced bunch weight in stunted palms"
-      ]
+      ],
+      "hide": true
      },
      {
       "k": "Yield May–Nov 2025",
@@ -3485,6 +4886,61 @@
     ],
     "harvesting": [
      {
+      "k": "Harvest interval May–Sep 2026",
+      "v": "Field 2022 monthly harvesting interval (Table 9, FY2026/27): May 2026 11 days, Jun 2026 10-11 days, Jul 2026 10-13 days, Aug 2026 12-15 days, Sep 2026 17-19 days.",
+      "src": "Agro 2/2026",
+      "tbl": {
+       "cols": [
+        "Month",
+        "Interval"
+       ],
+       "rows": [
+        [
+         "May 2026",
+         "11 days"
+        ],
+        [
+         "Jun 2026",
+         "10-11 days"
+        ],
+        [
+         "Jul 2026",
+         "10-13 days"
+        ],
+        [
+         "Aug 2026",
+         "12-15 days"
+        ],
+        [
+         "Sep 2026",
+         "17-19 days"
+        ]
+       ]
+      },
+      "note": "Estate records, FY2026/27"
+     },
+     {
+      "k": "Harvesting rounds May–Sep 2026",
+      "v": "Field 2022: 11.5 cumulative harvesting rounds to Sep 2026 (5 months), 92% of target.",
+      "src": "Agro 2/2026",
+      "stats": [
+       {
+        "l": "Rounds to Sep 2026",
+        "v": "11.5",
+        "d": "5 months"
+       },
+       {
+        "l": "Of target",
+        "v": "92%"
+       }
+      ]
+     },
+     {
+      "k": "Crop recovery Oct 2026",
+      "v": "No harvesting delays in random checks of P22B; acceptable crop quality in P22B. Keep intervals at 12 days or less.",
+      "src": "Agro 2/2026"
+     },
+     {
       "k": "Harvesting FY2025/26 (May 2025–Apr 2026)",
       "v": "2.20 rounds in Apr 2026, 27.40 rounds to date, interval 10–13 days. Harvesters 1.25 t/man-day at RM100.00/t, earning RM99.56/day.",
       "src": "PA 1/2026",
@@ -3518,6 +4974,16 @@
     ],
     "pruning": [
      {
+      "k": "Pruning Oct 2026",
+      "v": "Standard still below the desired level: excessive fronds retained (under-pruned, P22A), functional fronds removed during harvesting, pruned fronds left in palm circles; poor stacking on terraces. Remove excess fronds promptly, keep two subtending fronds, cut close to the trunk.",
+      "src": "Agro 2/2026",
+      "pts": [
+       "Under-pruned palms (P22A); excess fronds to remove",
+       "Functional fronds cut during harvesting",
+       "Pruned fronds left in circles; poor stacking on terraces"
+      ]
+     },
+     {
       "k": "Pruning 2026",
       "v": "Unsatisfactory: under-pruned palms with excess fronds (P22A), incomplete pruning (P22B), long frond butts, pruned fronds left in palm circles (P22A); desiccated fronds obstruct loose fruit collection. Complete pruning soon; cut close to trunk; avoid removing functional fronds. Not in the PA pruning table.",
       "src": "Agro 1/2026",
@@ -3526,10 +4992,83 @@
        "Long frond butts; pruned fronds left in circles (P22A)",
        "Complete pruning soon; cut close to trunk; keep functional fronds",
        "Not in the PA pruning table"
-      ]
+      ],
+      "hide": true
      }
     ],
     "nutrients": [
+     {
+      "k": "Leaf analysis Apr 2026",
+      "v": "Leaf samples taken Apr 2026 (Budi-JS Laboratory, received 30 Apr 2026, results sent 13 Jun 2026; % DM, B ppm): A N 2.77, P 0.159, K 1.00, Mg 0.30, Ca 0.57, B 16.12; B N 2.78, P 0.162, K 1.00, Mg 0.33, Ca 0.61, B 16.26; C N 2.84, P 0.161, K 1.06, Mg 0.35, Ca 0.58, B 16.32; D N 2.74, P 0.163, K 1.08, Mg 0.36, Ca 0.57, B 15.86. Agronomist: P slightly suboptimal in P22A; no K or Mg deficiency.",
+      "src": "Agro 2/2026",
+      "tbl": {
+       "cols": [
+        "Element",
+        "A",
+        "B",
+        "C",
+        "D"
+       ],
+       "rows": [
+        [
+         "N %",
+         "2.77",
+         "2.78",
+         "2.84",
+         "2.74"
+        ],
+        [
+         "P %",
+         "0.159",
+         "0.162",
+         "0.161",
+         "0.163"
+        ],
+        [
+         "K %",
+         "1.00",
+         "1.00",
+         "1.06",
+         "1.08"
+        ],
+        [
+         "Mg %",
+         "0.30",
+         "0.33",
+         "0.35",
+         "0.36"
+        ],
+        [
+         "Ca %",
+         "0.57",
+         "0.61",
+         "0.58",
+         "0.57"
+        ],
+        [
+         "B ppm",
+         "16.12",
+         "16.26",
+         "16.32",
+         "15.86"
+        ]
+       ]
+      },
+      "note": "Sampled Apr 2026, results 13 Jun 2026 (% DM)",
+      "pts": [
+       "Agronomist: P slightly suboptimal in P22A; no K or Mg deficiency."
+      ]
+     },
+     {
+      "k": "Deficiency symptoms Oct 2026",
+      "v": "Magnesium deficiency (yellowing older fronds) seen particularly in P22 (P22A), overall insignificant. Leaf analysis of the stunted palms on silty soils showed suboptimal N, P and Mg. Mild K and B symptoms, insignificant.",
+      "src": "Agro 2/2026",
+      "pts": [
+       "Mg yellowing of older fronds in P22A, insignificant overall",
+       "Stunted palms: suboptimal leaf N, P, Mg",
+       "Mild K and B symptoms, insignificant"
+      ]
+     },
      {
       "k": "Leaf analysis, stunted palms (2026)",
       "v": "Mean of stunted palms (% DM; B ppm): N 2.40, P 0.153, K 1.34, Mg 0.27, B 17.93. N, P and Mg suboptimal, consistent with poor uptake rather than fertiliser shortfall.",
@@ -3567,7 +5106,8 @@
      {
       "k": "Leaf sampling Apr 2026",
       "v": "Leaf samples taken from each young mature field in Apr 2026; results to come in the next report.",
-      "src": "Agro 1/2026"
+      "src": "Agro 1/2026",
+      "hide": true
      },
      {
       "k": "Boron Dec 2025",
@@ -3577,6 +5117,36 @@
     ],
     "field": [
      {
+      "k": "Palm census Sep 2026",
+      "v": "Field 2022: 23,517 palms; stand 142 palms/ha now vs 124 previous (+14.52%), census data updated for all mature plantings (Table 4). SPH up after supplying and infilling (supply palms seen in P22B).",
+      "src": "Agro 2/2026",
+      "stats": [
+       {
+        "l": "Palms",
+        "v": "23,517"
+       },
+       {
+        "l": "SPH now",
+        "v": "142",
+        "d": "124 previous (+14.52%)"
+       }
+      ],
+      "note": "Agronomist: 'previous SPH' differs from the 1-2026 data; estate to re-verify census",
+      "pts": [
+       "SPH up after supplying and infilling (supply palms seen in P22B)."
+      ]
+     },
+     {
+      "k": "Silty waterlogged soils Oct 2026",
+      "v": "A small proportion of P22 palms stunted on silty, compacted, waterlogged soil. Scupper drains, desilting and compost or EFB at 40 mt/ha were advised last visit, but limited progress; expedite. Subsoil manuring may be considered on hardpan areas.",
+      "src": "Agro 2/2026",
+      "pts": [
+       "Some palms stunted on silty, compacted, waterlogged soil",
+       "Drains and compost/EFB 40 mt/ha advised before: limited progress",
+       "Consider subsoil manuring on hardpan"
+      ]
+     },
+     {
       "k": "Stunted palms 2026",
       "v": "A small number of palms stunted (small fronds, slow trunk growth), pale or chlorotic, from marginal silty soils with waterlogging and compaction; stagnant water in palm circles of P22A and P22C. Advice: scupper drains and desilting, compost or EFB at 40 t/ha, subsoil manuring.",
       "src": "Agro 1/2026",
@@ -3584,7 +5154,8 @@
        "Few stunted palms: small fronds, slow trunk growth, pale or chlorotic",
        "Marginal silty soils with waterlogging and compaction; stagnant water in P22A, P22C",
        "Advice: scupper drains, desilting, compost or EFB at 40 t/ha, subsoil manuring"
-      ]
+      ],
+      "hide": true
      },
      {
       "k": "Palm census and supplying 2026",
@@ -3593,7 +5164,8 @@
       "pts": [
        "Census 18 Jul 2024: 148 palms/ha (PA Table 1: 149 SPH)",
        "Vacant points supplied in P22A; update census after supplying"
-      ]
+      ],
+      "hide": true
      },
      {
       "k": "Sub-blocks Mar 2026",
@@ -3677,40 +5249,110 @@
      ]
     },
     "progress": {
-     "manuring": [
-      {
-       "k": "Mix B rd 3",
-       "pct": 0,
-       "note": "pending in P22A–D",
-       "src": "Agro 1/2026",
-       "calc": false
-      },
-      {
-       "k": "Mix B rd 4",
-       "pct": 0,
-       "note": "pending in P22A–D",
-       "src": "Agro 1/2026",
-       "calc": false
-      }
-     ],
-     "manuringPeriod": "FY2025/26 rounds, estate records to Mar 2026 (FY2026/27 not yet reported)",
      "spraying": [
       {
-       "k": "Circle & path spraying",
+       "k": "Inter-row weeding rd 1",
        "pct": 100,
-       "note": "472.56 ha · 3 rds",
-       "src": "PA 1/2026",
+       "note": "1st round",
+       "src": "Agro 2/2026",
        "calc": false
       },
       {
-       "k": "Selective spraying",
+       "k": "Circle weeding rd 1",
        "pct": 100,
-       "note": "472.56 ha · 3 rds",
-       "src": "PA 1/2026",
+       "note": "1st round",
+       "src": "Agro 2/2026",
        "calc": false
       }
      ],
-     "sprayingPeriod": "FY2025/26 (May 2025–Apr 2026), latest the reports cover"
+     "sprayingPeriod": "FY2026/27 to Sep 2026",
+     "manuring": [
+      {
+       "k": "RP (Jul)",
+       "pct": 100,
+       "note": "P22D done 3 months late",
+       "src": "Agro 2/2026",
+       "calc": false
+      },
+      {
+       "k": "Mix B rd 2 (Aug)",
+       "pct": 100,
+       "note": "P22B–D done 2 months late",
+       "src": "Agro 2/2026",
+       "calc": false
+      }
+     ],
+     "manuringPeriod": "FY2026/27 first half (Oct 2026 visit)"
+    },
+    "fertNext": {
+     "year": "FY2027/28",
+     "rows": [
+      {
+       "k": "May '27",
+       "v": "Mix B 2,000 g/palm (A–D)",
+       "src": "Agro 2/2026"
+      },
+      {
+       "k": "Jul '27",
+       "v": "RP 2,000 g/palm",
+       "src": "Agro 2/2026"
+      },
+      {
+       "k": "Aug '27",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 2/2026"
+      },
+      {
+       "k": "Nov '27",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 2/2026"
+      },
+      {
+       "k": "Feb '28",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 2/2026"
+      },
+      {
+       "k": "Note: areas",
+       "v": "A 36.29 ha (10.64 mt per round), B 47.20 (14.33), C 34.95 (10.64), D 39.10 (11.43); planted Nov 2021.",
+       "src": "Agro 2/2026"
+      }
+     ]
+    },
+    "fertPrev": {
+     "year": "FY2025/26",
+     "rows": [
+      {
+       "k": "May '25",
+       "v": "Mix B 1,500 g/palm (A–D)",
+       "src": "Agro 2/2024"
+      },
+      {
+       "k": "Jul '25",
+       "v": "RP 2,000 g/palm",
+       "src": "Agro 2/2024"
+      },
+      {
+       "k": "Aug '25",
+       "v": "Mix B 1,500 g/palm",
+       "src": "Agro 2/2024"
+      },
+      {
+       "k": "Nov '25",
+       "v": "Mix B 1,500 g/palm",
+       "src": "Agro 2/2024"
+      },
+      {
+       "k": "Feb '26",
+       "v": "Mix B 1,500 g/palm",
+       "src": "Agro 2/2024"
+      },
+      {
+       "k": "Note: compost",
+       "v": "Compost 10 mt/ha scheduled for January–March 2025 and 2026.",
+       "src": "Agro 2/2024"
+      }
+     ]
     }
    },
    "yhist": {
@@ -3718,7 +5360,7 @@
      "2025": 1.07,
      "2026": 13.17
     },
-    "src": "Agro 1/2026 Table 16 (FY2024/25–FY2025/26); Agro 2/2025 Table 12 is May–Nov only"
+    "src": "Agro 2/2024 Appendix 3 (FY2021/22–FY2023/24, whole year) · Agro 1/2026 Table 16 (FY2024/25–FY2025/26)"
    }
   },
   {
@@ -3733,12 +5375,12 @@
    "fert": "A, D: COMP 800 g (Oct) + RP 1500 g (Nov) + COMP 1000 g (Jan) + COMP 1200 g (Apr); B, C: COMP 800 g (Jan) + RP 1500 g (Feb) + COMP 1000 g (Apr) (FY2026/27)",
    "notes": [
     {
-     "src": "PA 1/2026",
-     "text": "Ex 1998A/B/E and 2000A; planting completed by June 2025 at 148 SPH; census needed for vacant points."
+     "src": "Agro 2/2026",
+     "text": "Growth variable and most palms undersized; 3 ablation rounds and EFB 30 mt/ha advised; circle weeding overdue in places."
     },
     {
-     "src": "Agro 1/2026",
-     "text": "Watermelon intercrop; palm circles need weeding; 2.2 ha ex-nursery merged into PR25D."
+     "src": "PA 1/2026",
+     "text": "Ex 1998A/B/E and 2000A; planting completed by June 2025 at 148 SPH; census needed for vacant points."
     },
     {
      "src": "PA 1/2026",
@@ -3770,6 +5412,11 @@
     ],
     "spraying": [
      {
+      "k": "Circle weeding Oct 2026",
+      "v": "Overgrown palm circles in some sections (circle weeding overdue in certain sub-blocks); attend promptly. Where not intercropped, keep soft grasses as ground cover.",
+      "src": "Agro 2/2026"
+     },
+     {
       "k": "Weeding 2026",
       "v": "Watermelon intercrop, weeding by the contractor; elsewhere soft grasses to be kept. Palm circles need weeding (circle weeding delayed); watermelon plants encroaching into palm areas. Inter-rows acceptable.",
       "src": "Agro 1/2026",
@@ -3777,7 +5424,8 @@
        "Watermelon intercrop weeded by contractor; elsewhere keep soft grasses",
        "Circle weeding delayed; watermelon encroaching into palm areas",
        "Inter-rows acceptable"
-      ]
+      ],
+      "hide": true
      },
      {
       "k": "Circle spraying Jun 2026",
@@ -3800,6 +5448,16 @@
     ],
     "pests": [
      {
+      "k": "Pests Oct 2026",
+      "v": "Apogonia attack has declined noticeably (resume cypermethrin foliar spray if it returns). Oryctes attack localized in PR25B and PR25C: spear drench cypermethrin 0.1% fortnightly if infestation reaches the 10% threshold.",
+      "src": "Agro 2/2026",
+      "pts": [
+       "Apogonia declined; cypermethrin if it returns",
+       "Oryctes localized in PR25B, PR25C",
+       "Spear drench cypermethrin 0.1% fortnightly above 10%"
+      ]
+     },
+     {
       "k": "Oryctes 2026",
       "v": "No serious Oryctes beetle attack (CEO had asked for treatment because of earlier severe infection).",
       "src": "PA 1/2026"
@@ -3807,10 +5465,77 @@
      {
       "k": "Pests 2026",
       "v": "Pest incidence generally not significant.",
-      "src": "Agro 1/2026"
+      "src": "Agro 1/2026",
+      "hide": true
      }
     ],
     "field": [
+     {
+      "k": "Planting material (Table 11)",
+      "v": "Field 2024 (ex 2000A, 98A, B & E) at 148 SPH: (00A)-A 31.31 ha 4,634 palms IOI; (98A)-B 43.63 ha 6,457 Genting; (98B)-C 25.33 ha 3,749 Genting; (98E)-D 33.75 ha 4,995 Genting (fully furrow area); total 134.02 ha, 19,835 palms. Flat and undulating, only 5 ha terraced (block D).",
+      "src": "Agro 2/2026",
+      "tbl": {
+       "cols": [
+        "Block",
+        "Ha",
+        "Palms",
+        "Seed"
+       ],
+       "rows": [
+        [
+         "A (ex 00A)",
+         "31.31",
+         "4,634",
+         "IOI"
+        ],
+        [
+         "B (ex 98A)",
+         "43.63",
+         "6,457",
+         "Genting"
+        ],
+        [
+         "C (ex 98B)",
+         "25.33",
+         "3,749",
+         "Genting"
+        ],
+        [
+         "D (ex 98E)",
+         "33.75",
+         "4,995",
+         "Genting"
+        ],
+        [
+         "Total",
+         "134.02",
+         "19,835",
+         "–"
+        ]
+       ]
+      },
+      "note": "148 SPH; Table 1 gives PR25 as 129.66 ha"
+     },
+     {
+      "k": "Palm growth Oct 2026",
+      "v": "Growth variable: earliest palms on cambered bunds in PR25A larger and satisfactory; most palms recovered from transplanting shock and shallow planting but undersized for age (PR25B, PR25C). Ablation done on palms over 14 months; at least three rounds advised, especially PR25B–D. EFB at 30 mt/ha in two single-layer bands 1.5–2.0 m from the palm base; EFB mulch seen in PR25A and C.",
+      "src": "Agro 2/2026",
+      "pts": [
+       "PR25A larger; most palms undersized for age (B, C)",
+       "Ablation on palms over 14 months; at least 3 rounds in PR25B–D",
+       "EFB 30 mt/ha in two bands 1.5–2.0 m from palm base"
+      ]
+     },
+     {
+      "k": "Stand and survey Oct 2026",
+      "v": "Planted hectarage unchanged but to be reconfirmed by GPS survey; establish SPH by palm census; sporadic vacant points remain, infill where feasible.",
+      "src": "Agro 2/2026"
+     },
+     {
+      "k": "Ground cover Oct 2026",
+      "v": "Part still intercropped with watermelon (contractor controls weeds); Mucuna planting in progress where not intercropped, best transplanted in the rainy season.",
+      "src": "Agro 2/2026"
+     },
      {
       "k": "Planting (Jun 2025)",
       "v": "Ex 1998A/B/E and 2000A, 129.66 ha; planting completed by Jun 2025 (delayed by weather and a Jul 2024 seedling phytotoxicity incident) at 148 SPH reported. Material: (00A)-A 31.31 ha 4,634 palms IOI; (98A)-B 43.63 ha 6,457 Genting; (98B)-C 25.33 ha 3,749 Genting; (98E)-D 33.75 ha 4,995 Genting (fully furrow); 134.02 ha, 19,835 palms.",
@@ -3875,7 +5600,8 @@
        "Transplant-shock and shallow-planted palms recovered but smaller for age",
        "EFB mulched in circles (Dec 2025); 2.2 ha ex-nursery merged into PR25D",
        "Agronomist suggests three sub-blocks for foliar sampling"
-      ]
+      ],
+      "hide": true
      },
      {
       "k": "Watermelon and paths Jun 2026",
@@ -3941,6 +5667,71 @@
        "src": "Agro 1/2026"
       }
      ]
+    },
+    "fertNext": {
+     "year": "FY2027/28",
+     "rows": [
+      {
+       "k": "Jul '27",
+       "v": "COMP 1,500 g/palm (A); 1,200 g/palm (B, C, D)",
+       "src": "Agro 2/2026"
+      },
+      {
+       "k": "Sep '27",
+       "v": "RP 2,000 g/palm",
+       "src": "Agro 2/2026"
+      },
+      {
+       "k": "Oct '27",
+       "v": "COMP 1,500 g/palm",
+       "src": "Agro 2/2026"
+      },
+      {
+       "k": "Jan '28",
+       "v": "COMP 1,500 g/palm",
+       "src": "Agro 2/2026"
+      },
+      {
+       "k": "Apr '28",
+       "v": "COMP 1,500 g/palm",
+       "src": "Agro 2/2026"
+      },
+      {
+       "k": "Note: areas",
+       "v": "A 31.12 ha (Jan 2025), B 43.44 ha (Feb 2025), C 25.33 ha (Feb 2025), D 29.77 ha (Jan 2025). COMP = 14:13:9:2.5 or equivalent.",
+       "src": "Agro 2/2026"
+      }
+     ]
+    },
+    "fertPrev": {
+     "year": "FY2025/26",
+     "rows": [
+      {
+       "k": "Planting hole",
+       "v": "CRF 600 g + RP 500 g in the planting hole during transplanting (listed as 2024 planting, blocks to be confirmed)",
+       "src": "Agro 2/2024"
+      },
+      {
+       "k": "Oct '25",
+       "v": "COMP 800 g/palm",
+       "src": "Agro 2/2024"
+      },
+      {
+       "k": "Nov '25",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 2/2024"
+      },
+      {
+       "k": "Jan '26",
+       "v": "COMP 900 g/palm",
+       "src": "Agro 2/2024"
+      },
+      {
+       "k": "Apr '26",
+       "v": "COMP 1,000 g/palm",
+       "src": "Agro 2/2024"
+      }
+     ]
     }
    }
   },
@@ -3956,12 +5747,8 @@
    "fert": "COMP 1000 g (May) + COMP 1200 g (Aug) + RP 1700 g (Sep) + COMP 1100–1200 g (Nov) + COMP 1300–1500 g (Feb) (FY2026/27; listed in Agro Appendix 1 as 2025 E/F/G)",
    "notes": [
     {
-     "src": "Agro 1/2026",
-     "text": "Ex 1998C, 1998D, 2000B; planting 86% done in Apr 2026 (12,921 of 15,034 palms); CRF 600 g + RP 500 g + AMF 500 g per hole."
-    },
-    {
-     "src": "Agro 1/2026",
-     "text": "Mucuna only 40% established; weedy, so legume planting to stop and soft grasses kept."
+     "src": "Agro 2/2026",
+     "text": "101.58 ha fully planted with minimal transplanting shock; poor alignment on POME furrow beds; legume failed in PR26E–G."
     },
     {
      "src": "PA 1/2026",
@@ -3970,6 +5757,11 @@
    ],
    "detail": {
     "spraying": [
+     {
+      "k": "Ground cover Oct 2026",
+      "v": "Legume cover establishment in PR26E–G unsuccessful because of delayed weeding; retain and promote soft grasses as natural cover. Mucuna establishment in progress (Section 1).",
+      "src": "Agro 2/2026"
+     },
      {
       "k": "Weeding Jun 2026",
       "v": "Where legume cover failed, soft grasses mixed with noxious broadleaves (Asystasia, Clidemia, Hedyotis, wild bitter gourd); spray with Ally 20DF or triclopyr; broadleaf woodies in 2026B.",
@@ -3987,7 +5779,8 @@
        "Weeds regenerated due to weeding delays",
        "Mucuna bracteata only 40% planted: stop legume planting, keep soft grasses",
        "Weed on time to eradicate undesirable weeds"
-      ]
+      ],
+      "hide": true
      },
      {
       "k": "Premaintenance spraying Dec 2025",
@@ -4004,10 +5797,64 @@
        "Field previously infected with Ganoderma",
        "Ploughing and harrowing completed as recommended",
        "AMF 500 g/palm applied in the planting hole"
-      ]
+      ],
+      "hide": true
      }
     ],
     "field": [
+     {
+      "k": "Replanting completed Oct 2026",
+      "v": "Replanting of P98C, P98D and P00B (FY2025/26 programme, 101.58 ha) fully completed despite land-preparation delays (contractor short of machinery and manpower). Ploughing and harrowing done for Ganoderma sanitation; cambered bunds built in low-lying areas. Planting complete with minimal transplanting shock.",
+      "src": "Agro 2/2026",
+      "pts": [
+       "101.58 ha (P98C, P98D, P00B) fully planted",
+       "Land preparation was delayed by the contractor",
+       "Ploughing and harrowing done; cambered bunds in low-lying areas"
+      ]
+     },
+     {
+      "k": "Planting quality Oct 2026",
+      "v": "Palm alignment compromised where furrow beds were built for digested POME disposal; some palms planted too close. EFB mulching in palm circles observed, to continue.",
+      "src": "Agro 2/2026",
+      "pts": [
+       "Alignment poor on POME furrow beds",
+       "Some palms planted too close",
+       "EFB mulch in circles: continue"
+      ]
+     },
+     {
+      "k": "Blocks (Appendix 1)",
+      "v": "Appendix 1 lists 2026 A 23.61 ha (3,494 palms), B 29.78 ha (4,407), C 48.19 ha (7,132), all 148 SPH.",
+      "src": "Agro 2/2026",
+      "tbl": {
+       "cols": [
+        "Block",
+        "Ha",
+        "Palms",
+        "SPH"
+       ],
+       "rows": [
+        [
+         "A",
+         "23.61",
+         "3,494",
+         "148"
+        ],
+        [
+         "B",
+         "29.78",
+         "4,407",
+         "148"
+        ],
+        [
+         "C",
+         "48.19",
+         "7,132",
+         "148"
+        ]
+       ]
+      }
+     },
      {
       "k": "Planting 2026",
       "v": "Ex 1998C (23.61 ha), 1998D (29.78 ha), 2000B (48.19 ha), 101.58 ha. Planting 86% done at Apr 2026 (12,921 of 15,034 palms, 148 SPH, seedlings from Cheekah Kemayan nursery); completed throughout by the Jun 2026 visit. Planting standard acceptable with minimal transplanting shock.",
@@ -4024,7 +5871,8 @@
         "d": "148 SPH"
        }
       ],
-      "note": "Ex 1998C (23.61), 1998D (29.78), 2000B (48.19 ha). Seedlings from Cheekah Kemayan nursery; planting completed by Jun 2026; standard acceptable"
+      "note": "Ex 1998C (23.61), 1998D (29.78), 2000B (48.19 ha). Seedlings from Cheekah Kemayan nursery; planting completed by Jun 2026; standard acceptable",
+      "hide": true
      },
      {
       "k": "Land preparation Apr 2026",
@@ -4069,7 +5917,8 @@
         ]
        ]
       },
-      "note": "Also done: lining, 2,435 vacant points deboled, 10,434 palms felled and chipped, 12,869 bole pits infilled, 2 ploughings + 1 harrowing on 101.56 ha. Delays: contractor machinery and manpower"
+      "note": "Also done: lining, 2,435 vacant points deboled, 10,434 palms felled and chipped, 12,869 bole pits infilled, 2 ploughings + 1 harrowing on 101.56 ha. Delays: contractor machinery and manpower",
+      "hide": true
      },
      {
       "k": "Drainage and POME 2026",
@@ -4078,7 +5927,8 @@
       "pts": [
        "Low-lying drainage fixed with cambered bunds",
        "Deep furrow beds over 5 ft built in part of area for digested POME"
-      ]
+      ],
+      "hide": true
      },
      {
       "k": "Census and watermelon Jun 2026",
@@ -4145,6 +5995,58 @@
        "src": "Agro 1/2026"
       }
      ]
+    },
+    "manuring": [
+     {
+      "k": "Planting hole 2026",
+      "v": "Newly planted palms got CRF 600 g and RP 500 g in the planting hole; no further manuring until nine months after planting. Management says AMF 500 g per palm was also applied in the hole.",
+      "src": "Agro 2/2026"
+     }
+    ],
+    "fertNext": {
+     "year": "FY2027/28",
+     "rows": [
+      {
+       "k": "May '27",
+       "v": "COMP 1,000 g/palm (A, B, C)",
+       "src": "Agro 2/2026"
+      },
+      {
+       "k": "Aug '27",
+       "v": "COMP 1,200 g/palm",
+       "src": "Agro 2/2026"
+      },
+      {
+       "k": "Sep '27",
+       "v": "RP 2,000 g/palm",
+       "src": "Agro 2/2026"
+      },
+      {
+       "k": "Nov '27",
+       "v": "COMP 1,200 g/palm",
+       "src": "Agro 2/2026"
+      },
+      {
+       "k": "Feb '28",
+       "v": "COMP 1,500 g/palm",
+       "src": "Agro 2/2026"
+      },
+      {
+       "k": "Note: areas",
+       "v": "A 23.61 ha (3,494 palms), B 29.78 ha (4,407), C 48.19 ha (7,132), 148 SPH. Qty May A 3.49, B 4.41, C 7.13 mt.",
+       "src": "Agro 2/2026"
+      }
+     ]
+    },
+    "fertPrev": {
+     "year": "FY2025/26",
+     "rows": [
+      {
+       "k": "Note: blocks",
+       "v": "1998C (23.61 ha), 1998D (30.95 ha) and 2000B (40.07 ha) marked 'to be replanted in 2025/26': new planting CRF 600 g + RP 500 g in the planting hole; compost 10 mt/ha scheduled for March 2025.",
+       "src": "Agro 2/2024"
+      }
+     ]
     }
    }
   },
@@ -4160,6 +6062,10 @@
    "fert": "CRF 600 g + RP 500 g in planting hole at planting",
    "notes": [
     {
+     "src": "Agro 2/2026",
+     "text": "Land cleared and drains done; pulverizing, roads and cambered bunds pending; planting from Nov 2026 (CK nursery seedlings)."
+    },
+    {
      "src": "PA 1/2026",
      "text": "Ex 2000C (39.77 ha) and 2001 (139.83 ha); felling, chipping and deboling done, hole infilling in progress."
     },
@@ -4171,6 +6077,16 @@
    "detail": {
     "pests": [
      {
+      "k": "Ganoderma sanitation (Oct 2026)",
+      "v": "Old plantings heavily infected: dig out diseased points 1.5 m x 1.5 m x 1.5 m and sun them at least 1 month before land preparation; infill debole holes; plough twice 2 weeks apart at least 30 cm deep, then harrow/rotovate; new rows away from old points at 29 x 29 ft (148 palms/ha); AMF 500 g per palm in the hole.",
+      "src": "Agro 2/2026",
+      "pts": [
+       "Dig out diseased points 1.5 m cube; sun 1 month",
+       "Plough twice (2 weeks apart, 30 cm), then harrow",
+       "New rows off old points, 29 x 29 ft, 148 SPH; AMF 500 g/hole"
+      ]
+     },
+     {
       "k": "Ganoderma sanitation 2026",
       "v": "Old stands heavily infected. Dig out diseased points 1.5 x 1.5 x 1.5 m and sun them at least 1 month before land preparation; infill bole holes with inter-row soil before ploughing; plough twice 2 weeks apart at least 30 cm deep plus one harrowing; plant new rows away from old points at 29 x 29 ft, 148 palms/ha.",
       "src": "Agro 1/2026",
@@ -4179,7 +6095,8 @@
        "Dig out diseased points 1.5 x 1.5 x 1.5 m; sun at least 1 month",
        "Plough twice 2 weeks apart (30 cm deep) + one harrowing",
        "Plant new rows away from old points at 29 x 29 ft, 148 palms/ha"
-      ]
+      ],
+      "hide": true
      },
      {
       "k": "Ganoderma Dec 2025",
@@ -4188,6 +6105,52 @@
      }
     ],
     "field": [
+     {
+      "k": "Replanting progress Oct 2026",
+      "v": "FY2026/27 programme: P00C, P01A, P01B and P01G, 179.6 ha. Felling & chipping, deboling, close hole and new drains 100% done; pulverize 0%; new roads and cambered bunds not yet started; planting to start Nov 2026 with seedlings from CK nursery. Terraces not needed. Drainage rectification (cambered bunds) incomplete: expedite.",
+      "src": "Agro 2/2026",
+      "tbl": {
+       "cols": [
+        "Work",
+        "Status"
+       ],
+       "rows": [
+        [
+         "Felling & chipping",
+         "100%"
+        ],
+        [
+         "Deboling",
+         "100%"
+        ],
+        [
+         "Close hole",
+         "100%"
+        ],
+        [
+         "Pulverize",
+         "0%"
+        ],
+        [
+         "New road",
+         "Not started"
+        ],
+        [
+         "New drain",
+         "100%"
+        ],
+        [
+         "Cambered bunds",
+         "Not started"
+        ],
+        [
+         "Planting",
+         "From Nov 2026"
+        ]
+       ]
+      },
+      "note": "Table 12; seedlings from CK nursery; no terraces needed"
+     },
      {
       "k": "Area Apr 2026",
       "v": "Ex 2000C 39.77 ha and 2001 139.83 ha (2001A 62.56, 2001G 57.80, 2001B 19.47 ha), 179.60 ha, designated 2026 D, E, F, G; programmed for planting Sep 2026 (FY2026/27).",
@@ -4241,24 +6204,93 @@
        "src": "Agro 1/2026"
       }
      ]
+    },
+    "spraying": [
+     {
+      "k": "Blanket spraying Oct 2026",
+      "v": "One round of blanket spraying done; sporadic undesirable weed patches remain, so a second round is needed. Mucuna planting recently started; legumes should only go in after two blanket rounds to avoid spray-drift dieback.",
+      "src": "Agro 2/2026",
+      "pts": [
+       "1 blanket round done; second round needed",
+       "Mucuna started too early: wait for 2 blanket rounds"
+      ]
+     }
+    ],
+    "fertNext": {
+     "year": "FY2027/28",
+     "rows": [
+      {
+       "k": "Planting hole",
+       "v": "CRF 600 g/palm (1st-year 20:6:14:3) + RP 500 g/palm in the planting hole; no further manuring for nine months",
+       "src": "Agro 2/2026"
+      },
+      {
+       "k": "Note: blocks",
+       "v": "Appendix 1 rows 2000C (39.77 ha), 2001A (52.56), 2001B (57.84) and 2001G (57.81) are marked 'to be replanted in 2026/27' with only this planting-hole dose; no FY2027/28 rounds are given for the period after nine months.",
+       "src": "Agro 2/2026"
+      }
+     ]
+    },
+    "fertPrev": {
+     "year": "FY2025/26",
+     "rows": [
+      {
+       "k": "Note: 2000C",
+       "v": "Marked 'to be replanted in 2026/27' (CRF 600 g + RP 500 g at planting); compost 10 mt/ha scheduled for March 2025.",
+       "src": "Agro 2/2024"
+      },
+      {
+       "k": "2001A, B",
+       "v": "NK Mix 2,500 g/palm in May 2025 and Nov 2025",
+       "src": "Agro 2/2024"
+      },
+      {
+       "k": "2001G",
+       "v": "NK Mix 2,500 g/palm in Jun 2025 and Jan 2026",
+       "src": "Agro 2/2024"
+      }
+     ]
     }
    }
   }
  ],
- "blockPeriod": "May 2025–Apr 2026 (FY2025/26)",
- "blockSrc": "Agronomy Report 1/2026 Table 16 (yield by year of planting; no sub-block yields in either report); ha and SPH from PA Report 1/2026 Table 1 (Apr 2026)",
+ "blockPeriod": "May–Sep 2026 (FY2026/27, 5 months)",
+ "blockSrc": "Agronomy Report 2/2026 Table 13 (yield by planting as at Sep 2026 vs May–Sep 2025; no sub-block yields); ha from PA Report 1/2026 Table 1 (same in Agro 2/2026 Table 1, Sep 2026); SPH from Agro 2/2026 Table 4 (census updated, Sep 2026)",
  "yieldHistory": [
+  {
+   "year": 2022,
+   "label": "FY2021/22",
+   "period": "May 2021–Apr 2022",
+   "yph": 14.57,
+   "src": "Agronomy Report 2/2024 Appendix 3 (whole year, 1,522.07 ha)"
+  },
+  {
+   "year": 2023,
+   "label": "FY2022/23",
+   "period": "May 2022–Apr 2023",
+   "yph": 20.47,
+   "src": "Agronomy Report 2/2024 Appendix 3 (whole year)"
+  },
+  {
+   "year": 2024,
+   "label": "FY2023/24",
+   "period": "May 2023–Apr 2024",
+   "yph": 14.84,
+   "src": "Agronomy Report 2/2024 Appendix 3 (whole year)"
+  },
   {
    "year": 2025,
    "label": "FY2024/25",
    "period": "May 2024–Apr 2025",
-   "yph": 18.15
+   "yph": 18.15,
+   "src": "Agronomy Report 1/2026 Table 16"
   },
   {
    "year": 2026,
    "label": "FY2025/26",
    "period": "May 2025–Apr 2026",
-   "yph": 19.04
+   "yph": 19.04,
+   "src": "PA Report 1/2026 Table 22; Agronomy Report 1/2026 Table 16"
   }
  ],
  "rainfall": [
@@ -4299,17 +6331,17 @@
   }
  ],
  "summary": [
-  "FY2025/26 (May 2025–Apr 2026) FFB 24,682.36 t, 19.04 t/ha, 4% above the 23,680 t budget (PA).",
-  "Cost RM270.10/t vs RM338.63 budget (-20%), helped by low manuring material spend (RM579/ha vs RM1,000) and more crop (PA).",
-  "Replanting is fast: mature area cut to 1,109.98 ha; 410.84 ha immature/replant; 179.60 ha (PR2026D–G) to be planted Oct–Nov 2026.",
-  "Young mature P18 and P22 have heavy rat damage and weak upkeep; P22 under-pruned and weedy, P18 needs thinning (Agro, Apr 2026).",
-  "Manuring and weeding records conflict between PA and Agro; Ganoderma census not updated since 2024."
+  "FY2026/27 so far (May–Sep 2026): mature yield 7.32 t/ha vs 9.14 in May–Sep 2025 (-19.89%); P01 -32.62%, P02 -24.77%, P05 -42.61% (Agro 2/2026).",
+  "FY2025/26 (May 2025–Apr 2026): FFB 24,682.36 t, 19.04 t/ha vs 18.34 budget; cost RM270.10/t vs RM338.63 budget (PA 1/2026).",
+  "Young palms still rising: P22 +24.93% and P20 +6.48% in May–Sep 2026; P18 -7.94% but 10.83 t/ha in five months (Agro).",
+  "Rat damage fell after Aug 2026 baiting (P18 36% to 9%, P20 42% to 12%, P22 38% to 8%); Ganoderma census still not done.",
+  "Manuring 506.8 of 1,028.65 mt (49%) in the first half of FY2026/27; compost replaced by EFB at 40 mt/ha; FY2027/28 programme issued."
  ],
  "issues": [
   {
    "sev": "bad",
-   "title": "Last-year yield: 14.84 (PA) vs 18.15 t/ha (Agro)",
-   "detail": "PA Table 22: FY2024/25 FFB 20,195.47 t = 14.84 t/ha, which is exactly 20,195.47 t / 1,361 ha (the Agro Table 16 total area). Agro Table 16 gives FY2024/25 18.15 t/ha on 1,361.06 ha, which would mean about 24,700 t, close to this year's 24,682 t. Both give FY2025/26 19.04 t/ha, so PA shows +28% and Agro +4.67%. The PA figure is internally consistent; Agro 18.15 looks wrong and should be confirmed."
+   "title": "PA 'last year' crop is FY2023/24, not FY2024/25",
+   "detail": "PA 1/2026 Table 22 and PA 2/2025 Table 18 give last-year 12 months 20,195.47 t, 14.84 t/ha, CPO 3,617.01 t. Agro 2/2024 Appendix 3 prints exactly 20,195.47 t and 14.84 t/ha as the 2023/24 whole year. PA 2/2025 also gives May–Oct 2024 alone as 14,095.56 t, and Agro 1/2026 Table 16 gives FY2024/25 18.15 t/ha (not 14.84). Dashboard drops the FY2024/25 tonnage and uses 18.15 t/ha (Agro 1/2026 Table 16) as the FY2024/25 comparison (kpi.yphPrevSame)."
   },
   {
    "sev": "bad",
@@ -4374,7 +6406,7 @@
   {
    "sev": "warn",
    "title": "Palm stands differ",
-   "detail": "PA Table 1 (Apr 2026): 2018 190 SPH, 2020 137, 2005 127, 2022 149. Agro Table 4 (census 18/7/2024): 2018 170, 2020 146, 2005 128, 2022 148. PA 6.8.1 says thinning 2018 from 180 to 160 SPH."
+   "detail": "PA Table 1 (Apr 2026): 2018 190 SPH, 2020 137, 2005 127, 2022 149. Agro Table 4 (census 18/7/2024): 2018 170, 2020 146, 2005 128, 2022 148. PA 6.8.1 says thinning 2018 from 180 to 160 SPH. Agro 2/2026 Table 4 (Sep 2026) now gives 2001 98, 2002 100, 2005 119, 2018 179, 2020 138, 2022 142 SPH, and its 'previous' column (120, 116, 131, 182, 125, 124) does not match Agro 1/2026 Table 4 (105, 107, 128, 170, 146, 148); the agronomist asks the estate to re-verify."
   },
   {
    "sev": "warn",
@@ -4390,18 +6422,58 @@
    "sev": "warn",
    "title": "PA Appendix 1 'Other expenses' sub-total doesn't add up",
    "detail": "PA Appendix 1 p.56: the 16 'Other expenses' lines add to RM658,366.32 actual and RM766,958 budget, but the sub-total is printed RM658,772.57 and RM770,447 (RM406.25 and RM3,489 more). The printed sub-totals flow into Table 6 and the RM1,558.98/ha total. Staff EIS & HRDF also shows a negative actual of -RM2,249.42 with no explanation."
+  },
+  {
+   "sev": "bad",
+   "title": "Agro 2/2026 census: SPH doesn't match palms ÷ ha",
+   "detail": "Agro 2/2026 Table 4: 2001 26,000 palms on 224.99 ha is about 116/ha but printed 98; 2002 30,114 on 281.35 ha about 107 (printed 100); 2005 26,277 on 206.24 about 127 (119); 2018 19,138 on 100.68 about 190 (179); 2020 19,062 on 139.2 about 137 (138); 2022 23,517 on 157.52 about 149 (142). Dashboard shows the printed 'current' SPH."
+  },
+  {
+   "sev": "warn",
+   "title": "Agro 2/2026 yield table areas",
+   "detail": "Table 13 uses P01 244.46 ha, P02 281.25 ha and P20 138.8 ha (Table 1: 224.99, 281.35, 139.2); the rows add to 1,128.95 ha but the total is printed 1,109.98 ha. Table 10 uses 2001 364.82 ha (pre-felling) and 2018 100.58 ha."
+  },
+  {
+   "sev": "warn",
+   "title": "Agro 2/2026 sub-block areas differ between tables",
+   "detail": "Table 3: 2001E 33.42 ha vs Table 1 41.87 ha. Appendix 1: 2002B 17.68 and 2002C 62.48 ha vs Table 1 34.89 and 45.27; 2022 A–D 36.29/47.20/34.95/39.10 vs 36.72/40.54/41.61/38.65; 2001B 57.84 ha marked 'to be replanted 2026/27' though Table 3 splits it 19.47 ha (FY2026/27) and 38.37 ha (FY2027/28); 2001C and 2001D marked 'to be replanted 2028/29' but not in Table 3. Table 11 gives PR25 134.02 ha (A 31.31, B 43.63, C 25.33, D 33.75) vs Table 1 129.66 ha (31.12, 43.44, 25.33, 29.77)."
+  },
+  {
+   "sev": "warn",
+   "title": "Fertiliser names not defined",
+   "detail": "Agro 2/2026 Appendix 1 prescribes MIX A (P02, P05) and Table 5 lists 'Aruma', but neither appears in the nutrient specifications (which list Mix B, NK 1, RP, COMP, CRF); the programme uses 'NK Mix' while the spec says 'NK 1'. Same MIX A gap in Agro 1/2026."
+  },
+  {
+   "sev": "warn",
+   "title": "Manuring % basis unclear",
+   "detail": "Agro 2/2026 Table 5 labels the programme '2026 (1st half)' (1,028.65 mt) and shows 49% applied, but text 3.2 says 49% 'of the annual programme'. FY2025/26 annual programme was 1,019.17 mt (PA)."
+  },
+  {
+   "sev": "warn",
+   "title": "No FY2027/28 rounds for PR2026D–G",
+   "detail": "Planting of PR2026D–G (179.6 ha) starts Nov 2026; nine months after planting falls in about Aug 2027, but Agro 2/2026 Appendix 1 gives only the planting-hole dose (rows 2000C, 2001A, B, G) and no FY2027/28 rounds for these blocks."
+  },
+  {
+   "sev": "warn",
+   "title": "Harvesters: 'adequate' (Agro) vs 53 of 63 (PA)",
+   "detail": "Agro 2/2026 4.1.4 and 5.10 say the workforce is adequate and no harvester shortage is reported; PA 1/2026 Table 3 (Apr 2026) shows 53 harvesters vs 63 required."
+  },
+  {
+   "sev": "warn",
+   "title": "PR26 planting status worded both ways",
+   "detail": "Agro 2/2026 section 1 item 10 (FY2025/26 replanting, PR26) says 'field planting has yet to be completed', while 7.2 says PR26A–C 'field planting was fully completed'. Item 10 may refer to PR26D–G (planting from Nov 2026). Section 7.5 also calls the PR26A–C legume blocks 'PR26E–G'."
   }
  ],
  "actions": [
   {
    "item": "Systematic rat baiting in P18 and P22 with 7-day bait replacement; regular census",
    "src": "Agro 1/2026",
-   "status": "repeat"
+   "status": "done"
   },
   {
    "item": "Verify rat census data for P01/P02 (use platform census, 20% threshold)",
    "src": "Agro 1/2026",
-   "status": "open"
+   "status": "repeat"
   },
   {
    "item": "Investigate low barn owl box occupancy (15%); repair or replace boxes, clean unoccupied ones yearly",
@@ -4426,12 +6498,12 @@
   {
    "item": "Improve drainage and add compost/EFB at 40 t/ha on silty waterlogged P22; desilt P05 low-lying areas",
    "src": "Agro 1/2026",
-   "status": "open"
+   "status": "repeat"
   },
   {
    "item": "Use subsoil manuring in the silty, compacted areas of P22",
    "src": "Agro 1/2026",
-   "status": "open"
+   "status": "repeat"
   },
   {
    "item": "Hexagonal thinning in P18 (remove abnormal palms first)",
@@ -4441,7 +6513,7 @@
   {
    "item": "Catch up circle weeding in P18, P20 and PR25; eradicate noxious weeds in young areas",
    "src": "Agro 1/2026",
-   "status": "repeat"
+   "status": "done"
   },
   {
    "item": "Carry out road grading (RM20,184 budgeted, nothing done)",
@@ -4536,7 +6608,7 @@
   {
    "item": "Update palm census after infilling in P20 and P22",
    "src": "Agro 1/2026",
-   "status": "open"
+   "status": "done"
   },
   {
    "item": "Subdivide PR25 into three blocks for foliar sampling",
@@ -4551,12 +6623,12 @@
   {
    "item": "Mulch EFB or compost on gravelly hilly areas of P20",
    "src": "Agro 1/2026",
-   "status": "open"
+   "status": "repeat"
   },
   {
    "item": "Path spraying with glyphosate where grass blocks crop evacuation in low-lying P20",
    "src": "Agro 1/2026",
-   "status": "open"
+   "status": "repeat"
   },
   {
    "item": "Stop Mucuna planting in PR26; keep soft grasses and weed on time",
@@ -4602,16 +6674,113 @@
    "item": "Merge 2.2 ha ex-nursery into PR25D",
    "src": "Agro 1/2026",
    "status": "done"
+  },
+  {
+   "item": "Keep monitoring rats in P18, P20, P22 and follow-up baiting (damage 8–12% in Sep 2026)",
+   "src": "Agro 2/2026",
+   "status": "open"
+  },
+  {
+   "item": "Debole and remove severely Ganoderma-infected or dead palms (sanitation)",
+   "src": "Agro 2/2026",
+   "status": "open"
+  },
+  {
+   "item": "Re-verify the palm census: 'previous SPH' does not match the 1-2026 data",
+   "src": "Agro 2/2026",
+   "status": "open"
+  },
+  {
+   "item": "Census PR25 and PR26 after planting; reconfirm PR25 planted area by GPS survey",
+   "src": "Agro 2/2026",
+   "status": "repeat"
+  },
+  {
+   "item": "Fix the wet floor in the fertiliser store",
+   "src": "Agro 2/2026",
+   "status": "open"
+  },
+  {
+   "item": "Apply EFB at 40 mt/ha, marginal soils first (starting P05); adjust inorganic rates where EFB is regular",
+   "src": "Agro 2/2026",
+   "status": "open"
+  },
+  {
+   "item": "Inspect and desilt drains in P02D and low-lying P05",
+   "src": "Agro 2/2026",
+   "status": "repeat"
+  },
+  {
+   "item": "Spot spray Clidemia in P05, broadleaf weeds and fern in P22A, and VOPs",
+   "src": "Agro 2/2026",
+   "status": "open"
+  },
+  {
+   "item": "Restack fronds in flood-affected P05E",
+   "src": "Agro 2/2026",
+   "status": "repeat"
+  },
+  {
+   "item": "Keep harvesting intervals at 12 days or less in P18, P20, P22 and 15 days max in P01, P02, P05",
+   "src": "Agro 2/2026",
+   "status": "open"
+  },
+  {
+   "item": "Improve loose fruit collection in P20C",
+   "src": "Agro 2/2026",
+   "status": "open"
+  },
+  {
+   "item": "Remove excess fronds in P22 and stop cutting functional fronds during harvesting",
+   "src": "Agro 2/2026",
+   "status": "repeat"
+  },
+  {
+   "item": "Prune carefully in P18C where fronds are snapping",
+   "src": "Agro 2/2026",
+   "status": "open"
+  },
+  {
+   "item": "Apply EFB or compost on lateritic areas of P18 and P20",
+   "src": "Agro 2/2026",
+   "status": "repeat"
+  },
+  {
+   "item": "PR25: at least 3 ablation rounds (PR25B–D), EFB 30 mt/ha, infill vacant points, catch up circle weeding",
+   "src": "Agro 2/2026",
+   "status": "open"
+  },
+  {
+   "item": "PR26D–G: finish cambered bunds and drainage; second blanket spray before Mucuna; plant from Nov 2026",
+   "src": "Agro 2/2026",
+   "status": "open"
+  },
+  {
+   "item": "Supply updated rainfall records",
+   "src": "Agro 2/2026",
+   "status": "open"
   }
  ],
- "kb": "BUKIT SENORANG ESTATE, Syarikat Penanaman Bukit Senorang Sdn Bhd (United Malacca Berhad group, Peninsular Malaysia). Fact pack from two reports. PA Report 1/2026 (Planting Advisor En. Adnan Bin Mustafa; visit 24 June 2026; period reviewed May 2025 to April 2026, 12 months, financial year 2025/2026; previous PA visit 20 November 2025). Agronomy Report 1/2026 (Agronomist Mr. Chong Kuan Ming; visit 23 April 2026; previous Agro visit 30 December 2025; reviews the FY2026/2027 manuring programme). Plantation Controller (Peninsular) Mr Low Fook Sin. Estate Senior Manager Ts. En. Mohamed Rezal Bin Bakal, who also manages South East Pahang Estate. The financial year runs May to April.\n\nAREA (PA Table 1, as of April 2026). Mature 1,109.98 ha: 2001 224.99 ha (105 SPH), 2002 281.35 ha (107 SPH), 2005 206.24 ha (127 SPH), 2018 100.68 ha (190 SPH), 2020 139.20 ha (137 SPH), 2022 157.52 ha (149 SPH). Replanting in progress 410.84 ha: PR2025 A-D 129.66 ha, PR2026 A-C 101.58 ha, PR2026 D-G 179.60 ha. Total planted 1,520.82 ha (93.37% of title). Roads 84.25 ha; buildings/orchard/football field 23.78 ha. Estate title 1,628.85 ha. Mature area fell from 1,289.58 ha to 1,109.98 ha because 179.60 ha (39.77 ha of field 2000 and 139.83 ha of field 2001) was felled and redesignated 2026 D/E/F/G. Agro Tables 1 and 2 (as at March 2026) show the same 1,520.82 ha but before that change: P2000 39.77, P2001 364.82, P2002 281.35, P2005 206.24, P2018 100.68, P2020 139.20, P2022 157.52, P2025 129.66, P2026 101.58. Agro says more than 50% of palms are over 20 years old and prime plantings are only 7% of the area, so the crop outlook is less encouraging.\n\nREPLANTING PROGRAMME (PA Table 2, Agro Table 3, same). FY2025/26: 1998C, 1998D, 2000B = 101.58 ha. FY2026/27: 2000C 39.77, 2001A 62.56, 2001G 57.80, 2001B 19.47 = 179.60 ha. FY2027/28: 2001B 38.37, 2001F 30.51, 2001E 33.42 = 102.30 ha. Total 383.48 ha.\n\nPALM STANDS. Agro Table 4 (census 18 July 2024): 2000 109 SPH, 2001 105, 2002 107, 2005 128, 2018 170 (was 190), 2020 146, 2022 148.\n\nLABOUR (PA Table 3, April 2026). 112 workers vs 125 required (-13); 114 at last visit. Harvesters 53 vs 63 (-10), ratio 1:24 ha; MTG drivers 7 vs 9; farm tractor drivers 5 vs 8; manuring 4 vs 4; immature/replanting 20 vs 23; mandore 5; JCB driver 1; line sweeper/bus attendant/gardener 3; security guard 8 vs 5; pest and disease team 3; workshop attendant 3 vs 1. Worker ratio 1:14 ha. PA judges labour sufficient because mechanised infield collection is used in tall palms and young palms are contracted. Contractor Fik Construction and Plantation Growth Enterprise harvests 2018 and 2020 (239.88 ha), 10 workers, RM70.00/t incl. transport; P2022 (157.52 ha, RM80.00/t + RM6.00 loading) merged in, now 397.40 ha at RM70.00/t for FY2026/27. Weeding contracted (13 sprayers, shared with South East Pahang). External lorry-bin transport contracted at RM10.00/t. PA recommends one contractor take the whole harvesting and collection package and extending contracts to the old palms.\n\nGENERAL CHARGES CHECK. Appendix 1 'Other expenses' lines add to RM658,366 (budget RM766,958) against printed sub-totals RM658,772.57 (RM770,447). Text 5.6(a) says staff welfare overspent 218%; the appendix shows 318%.\n\nSTAFF (PA Table 5). 10 staff, no change; managers and office shared with South East Pahang. A Senior Assistant and 2 Field Supervisors still to be appointed.\n\nCROP (PA Table 22, May 2025-Apr 2026, 12 months). FFB 24,682.36 t vs budget 23,680 t (+4%); last year 20,195.47 t. Yield 19.04 t/ha vs budget 18.34; last year 14.84 t/ha. CPO 4,793.31 t vs 4,617.60 (last year 3,617.01). Kernel 807.11 t vs 1,184 (922.93). OER 19.42% vs 19.50% budget (17.91% last year). KER 3.27% vs 5.00% (4.57%). CPO yield 3.65 t/ha vs 3.56 (2.66). Text 8.1 misprints FFB as 24,683.36 t. KER is well below budget but neither report comments.\n\nYIELD BY PLANTING (Agro Table 16, FY2024/25 then FY2025/26, t/ha). 1998 (154.59 ha) 12.43 to 17.18 (+27.65%); 2000 (114.18 ha) 12.43 to 15.54 (+20.01%); 2001 (364.82 ha) 18.29 to 19.26 (+5.04%); 2002 (281.35 ha) 19.64 to 19.84 (+1.01%); 2005 (206.24 ha) 19.13 to 19.64 (+2.60%); 2018 (100.68 ha) 27.69 to 25.71 (-7.70%); 2020 (139.2 ha) 13.41 to 18.94 (+29.20%); 2022 (157.52 ha) 1.07 to 13.17 (+91.90%). Total printed 1,361.06 ha, 18.15 to 19.04 t/ha (+4.67%), excluding field roads. The block yields cover May 2025-Apr 2026 (FY2025/26) and the comparison column is May 2024-Apr 2025 (FY2024/25). Note Agro's diff % column divides by the new-year yield, so it understates gains: true changes are 1998 +38%, 2000 +25%, 2001 +5.3%, 2002 +1.0%, 2005 +2.7%, 2018 -7.2%, 2020 +41%, 2022 from 1.07 to 13.17 t/ha, estate +4.9%. Agro: yield up nearly 5%; P98 and P00 rose over 20% mainly because low-yield, low-density, Ganoderma blocks were removed by replanting; P00 still lowest and to be fully replanted FY2026/27; P01, P02, P05 satisfactory for age; P20 should exceed 22 t/ha in FY2026/27; P22 first harvesting year, will rise further; P18 near potential but needs thinning. Drought June-August 2025 may cause bunch abortion and fewer bunches about six months later. Caution: PA gives last year 14.84 t/ha, Agro 18.15 t/ha, and Agro table rows do not add to its totals (see issues).\n\nHARVESTING (PA). Two mini tractors cover 892.18 ha; machine 34.60 t/day (text says 31.72), harvesters 3.53 t/man-day. Harvester output (Table 19): tall palms 2.35-2.85 t/man-day at RM31-38/t, RM90-100/day; young palms 1.25-1.53 t at RM65-100/t, RM99-109/day. Intervals 10-19 days, 24.10-29.00 rounds in 12 months (Table 20). Agro Table 7: P01, P02, P05 intervals fell from 17-19 days (May 2025) to 8-11 days (Apr 2026); no delays, no backlog; keep under 15 days.\n\nCOST OF PRODUCTION (PA Table 23, 12 months to April 2026, RM per tonne FFB, actual vs budget). General charges 81.90 vs 92.56 (RM2,021,487 vs 2,191,813). Upkeep and cultivation 102.02 vs 151.89 (RM2,518,021 vs 3,596,640). Harvesting and collection 86.18 vs 94.19 (RM2,127,098 vs 2,230,356). Total RM270.10/t vs RM338.63 (RM6,666,606 vs 8,018,809), 20% below budget, mainly from higher crop and lower upkeep and collection. Note the general charges in Table 23 are only about 85% of the RM2,370,932 in Table 6. The budget RM2,191,813 equals the full budget apportioned by the old mature area (1,289.58 of 1,520.82 ha); the basis for the actual is not stated. Charging the full general charges would give about RM284/t.\n\nHARVEST AND COLLECTION COST (PA Table 21, RM/t actual vs budget). FFB supervision 6.28 vs 4.74; harvesting own FFB 41.62 vs 63.22; contract harvesting and collection 16.30 vs 3.09 (RM402,236 vs 73,080); loose fruit collection 2.51 vs 0.42; infield loading 10.22 vs 13.35; internal transport 8.33 vs 8.06; tools 0.93 vs 1.30. Total 86.19 vs 94.18 (RM2,127,099 vs 2,230,356).\n\nGENERAL CHARGES (PA Table 6 and Appendix 1, 12 months, RM/ha planted). Staff salary and related RM777,977 (RM512/ha vs 582); labour overhead RM900,563 (592 vs 589); office and related RM658,773 (433 vs 507); office and premises upkeep RM33,553 (21 vs 22); misc RM65. Total RM2,370,932 vs RM2,584,836, RM1,558.98/ha vs RM1,699.63 (8% below). Overspends over 10%: staff welfare +RM7,773 (training, practical students); telecom +RM367; non-capitalised assets +RM2,745 (water heaters); office equipment +RM2,590 (printer toner).\n\nUPKEEP AND CULTIVATION (PA Table 7, 12 months, RM/ha actual vs budget). Supervision 33 vs 57. Weeding 298 vs 286 (selective/blanket 188 vs 117, circle 102 vs 166, others 8 vs 3). Manuring 652 vs 1,374 (labour 43 vs 70, transport 31 vs 304, material 579 vs 1,000). Pests and diseases 198 vs 151 (bagworm 152 vs 53, rat baiting 22 vs 36, others 24 vs 62). Composting 479 vs 462. Census and thinning 20 vs 11. Drains 1 vs 50. Roads and bridges 89 vs 219. Boundaries 0 vs 16. Supplying 3 vs 0. Pruning 165 vs 161. Tools 5 vs 0. Total RM2,518,021.43 = RM1,942/ha vs RM3,596,640 = RM2,789/ha.\n\nWEEDING. PA Tables 8 and 10 (12 months): circle 3,249.16 of 3,517.62 ha (92%, 2.77 rounds), all fields 3 rounds except 2001 at 2 (delayed on purpose); selective 3,457.00 ha (98%, 2.9 rounds). Extra selective cost from slashing woody growth along the Serting River and Stenochlaena. Young areas still have Clidemia, Asystasia, lalang and Giant Paspalum. Agro (March 2026): P01, P02, P05 two of three rounds done; Ageratum in parts of P02 circles. Agro Table 13 young mature: interrow P18 97%, P20 63%, P22 13%; circle P18 4%, P20 33%, P22 120%. Nephrolepis in P22 circles; dense grasses block evacuation in low-lying P20.\n\nMANURING. PA Table 11 (FY2025/26): 893.82 of 1,019.17 mt applied (88%); only February NK Mix short (16.69 of 52.55 mt, 31%, supplier shortage), finished by the visit. Cost RM652/ha, 47% of budget (material RM579 vs 1,000). Agro Table 5 (March 2026): mature 1,461.61 mt applied vs 593.16 mt estimated (RP 845.90 vs 143.50), yet Agro lists many late or missed rounds: NK Mix in P01C/D, P02D/F/G and P05; Mix B five months late in P18/P20 with later rounds pending; P22A first Mix B round not done. Manager says manuring is up to date; Agro asks for accurate records.\n\nFERTILISER PROGRAMME FY2026/27 (Agro Appendix 1, no revision; grams per palm). P01C/D NK Mix 2,500 g in May and Nov; P01A/B/E/F/G and P00C to be replanted, no manuring. P02 NK Mix 2,500 g in Jun, then 2,000-2,500 g in Oct and Feb (6,500-7,500 g a year; C, D, E higher). P05 MIX A 2,000 g in Jun, Sep, Dec and Mar = 8,000 g. P18 (AAR clone) Mix B 2,200 g in May, Aug, Nov, Feb plus RP 2,000 g in Sep = 10,800 g. P20A/B Mix B 2,000 g x4 plus RP 2,000 g = 10,000 g; P20C Mix B 1,700 g in May and Aug, 2,000 g in Nov and Feb, plus RP 2,000 g = 9,400 g. P22 Mix B 1,500 g (May), RP 2,000 g (Jul), Mix B 1,700 g in Aug, Nov, Feb = 8,600 g. PR2025A/D compound 800, 1,000, 1,200 g plus RP 1,500 g = 4,500 g; PR2025B/C compound 800 and 1,000 g plus RP 1,500 g = 3,300 g. Blocks listed as 2025 E/F/G (the PR2026 planting): compound 1,000, 1,200, 1,100-1,200, 1,300-1,500 g plus RP 1,700 g. New plantings CRF 600 g plus RP 500 g in the hole, then nothing for 9 months. Fertiliser to be calculated on the latest palm density.\n\nCOMPOSTING. PA Table 12 (12 months): mature 19,217.32 t on programme 12,847.10 t (150%), 14.96 t/ha; 2005 25.92 t/ha, 2002 21.23, 2001G 20.39, 2018 4.27, 2022 0.19, 2000C and 2020 nil, so still treated as delayed; immature 488.24 t unbudgeted. Cost RM479/ha vs RM462. Agro Table 6 (March 2026): 10,175.52 t on 774.89 ha; application now on hold because of high diesel prices; compost not sampled since 2025, so treat it as a supplement not a substitute for fertiliser.\n\nPESTS AND DISEASES. Rats: PA Table 13 baiting with Storm (flocoumafen 0.05%) in 2018 and \"2019\" (means 2020), 184.72 ha, 7 and 8 rounds; RM22/ha. Barn owl boxes (PA Table 14) 142 vs 149 required, 1 per 11 ha, 22 occupied (15%), versus over 90% at neighbouring Bukit Jin Estate; cause to be investigated. Agro: random census found over 20% fresh damage in P18 and P22; no census in P22, irregular in P18/P20; one baiting round in P22 on 15 April 2026 with no replacement; systematic block-by-block baiting with 7-day replacement until acceptance below 20%. Estate census figures of 80-100% damage in P01/P02 called questionable; use platform census with 20% threshold in tall palms. PA says no serious rat attack. Bagworm: 2025 outbreak in P18 controlled with Dipel (67.91 ha treated, 4 rounds); bagworm RM152/ha, 186% over the RM53 budget; total pests and diseases RM198/ha vs 151. No reinfestation (both reports). Ganoderma: serious in old palms; mounding done in P05; no updated census since the previous visit (Agro); annual GPS census advised, half-yearly where over 5%.\n\nPRUNING. PA Table 16: progressive pruning paid every 3 months, all rounds 100%; fronds stacked between 4 palms; slight over-pruning in young palms (2018B). Cost RM165/ha vs 161. Agro: P01, P02, P05 acceptable, keep one subtending frond; P18 and P20 up to date but over-pruning in P20 and fronds left in circles in P20B; P22 under-pruned with long frond butts and fronds in circles, must be completed.\n\nYOUNG MATURE (Agro section 5). P22: stunted, pale palms on silty, compacted, waterlogged soil; leaf N 2.40%, P 0.153%, K 1.34%, Mg 0.27%, B 17.93 ppm, an uptake problem; advice scupper drains, compost or EFB 40 t/ha, subsoil manuring. P20: small palms on gravelly hills, mild K and Mg deficiency. P18 at 170 SPH needs hexagonal thinning. P05 low-lying areas pale, mild N and K deficiency on laterite P05D.\n\nIMMATURE. PR2025 (129.66 ha, ex 1998A/B/E and 2000A): planted by June 2025 at 148 SPH after weather delays and a July 2024 seedling phytotoxicity incident; watermelon intercrop (grower has now stopped per PA); circles need weeding; first ablation done. PR2026A-C (101.58 ha): Agro Table 15 (April 2026) 12,921 of 15,034 palms planted (86%), land preparation delayed by the contractor; Mucuna only 40%, so keep soft grasses. PA (June) says planting completed, watermelon resumed on 50 ha, census needed. PR2026D-G (179.60 ha): felled and deboled, infilling under way; plant October-November 2026.\n\nDRAINS, ROADS (PA). Drains RM1/ha; desilting needed in low-lying young mature area. Road grading budget RM20,184, nothing done; roads RM89/ha vs 219.\n\nVEHICLES (PA Table 24). 10 farm and 12 mini tractors; WXG 4457 and 3 mini tractors unused, to be sold. Six farm tractors over budget per hour (worst BQD 3982 RM37.66 vs 11.10), mainly repairs from under-use.\n\nRAINFALL (Agro Appendix 2, May-April years). FY21/22 3,080.93 mm, 112 days; FY22/23 2,456.19 mm, 113; FY23/24 2,858.05 mm, 108; FY24/25 2,991.79 mm, 161; FY25/26 May-March only 1,354.92 mm, 125 days (April blank); July 2025 only 8.4 mm.\n\nCONCLUSIONS. PA: performance satisfactory; yield 19.04 t/ha and cost RM270.10/t both better than budget. Agro key issues: waterlogging in old and young mature areas; poor upkeep in P22; heavy rats in P18 and P22; circle weeding delays in PR25; PR26 replanting behind schedule.",
+ "kb": "BUKIT SENORANG ESTATE, Syarikat Penanaman Bukit Senorang Sdn Bhd (United Malacca Berhad group, Peninsular Malaysia). Fact pack from two latest reports. PA Report 1/2026 (Planting Advisor En. Adnan Bin Mustafa; visit 24 June 2026; period reviewed May 2025 to April 2026, 12 months, FY2025/26). Agronomy Report 2/2026 (Agronomist Mr. Chong Kuan Ming; visit 21 October 2026, follow-up to the 23 April 2026 visit (Agronomy Report 1/2026); sets the FY2027/28 manuring programme). Plantation Controller (Peninsular) Mr Low Fook Sin. Estate Senior Manager En. Mohamed Rezal Bin Bakal, who also manages South East Pahang Estate. Financial year runs May to April. Earlier figures quoted from Agronomy Report 1/2026 (Apr 2026 visit) and Agronomy Report 2/2024 (Nov 2024 visit) where named.\n\nAREA (PA Table 1, Apr 2026; Agro 2/2026 Table 1, updated Sep 2026, same). Mature 1,109.98 ha: 2001 224.99 ha, 2002 281.35, 2005 206.24, 2018 100.68, 2020 139.20, 2022 157.52. Immature/replant 410.84 ha: PR2025 A-D 129.66 ha, PR2026 A-C 101.58 ha, PR2026 D-G 179.60 ha. Total planted 1,520.82 ha (title 1,628.85 ha). P98 fully replanted in FY2025/26 (now PR26A-C); P00 and part of P01 being replanted in FY2026/27 (PR26D-G).\n\nREPLANTING PROGRAMME (Agro 2/2026 Table 3, unchanged; PA Table 2 same). FY2025/26: 1998C 23.61, 1998D 29.78, 2000B 48.19 = 101.58 ha. FY2026/27: 2000C 39.77, 2001A 62.56, 2001G 57.80, 2001B 19.47 = 179.60 ha. FY2027/28: 2001B 38.37, 2001F 30.51, 2001E 33.42 = 102.30 ha. Appendix 1 also marks 2001C and 2001D for replanting in 2028/29. Fertiliser for the remaining P01 blocks withdrawn.\n\nPALM CENSUS (Agro 2/2026 Table 4, updated for all mature plantings; palms, SPH previous to current). 2001 26,000 palms, 120 to 98 (-18.33%); 2002 30,114, 116 to 100 (-13.79%); 2005 26,277, 131 to 119 (-9.16%); 2018 19,138, 182 to 179 (-1.65%); 2020 19,062, 125 to 138 (+10.40%); 2022 23,517, 124 to 142 (+14.52%); total 1,109.98 ha, 141,869 palms, 128 SPH. Low density in P00, P01, P02 to be solved by replanting. P20 and P22 rose after supplying and infilling but P20 still below the 148 target. The 'previous SPH' does not match the 1-2026 data (Agro 1/2026 Table 4, census 18 Jul 2024: 2001 105, 2002 107, 2005 128, 2018 170, 2020 146, 2022 148), so the estate must re-verify. PR25 and PR26 SPH to be set by census after planting. P18 close-planted: systematic thinning when canopies overlap (8-10 years); estate identifying palms.\n\nCROP FY2025/26 (PA Table 22, May 2025-Apr 2026). FFB 24,682.36 t vs budget 23,680 t (+4%). Yield 19.04 t/ha vs 18.34 budget. CPO 4,793.31 t; OER 19.42% vs 19.50%; KER 3.27% vs 5.00%; CPO yield 3.65 t/ha. PA last-year column prints 20,195.47 t and 14.84 t/ha, the same as FY2023/24 whole-year in Agro 2/2024 Appendix 3, so treat it with caution.\n\nYIELD HISTORY (estate t/ha, full financial years). FY2021/22 14.57 (17,802.04 t), FY2022/23 20.47 (25,016.9 t), FY2023/24 14.84 (20,195.47 t) from Agro 2/2024 Appendix 3; FY2024/25 18.15 and FY2025/26 19.04 from Agro 1/2026 Table 16. By planting FY2024/25 to FY2025/26 (Agro 1/2026): 2001 18.29 to 19.26; 2002 19.64 to 19.84; 2005 19.13 to 19.64; 2018 27.69 to 25.71; 2020 13.41 to 18.94; 2022 1.07 to 13.17.\n\nYIELD FY2026/27 TO DATE (Agro 2/2026 Table 13, t/ha as at September, i.e. May-Sep, 5 months, vs May-Sep 2025). P01 (244.46 ha) 6.77 vs 10.05 (-32.62%); P02 (281.25 ha) 7.15 vs 9.51 (-24.77%); P05 (206.24 ha) 5.51 vs 9.60 (-42.61%); P18 (100.68 ha) 10.83 vs 11.77 (-7.94%); P20 (138.8 ha) 8.67 vs 8.14 (+6.48%); P22 (157.52 ha) 7.35 vs 5.88 (+24.93%); total 1,109.98 ha 7.32 vs 9.14 (-19.89%), excluding field roads. P98 and P00 excluded. All older plantings fell more than 20% though crop recovery was acceptable. P18 near 11 t/ha in five months is acceptable. P20 expected over 22 t/ha in FY2026/27; P22 at least 18 t/ha. Agro blames the decline on the regional trend and climate: the June-August 2025 dry spell caused soil moisture deficits, bunch abortion and poorer sex differentiation, cutting bunch numbers about six months later. No FFB tonnage for FY2026/27 is printed.\n\nHARVESTING. PA (12 months to Apr 2026): intervals 10-19 days; 53 harvesters vs 63 required; contractor harvests 2018, 2020 and 2022 (397.40 ha) at RM70.00/t for FY2026/27; two mini tractors for infield collection. Agro 2/2026 Table 6 (May-Sep 2026): 2001 11-13, 11-13, 12-13, 10-11, 12-13 days; 2002 10-11, 13-14, 10-12, 10-11, 10-13; 2005 11-13, 11-12, 10-11, 10-12, 10-13, all below 15 days, no backlog, loose fruit collection satisfactory. Table 9 young mature: 2018 10-11, 10-13, 13-15, 15-18, 19-20 days; 2020 10-11, 11-13, 13-17, 14-16, 19-20; 2022 11, 10-11, 10-13, 12-15, 17-19; delays Jul-Sep 2026 up to 20 days, but satisfactory at the visit. Loose fruit left in P20C circles. Table 14 cumulative rounds to Sep 2026 (5 months): 2001 13 (104% of target), 2002 13 (104%), 2005 13.8 (110%), 2018 10 (80%), 2020 9.6 (77%), 2022 11.5 (92%), average 12.2 (98%). Guide: maximum 15 days in P01, P02, P05 and 12 days or less in P18, P20, P22. Agro says workforce reported adequate and no harvester shortage reported (PA counted 53 vs 63 in Apr 2026).\n\nMANURING. PA Table 11 (FY2025/26): 893.82 of 1,019.17 mt applied (88%); Feb NK Mix short (31%) because of supplier shortage, finished by June. Cost RM652/ha vs RM1,374 budget. Agro 2/2026 Table 5, first half FY2026/27 (programme, delivered, applied, mt): NK Mixture 268.27, 268.27, 151.15 (56%); Mixture A 210.22, 210.22, 69.6 (33%); Mixture B 472.5, 472.5, 219.05 (46%); Aruma 1.25, 1.25, 0 (0%); RP 76.41, 76.41, 67 (87%); total 1,028.65, 1,028.65, 506.8 (49%), judged acceptable. Late rounds: Mix A round 1 two months late in P05C, P05D; Mix B round 1 two to three months late in P18A, B, C and P20C; Mix B round 2 two months late in P22B, C, D; RP three months late in P22D. No manuring during the visit, so quality not checked. Deliveries in order, no off-spec; store floor wet, needs correction. Compost discontinued and replaced by EFB at 40 mt/ha starting with P05, marginal soils first; inorganic rates may be cut where EFB is regular. Agro 1/2026 (Mar 2026) had listed many late FY2025/26 rounds and asked for records to be validated.\n\nFERTILISER PROGRAMME FY2027/28 (Agro 2/2026 Appendix 1, grams per palm). P02: MIX A Jun (2,000 g in A, B, F, G; 2,500 g in C, D, E), NK Mix Oct (2,000 / 2,500 g), NK Mix 2,000 g Feb in C, D, E only. P05: MIX A 2,000 g Jun and Dec, NK Mix 2,000 g Sep and Mar. P18 (AAR clone): Mix B 2,500 g May and Nov, Mix B 2,200 g Aug and Feb, RP 2,000 g Sep. P20: Mix B 2,200 g (A, B) or 2,000 g (C) in May and Nov, Mix B 2,000 g Aug and Feb, RP 2,000 g Sep. P22: Mix B 2,000 g May, Aug, Nov, Feb plus RP 2,000 g Jul. PR2025: compound 1,500 g (A) or 1,200 g (B, C, D) Jul, RP 2,000 g Sep, compound 1,500 g Oct, Jan, Apr. PR2026 A-C (148 SPH): compound 1,000 g May, 1,200 g Aug and Nov, 1,500 g Feb, RP 2,000 g Sep. P01: no manuring (2001C, D to be replanted 2028/29; E, F 2027/28; A, B, G 2026/27). New replants CRF 600 g + RP 500 g in the hole, no more for nine months. Specs: Mix B 45% SOA, 40% MOP, 14% kieserite, 1% borate; compound 14:13:9:2.5; CRF 20:6:14:3. FY2026/27 programme (Agro 1/2026): P01C/D NK Mix 2,500 g May and Nov; P02 NK Mix 2,500 g Jun then 2,000-2,500 g Oct and Feb; P05 MIX A 2,000 g x4; P18 Mix B 2,200 g x4 + RP 2,000 g; P20 Mix B 1,700-2,000 g x4 + RP 2,000 g; P22 Mix B 1,500-1,700 g x4 + RP 2,000 g. FY2025/26 programme (Agro 2/2024): P01 and P02 NK Mix 2,500 g twice; P05 NK Mix 2,000 g x3 (+RP 2,000 g in A, B); P18 Mix B 1,750 g then 2,000 g x3 + RP; P20 Mix B 1,500 g then 1,750 g x3 + RP; P22 Mix B 1,500 g x4 + RP 2,000 g.\n\nLEAF NUTRIENTS (Agro 2/2026 Appendix 2, sampled April 2026, results 13 June 2026, % DM). P05 A-E: N 2.59-2.78, P 0.159-0.164, K 1.02-1.08, Mg 0.31-0.33, B 17.12-17.91 ppm, within desired ranges. P20 A-D: N 2.63-2.75, P 0.163, K 1.06-1.08, Mg 0.33-0.35. P18 A-C: N 2.79-2.80, P 0.159-0.161, K 1.00-1.06, Mg 0.29-0.33. P22 A-D: N 2.74-2.84, P 0.159-0.163, K 1.00-1.08, Mg 0.30-0.36. Leaf N improved in P18 and P20; P slightly suboptimal in P18C and P22A; no K or Mg deficiency; B acceptable. No leaf sampling for P01, P02 (over 23 years, replanting soon). Pale canopies in P02D and low-lying P05 (leaching or mild waterlogging): inspect and desilt drains. EFB on sandy and lateritic soils.\n\nYOUNG MATURE (Agro 2/2026 section 5). P18, P20 growth generally satisfactory except lateritic gravelly areas (small canopies, short trunks): EFB or compost. A small part of P22 stunted on silty, compacted, waterlogged soil with low N, P, Mg in the affected palms; Mg yellowing in P22 minor; drains and compost/EFB 40 mt/ha advised before but limited progress; subsoil manuring may help. Pruning up to date; over-pruning down in P18, P20 but still evident in P20; P22 under-pruned, fronds cut during harvesting, fronds in circles; frond stacking poor on terraces. Premature frond snapping in P18C, minor, probably dry weather. Weeds: soft grasses dominant; Clidemia, wild brinjal, VOPs and lalang reduced, still sporadic in P22A; Nephrolepis in P22 circles reduced. Path spraying with glyphosate in low-lying areas.\n\nWEEDING (Agro 2/2026 Table 8, as of Sep 2026). First round inter-row and circle 100% in all mature fields; second circle round done in 2001. Triclopyr by mist blower and glyphosate by knapsack adopted; ground cover satisfactory; Clidemia hirta patches in P05; VOPs to be spot sprayed. PA (FY2025/26): circle 92% (2.77 rounds), selective 98%; weeding RM298/ha vs 286.\n\nPESTS AND DISEASES. Rats (Agro 2/2026 Table 10): 2018 36% Jul 2026, baiting Aug with second-generation rodenticides, 9% Sep; 2020 42%, 12%; 2022 38%, 8%. Damage still visible (P18A, P18 platforms, P20A, P22A): continue control and follow-up baiting. No recent census for old plantings; quarterly census, platform census at 20% threshold in tall palms. Barn owl occupancy not assessed (no data; PA Apr 2026: 142 boxes, 22 occupied, 15%). Bagworm: none since 2025 (PA: RM152/ha vs RM53 budget for the 2025 outbreak). Ganoderma: major concern in old plantings, census still not completed; infected palms in P02C, P02D, fallen palms in P01C, P02C, P18B, P20C; debole infected and dead palms; sanitation at replanting (dig out diseased points 1.5 m cube, sun 1 month, plough twice 30 cm deep, new rows off old points at 29 x 29 ft, 148 palms/ha, AMF 500 g). Census data in the agronomy report for visit 2/2025 (30 Dec 2025): 17,702 Ganoderma palms (14%) and 40,053 dead (24%) on 1,122.6 ha. Immature: Apogonia declined; Oryctes localized in PR25B, C; spear drench cypermethrin 0.1% fortnightly above 10%.\n\nPRUNING. PA FY2025/26: all rounds 100%; RM165/ha vs 161. Agro 2/2026 Table 7: progressive pruning first half 100% (2001 224.99 ha, 2002 281.35, 2005 206.24); quality acceptable; frond stacking in flooded P05E needs restacking.\n\nIMMATURE PR2025 (129.66 ha; Table 11 lists 134.02 ha, 19,835 palms at 148 SPH; IOI and Genting seed). Growth variable; PR25A larger, most palms undersized; ablation on palms over 14 months, at least 3 rounds in PR25B-D; EFB 30 mt/ha in two bands 1.5-2.0 m from the palm; GPS survey and palm census; infill vacant points; circle weeding overdue in places; part still under watermelon; Mucuna planting in progress.\n\nREPLANTING. PR26A-C (101.58 ha, P98C, P98D, P00B): fully planted with minimal transplanting shock; land preparation was delayed by the contractor; sanitation ploughing done; poor alignment on POME furrow beds and some close planting; CRF 600 g + RP 500 g + AMF 500 g per hole; legume failed in PR26E-G, keep soft grasses; EFB mulch in circles. PR26D-G (FY2026/27, P00C, P01A, P01B, P01G, 179.6 ha): felling, deboling, close hole and new drains 100%; pulverize 0%; roads and cambered bunds not started; planting from November 2026 with CK nursery seedlings; second blanket spray needed before Mucuna.\n\nCOST (PA Table 23, 12 months to Apr 2026, RM/t FFB). General charges 81.90 vs 92.56; upkeep and cultivation 102.02 vs 151.89; harvesting and collection 86.18 vs 94.19; total RM270.10/t vs RM338.63 budget (20% below). General charges RM1,558.98/ha vs RM1,699.63. Upkeep RM1,942/ha vs RM2,789. Pests and diseases RM198/ha vs 151. Roads RM89/ha vs 219 (grading RM20,184 budgeted, not done). Composting RM479/ha vs 462.\n\nLABOUR (PA Table 3, Apr 2026). 112 workers vs 125; harvesters 53 vs 63; MTG drivers 7 vs 9; tractor drivers 5 vs 8. Senior Assistant and 2 Field Supervisor posts unfilled. Idle WXG 4457 and 3 mini tractors to be sold.\n\nRAINFALL. Agro 2/2026: no analysis, estate did not supply updated records. Agro 1/2026: FY2024/25 2,991.79 mm (161 days); FY2025/26 May-Mar 1,354.92 mm (125 days); July 2025 only 8.4 mm.\n\nCONCLUSIONS. PA: FY2025/26 yield 19.04 t/ha and cost RM270.10/t both better than budget. Agro 2/2026: conditions improved, no significant field maintenance delays; yield down about 20% in May-Sep 2026 in line with the region; canopy management in short palms still needs work; rats reduced after baiting; Ganoderma census still outstanding.",
  "ffbProd": {
   "years": [
    {
-    "year": 2025,
-    "label": "FY2024/25",
+    "year": 2022,
+    "label": "FY2021/22",
+    "t": 17802.04,
+    "src": "Agronomy Report 2/2024 Appendix 3, 2021/22 (whole)"
+   },
+   {
+    "year": 2023,
+    "label": "FY2022/23",
+    "t": 25016.9,
+    "src": "Agronomy Report 2/2024 Appendix 3, 2022/23 (whole)"
+   },
+   {
+    "year": 2024,
+    "label": "FY2023/24",
     "t": 20195.47,
-    "src": "PA Report 1/2026 Table 22, last-year actual 12 months (May 2024–Apr 2025)"
+    "src": "Agronomy Report 2/2024 Appendix 3, 2023/24 (whole)"
    },
    {
     "year": 2026,
@@ -4621,12 +6790,130 @@
    }
   ],
   "monthly": {},
-  "monthlySrc": "No monthly FFB tonnage table in PA Report 1/2026 or Agronomy Report 1/2026.",
+  "monthlySrc": "No monthly FFB tonnage table in PA Report 1/2026, Agronomy Report 1/2026 or Agronomy Report 2/2026.",
   "combinedWith": null,
-  "notes": "No FY2026/27 tonnage printed (PA covers to Apr 2026; Agro visit Apr 2026), so no ytd. PA 8.1 text says 24,683.36 t; Table 22, front table item 16 and 14.12 say 24,682.36 t (used). Agronomy Report 1/2026 prints only t/ha (Table 16), no tonnes. Conflict on FY2024/25: PA 20,195.47 t = 14.84 t/ha, but Agro Table 16 gives 18.15 t/ha for FY2024/25 (see issues). The PA last-year columns are labelled actual (same-period and 12 months, both 20,195.47), not budget (budget 23,680)."
+  "notes": "FY2024/25 tonnage left out: PA 1/2026 Table 22 (and PA 2/2025 Table 18) print last-year 12 months 20,195.47 t at 14.84 t/ha, identical to FY2023/24 whole-year in Agro 2/2024 Appendix 3 (20,195.47 t, 14.84 t/ha), so it looks copied from FY2023/24; PA 2/2025 also gives May–Oct 2024 alone as 14,095.56 t. Agro 1/2026 gives FY2024/25 yield 18.15 t/ha but no tonnes. No FY2026/27 tonnage printed: Agro 2/2026 gives only t/ha to Sep 2026 (7.32 t/ha, May–Sep 2026); PA covers to Apr 2026. FY2025/26: PA 8.1 text says 24,683.36 t; Table 22 says 24,682.36 t (used). PA 2/2025: FY2025/26 May–Oct 2025 14,671.62 t vs 12,926 t budget."
  },
  "blockEstateWide": {
   "manuring": [
+   {
+    "k": "Manuring 1st half FY2026/27 (Oct 2026)",
+    "v": "Table 5, first half FY2026/27 (programme / delivered / applied, mt): NK Mixture 268.27 / 268.27 / 151.15 (56%); Mixture A 210.22 / 210.22 / 69.6 (33%); Mixture B 472.5 / 472.5 / 219.05 (46%); Aruma 1.25 / 1.25 / 0 (0%); RP 76.41 / 76.41 / 67 (87%); total 1,028.65 / 1,028.65 / 506.8 (49%). Agronomist: 49% of the annual programme in the first half, acceptable.",
+    "src": "Agro 2/2026",
+    "stats": [
+     {
+      "l": "Applied",
+      "v": "506.8 mt",
+      "d": "of 1,028.65 mt (49%)"
+     },
+     {
+      "l": "Delivered",
+      "v": "1,028.65 mt",
+      "d": "100% of programme"
+     }
+    ],
+    "tbl": {
+     "cols": [
+      "Fertiliser",
+      "Programme",
+      "Applied",
+      "%"
+     ],
+     "rows": [
+      [
+       "NK Mixture",
+       "268.27",
+       "151.15",
+       "56%"
+      ],
+      [
+       "Mixture A",
+       "210.22",
+       "69.6",
+       "33%"
+      ],
+      [
+       "Mixture B",
+       "472.5",
+       "219.05",
+       "46%"
+      ],
+      [
+       "Aruma",
+       "1.25",
+       "0",
+       "0%"
+      ],
+      [
+       "RP",
+       "76.41",
+       "67",
+       "87%"
+      ],
+      [
+       "Total",
+       "1,028.65",
+       "506.8",
+       "49%"
+      ]
+     ]
+    },
+    "note": "mt; programme labelled '2026 (1st half)'"
+   },
+   {
+    "k": "Late rounds 1st half FY2026/27",
+    "v": "Most applications on schedule except: Mix A round 1 two months late in P05C and P05D; Mix B round 1 two to three months late in P18A, P18B, P18C and P20C; Mix B round 2 two months late in P22B, P22C, P22D; RP three months late in P22D.",
+    "src": "Agro 2/2026",
+    "tbl": {
+     "cols": [
+      "Round",
+      "Blocks",
+      "Late by"
+     ],
+     "rows": [
+      [
+       "Mix A rd 1",
+       "P05C, D",
+       "2 months"
+      ],
+      [
+       "Mix B rd 1",
+       "P18A–C, P20C",
+       "2–3 months"
+      ],
+      [
+       "Mix B rd 2",
+       "P22B–D",
+       "2 months"
+      ],
+      [
+       "RP",
+       "P22D",
+       "3 months"
+      ]
+     ]
+    }
+   },
+   {
+    "k": "Compost to EFB Oct 2026",
+    "v": "Compost application discontinued; replaced by EFB at 40 mt/ha, starting with P05, spread evenly with priority to marginal soils; inorganic rates may be adjusted where EFB is applied regularly.",
+    "src": "Agro 2/2026"
+   },
+   {
+    "k": "Store and quality Oct 2026",
+    "v": "No manuring during the visit, so application quality not assessed. Deliveries in order with no off-specification consignments; fertiliser properly stockpiled, but the wet store floor needs prompt correction.",
+    "src": "Agro 2/2026",
+    "pts": [
+     "No manuring at the visit: quality not assessed",
+     "Deliveries in order, no off-spec consignments",
+     "Wet store floor needs prompt correction"
+    ]
+   },
+   {
+    "k": "FY2027/28 programme basis",
+    "v": "Programme (Appendix 1) based on latest leaf analysis, field observations, soil, yield and estate rainfall records; mixtures as main source, kieserite and RP for specific blocks; new replants and supplies CRF 600 g (20:6:14:3) + RP 500 g in the hole, then nothing for nine months; no fertiliser for blocks due for replanting in FY2027/28 and FY2028/29; requirement to be calculated on latest palm density.",
+    "src": "Agro 2/2026"
+   },
    {
     "k": "Manuring FY2025/26 (May 2025–Apr 2026)",
     "v": "Programme 1,019.17 t, applied 893.82 t (88%) in 12 months. By month (applied of required): May NK Mix 58.02 of 58.02 t (100%); May Mix B 89.30 of 97.36 t (92%); Jun NK Mix 134.82 t (100%); Aug Mix B 71.63 t (100%); Aug RP 43.22 of 86.45 t (100% printed); Sep Mix B 35.28 t (100%); Sep RP 38.20 of 76.40 t (100% printed); Oct NK Mix 52.55 t (100%); Nov NK Mix 58.02 t (100%); Nov Mix B 71.63 t (100%); Dec Mix B 35.28 t (100%); Jan NK Mix 82.27 t (100%); Feb NK Mix 16.69 of 52.55 t (31%); Mar Mix B 106.91 t (100%).",
@@ -4896,6 +7183,63 @@
   ],
   "spraying": [
    {
+    "k": "Weeding as of Sep 2026",
+    "v": "Table 8: first round of inter-row and circle weeding 100% in all fields (2001, 2002, 2005, 2018, 2020, 2022); second circle round done in 2001 only. Systemic herbicides (e.g. triclopyr) by mist blower for inter-rows and glyphosate by knapsack for circles adopted; ground vegetation generally satisfactory, soft grasses preserved, circles at acceptable radius.",
+    "src": "Agro 2/2026",
+    "tbl": {
+     "cols": [
+      "Field",
+      "Inter-row rd 1",
+      "Circle rd 1",
+      "Circle rd 2"
+     ],
+     "rows": [
+      [
+       "2001",
+       "100%",
+       "100%",
+       "100%"
+      ],
+      [
+       "2002",
+       "100%",
+       "100%",
+       "–"
+      ],
+      [
+       "2005",
+       "100%",
+       "100%",
+       "–"
+      ],
+      [
+       "2018",
+       "100%",
+       "100%",
+       "–"
+      ],
+      [
+       "2020",
+       "100%",
+       "100%",
+       "–"
+      ],
+      [
+       "2022",
+       "100%",
+       "100%",
+       "–"
+      ]
+     ]
+    },
+    "note": "FY2026/27 to Sep 2026; triclopyr (mist blower) inter-row, glyphosate (knapsack) circles"
+   },
+   {
+    "k": "Weeds Oct 2026",
+    "v": "Volunteer oil palm seedlings (VOPs) sporadic across fields: spot spray. Harvesting paths roto-slashed; glyphosate path spraying advised in low-lying areas with dense soft grass.",
+    "src": "Agro 2/2026"
+   },
+   {
     "k": "Circle & path spraying (May 2025–Apr 2026)",
     "v": "Programme 3,517.62 ha (3 rounds on 1,172.54 ha); 3,249.16 ha done (92%), 2.77 rounds, 12 months to Apr 2026. All fields 3 rounds except 2001 (2 rounds).",
     "src": "PA 1/2026",
@@ -4984,6 +7328,60 @@
    }
   ],
   "pests": [
+   {
+    "k": "Rat census Jul–Sep 2026",
+    "v": "Table 10 (young mature): 2018 36% in Jul 2026, baiting Aug, 9% in Sep; 2020 42%, baiting, 12%; 2022 38%, baiting, 8%. Baiting used second-generation rodenticides in Aug 2026. No recent census for older plantings (2001, 2002, 2005); quarterly census advised, platform-based with 20% threshold in tall palms (P00, P01, P02, P05).",
+    "src": "Agro 2/2026",
+    "tbl": {
+     "cols": [
+      "Field",
+      "Jul 2026",
+      "Aug 2026",
+      "Sep 2026"
+     ],
+     "rows": [
+      [
+       "2018",
+       "36%",
+       "Baiting",
+       "9%"
+      ],
+      [
+       "2020",
+       "42%",
+       "Baiting",
+       "12%"
+      ],
+      [
+       "2022",
+       "38%",
+       "Baiting",
+       "8%"
+      ]
+     ]
+    },
+    "note": "Older plantings: no census data at the visit"
+   },
+   {
+    "k": "Barn owls Oct 2026",
+    "v": "Box occupancy could not be assessed: no census data provided. Estate had been asked to find the cause of low occupancy and fix it.",
+    "src": "Agro 2/2026"
+   },
+   {
+    "k": "Ganoderma Oct 2026",
+    "v": "Major concern in the older plantings with significant loss of productive palms; the systematic census advised last visit was still not completed. Debole severely infected or dead palms; annual census; sanitation at replanting (dig out diseased points, plough twice, offset rows, AMF 500 g per hole).",
+    "src": "Agro 2/2026",
+    "pts": [
+     "Major concern; productive palms lost in old plantings",
+     "Census advised last visit still not completed",
+     "Debole infected/dead palms; sanitation at replanting"
+    ]
+   },
+   {
+    "k": "Leaf pests Oct 2026",
+    "v": "No outbreaks of leaf-eating pests reported; no bagworm recurrence since 2025; keep regular census.",
+    "src": "Agro 2/2026"
+   },
    {
     "k": "Pest & disease cost FY2025/26 (May 2025–Apr 2026)",
     "v": "RM198/ha vs budget RM151/ha; bagworm RM152/ha (77% of total, budget RM53/ha); rat baiting RM22/ha vs RM36/ha; others RM24/ha.",
@@ -5082,44 +7480,158 @@
     ],
     "note": "Estate total in 2025 census data"
    }
+  ],
+  "yield": [
+   {
+    "k": "Yield May–Sep 2026 by planting",
+    "v": "Table 13, FFB t/ha as at September (May–Sep, 5 months), 2025/26 vs 2026/27: P01 (244.46 ha) 10.05 to 6.77 (-32.62%); P02 (281.25 ha) 9.51 to 7.15 (-24.77%); P05 (206.24 ha) 9.60 to 5.51 (-42.61%); P18 (100.68 ha) 11.77 to 10.83 (-7.94%); P20 (138.8 ha) 8.14 to 8.67 (+6.48%); P22 (157.52 ha) 5.88 to 7.35 (+24.93%); total 1,109.98 ha 9.14 to 7.32 (-19.89%), excl. field roads. P98 and P00 excluded (replanting). Decline in line with the regional trend, likely from the Jun–Aug 2025 dry spell (bunch abortion, sex ratio).",
+    "src": "Agro 2/2026",
+    "tbl": {
+     "cols": [
+      "Field",
+      "May–Sep 2025",
+      "May–Sep 2026",
+      "Diff %"
+     ],
+     "rows": [
+      [
+       "P01",
+       "10.05",
+       "6.77",
+       "-32.62"
+      ],
+      [
+       "P02",
+       "9.51",
+       "7.15",
+       "-24.77"
+      ],
+      [
+       "P05",
+       "9.60",
+       "5.51",
+       "-42.61"
+      ],
+      [
+       "P18",
+       "11.77",
+       "10.83",
+       "-7.94"
+      ],
+      [
+       "P20",
+       "8.14",
+       "8.67",
+       "+6.48"
+      ],
+      [
+       "P22",
+       "5.88",
+       "7.35",
+       "+24.93"
+      ],
+      [
+       "Total",
+       "9.14",
+       "7.32",
+       "-19.89"
+      ]
+     ]
+    },
+    "note": "t/ha; 1,109.98 ha mature, excl. field roads"
+   },
+   {
+    "k": "Harvesting rounds to Sep 2026",
+    "v": "Table 14, cumulative rounds Sep 2026 (5 months): 2001 13 (104% of target), 2002 13 (104%), 2005 13.8 (110%), 2018 10 (80%), 2020 9.6 (77%), 2022 11.5 (92%); average 12.2 (98%). Short-palm areas missed the minimum round target. Guide: max 15 days in P01, P02, P05; 12 days or less in P18, P20, P22.",
+    "src": "Agro 2/2026",
+    "tbl": {
+     "cols": [
+      "Field",
+      "Rounds",
+      "Of target"
+     ],
+     "rows": [
+      [
+       "2001",
+       "13",
+       "104%"
+      ],
+      [
+       "2002",
+       "13",
+       "104%"
+      ],
+      [
+       "2005",
+       "13.8",
+       "110%"
+      ],
+      [
+       "2018",
+       "10",
+       "80%"
+      ],
+      [
+       "2020",
+       "9.6",
+       "77%"
+      ],
+      [
+       "2022",
+       "11.5",
+       "92%"
+      ],
+      [
+       "Average",
+       "12.2",
+       "98%"
+      ]
+     ]
+    }
+   }
+  ],
+  "other": [
+   {
+    "k": "Rainfall Oct 2026",
+    "v": "Rainfall analysis not done: estate had not provided updated rainfall records.",
+    "src": "Agro 2/2026"
+   }
   ]
  },
- "blockGaps": "fertPrev (FY2025/26 per-block programme) not found: both Agronomy reports supplied (Apr 2026 and the Dec 2025 visit) give only the FY2026/27 programme; the FY2025/26 programme would be in the Jun 2025 visit report. FY2025/26 rounds and months appear only in the deviations list (in manuring rows). No FY2026/27 manuring or spraying progress (reports end Apr 2026, except Mix B being applied in 2020A at the Jun 2026 visit). No Ganoderma census newer than the data reported at the Jun 2025 visit; no block bagworm census. Jun 2025 leaf results only for P05 B–E, P18, P20 (page 1 of the lab sheet not in the report); leaf results for Apr 2026 samples pending. P2022 missing from PA pruning table. No yields for PR blocks. Agro Appendix 1 gives no annual total for 2025 E/F/G (PR2026A-C).",
+ "blockGaps": "No sub-block yields in Agro 2/2026 (Table 13 is by planting, May–Sep 2026) or PA 1/2026; FY2026/27 sub-block manuring progress only as the late-round list (Agro 3.3), so bars exist only for rounds named there. No FY2026/27 tonnage. No leaf results for P01, P02 (not sampled) or immature blocks. No rat census for older plantings or barn owl data in Agro 2/2026. No Ganoderma census newer than the data reported Dec 2025. fertPrev = FY2025/26 programme from Agronomy Report 2/2024 (27 Nov 2024 visit, Appendix 1); no later amendment report in the Drive folder. No FY2027/28 rounds for PR2026D–G after the planting-hole dose. PR2025 FY2025/26 programme is the Agro 2/2024 '2024, to be confirmed' row. Rainfall not updated (Agro 2/2026 8.15).",
  "blockMap": "Dashboard ids are plantings (fields). Reports use fields (P1998/1998, P2000, P2001, P2002, P2005, P2018, P2020, P2022) with sub-blocks A–G, which are folded into their planting. PA 'field 2019' (139.20 ha) and Agro Dec 2025 'P19' (144.46 ha) = P2020. P2001 dashboard (224.99 ha) = 2001 B (38.37 ha left), C, D, E, F after 2001A, 2001G and 19.47 ha of 2001B were felled; Agro tables often still use 364.82 ha for P01. PR2025 = Agro PR25 / P2025 A–D (Dec 2025 report also calls it PR24). PR2026A-C = PA 2026A/B/C = Agro PR26 = Dec 2025 report 'PR25E, F&G' = Appendix 1 '2025 E, F, G' (ex 1998C, 1998D, 2000B). PR2026D-G = PA 2026 D/E/F/G (ex 2000C and 2001A, G, part B); Appendix 1 rows 2000C and 2001A/B/G give its planting-hole dose. P1998 and P2000 are fully replanted; they keep history only.",
  "top": {
   "limits": [
    {
+    "t": "Dry spell cut the 2026 crop",
+    "s": "Dry-spell crop drop",
+    "d": "Mature yield 7.32 t/ha in May–Sep 2026 vs 9.14 in May–Sep 2025 (-19.89%); P05 -42.61%, P01 -32.62%. Agro links it to the Jun–Aug 2025 dry spell (bunch abortion).",
+    "src": "Agro 2/2026 s.8"
+   },
+   {
     "t": "Ganoderma in the old palms",
     "s": "Ganoderma",
-    "d": "Agro calls it the main yield-limiting factor: 17,702 Ganoderma palms (14%) and 40,053 dead (24%) on 1,122.6 ha in the 2025 census data; no census update since.",
-    "src": "Agro 1/2026",
+    "d": "Major concern in old plantings, productive palms lost; census advised in Apr 2026 still not done. Dec 2025 report data: 17,702 Ganoderma palms (14%), 40,053 dead (24%).",
+    "src": "Agro 2/2026 · Agro 1/2026",
     "rep": true
    },
    {
     "t": "Old, thin stands in P01 and P02",
     "s": "Old, thin stands",
-    "d": "More than 50% of palms are over 20 years old and prime plantings are only 7% of the area. Stands 105 SPH in P01 and 107 SPH in P02 (Jul 2024 census).",
-    "src": "Agro 1/2026 · PA 1/2026"
+    "d": "Sep 2026 census: P01 98 palms/ha (120 before), P02 100 (116), P05 119 (131). Low density in P00, P01, P02, to be fixed by replanting.",
+    "src": "Agro 2/2026 Table 4"
    },
    {
-    "t": "Heavy rat damage in P18 and P22",
-    "s": "Rats in P18, P22",
-    "d": "Random census above 20% at the Apr 2026 visit (15 of 42 palms, 36%, in Dec 2025). P22 had one baiting round on 15 Apr 2026, no bait replacement; no regular census in P18, P20.",
-    "src": "Agro 1/2026",
-    "rep": true
+    "t": "Slow harvesting in young palms",
+    "s": "Slow harvesting",
+    "d": "Intervals up to 19–20 days in P18 and P20 in Sep 2026; rounds May–Sep 2026 only 10 (80% of target) in P18 and 9.6 (77%) in P20; loose fruit left in P20C.",
+    "src": "Agro 2/2026 Tables 9, 14"
    },
    {
-    "t": "Manuring rounds late in young palms",
-    "s": "Late manuring",
-    "d": "Estate records to Mar 2026: Mix B round 1 five months late in P18 and P20, round 4 pending in P18, P20, P22; NK Mix round 2 pending in P05A–E. Manager says up to date (PA: 88% applied).",
-    "src": "Agro 1/2026 · PA 1/2026",
-    "rep": true
-   },
-   {
-    "t": "Waterlogged, stunted palms in P22",
-    "s": "Waterlogging",
-    "d": "Stunted, pale P22 palms on silty, compacted, waterlogged soil (stagnant water in P22A, P22C); leaf N 2.40%, Mg 0.27%. Low-lying P05E also pale after flooding in 2026.",
-    "src": "Agro 1/2026"
+    "t": "Rat damage in young mature palms",
+    "s": "Rats in P18–P22",
+    "d": "Damage 36% (P18), 42% (P20), 38% (P22) in Jul 2026; down to 9%, 12% and 8% in Sep 2026 after Aug baiting, but fresh damage still seen.",
+    "src": "Agro 2/2026 Table 10"
    }
   ],
   "pa": [
@@ -5158,5 +7670,14 @@
     "rep": true
    }
   ]
+ },
+ "reportName": "Bukit Senorang Estate",
+ "ytdCurrent": {
+  "year": 2027,
+  "label": "FY2026/27",
+  "period": "May–Sep 2026",
+  "yph": 7.32,
+  "prevSame": 9.14,
+  "src": "Agronomy Report 2/2026 Table 13 (mature 1,109.98 ha excl. field roads; same period last year May–Sep 2025)"
  }
 }
