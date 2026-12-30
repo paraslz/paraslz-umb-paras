@@ -10,11 +10,11 @@
  },
  "reports": {
   "pa": {
-   "title": "Planting Advisory Report 1/2026",
-   "visit": "2026-06-25",
-   "period": "May 2025–Apr 2026 (FY2025/26)",
-   "costTo": "Apr 2026",
-   "url": "https://drive.google.com/file/d/1I7W7NUbPXwma-njlVLuanAplsgWERbkO/view"
+   "title": "Planting Advisory Report 2/2026",
+   "visit": "2026-12-08",
+   "period": "May–Sep 2026 (FY2026/27, 5 months)",
+   "costTo": "Sep 2026",
+   "url": "https://drive.google.com/file/d/1LkrcZoTh97vDPuNOFx6X7Xwj6dlFC0FK/view"
   },
   "agro": {
    "title": "Agronomy Report 1/2026",
@@ -32,403 +32,439 @@
   "nursery": null
  },
  "kpi": {
-  "ffb": 34259.92,
-  "ffbBudget": 30453.0,
-  "ffbPeriod": "May 2025–Apr 2026 (FY2025/26)",
-  "yph": 22.51,
-  "yphBudget": 20.01,
-  "yphPrevSame": 22.3,
-  "cop": 281.75,
-  "copBudget": 296.9,
-  "copPeriod": "May 2025–Apr 2026 (FY2025/26)",
-  "gcHa": 1260.21,
-  "gcHaBudget": 1256.97,
-  "ucHa": 3180.87,
-  "ucHaBudget": 2934.31,
-  "hcT": 84.45,
-  "hcTBudget": 87.41,
-  "workers": 117,
+  "ffb": 13180.56,
+  "ffbBudget": 20935.0,
+  "ffbPeriod": "May–Sep 2026 (FY2026/27, 5 months)",
+  "yph": 8.65,
+  "yphBudget": 13.75,
+  "yphPrevSame": 14.02,
+  "cop": 351.74,
+  "copBudget": 217.8,
+  "copPeriod": "May–Sep 2026 (FY2026/27, 5 months)",
+  "gcHa": 680.9,
+  "gcHaBudget": 662.16,
+  "ucHa": 1090.5,
+  "ucHaBudget": 1435.96,
+  "hcT": 85.84,
+  "hcTBudget": 77.18,
+  "workers": 114,
   "workersReq": 129,
-  "harvesters": 62,
+  "harvesters": 64,
   "harvestersReq": 69,
-  "harvestInterval": "13–16 days (PA Table 18); Agro monthly 8–26 days",
-  "manuringPct": 88,
-  "manuringNote": "1,905.70 of 2,156.50 mt applied, FY2025/26 to Apr 2026 (PA; completed by the June visit). Agro: 1,702.75 of 2,023.17 mt at May 2026 (printed 91%, arithmetically 84%)",
-  "circlePct": 62,
-  "selectivePct": 85,
-  "pruningPct": 100
+  "harvestInterval": "10–13 days, Sep 2026; 14–15.8 rounds May–Sep 2026 (PA Table 19)",
+  "manuringPct": 71,
+  "manuringNote": "616.4 of 868.42 mt due by Sep 2026 applied (PA Table 10); annual programme FY2026/27 1,787.73 mt",
+  "circlePct": 1.45,
+  "selectivePct": 39.07,
+  "pruningPct": null
  },
  "costParts": [
   {
    "name": "General charges",
-   "actual": 55.99,
-   "budget": 62.82
+   "actual": 90.58,
+   "budget": 47.01
   },
   {
    "name": "Upkeep & cultivation",
-   "actual": 141.32,
-   "budget": 146.66
+   "actual": 170.56,
+   "budget": 123.38
   },
   {
    "name": "Harvest & collection",
-   "actual": 84.45,
-   "budget": 87.41
+   "actual": 90.6,
+   "budget": 47.41
   }
  ],
  "costDetail": {
-  "period": "May 2025–Apr 2026 (FY2025/26)",
-  "src": "PA Report 1/2026, section 9 Table 21, with Table 19 (harvesting), Table 6 (upkeep) and Appendix 1–2 (general charges)",
-  "ffb": 34259.92,
+  "period": "May–Sep 2026 (FY2026/27, 5 months)",
+  "src": "Planting Advisory Report 2/2026, section 9 Table 22, with Table 20 (harvesting & collection RM/t), Table 7 (upkeep RM) and Table 6 (general charges RM)",
+  "ffb": 13180.56,
   "groups": [
    {
     "name": "Harvest & collection",
-    "actual": 84.45,
-    "budget": 87.41,
+    "actual": 90.6,
+    "budget": 47.41,
     "items": [
      {
       "item": "FFB supervision",
-      "actual": 3.75,
-      "budget": 4.93
+      "actual": 3.54,
+      "budget": 3.0
      },
      {
       "item": "Harvesting own FFB",
-      "actual": 36.63,
-      "budget": 51.3
+      "actual": 12.42,
+      "budget": 19.35
      },
      {
       "item": "Contract harvesting & collection",
-      "actual": 13.02,
-      "budget": 0.0
-     },
-     {
-      "item": "Loose fruit collection",
-      "actual": 2.01,
-      "budget": 0.0
+      "actual": 53.22,
+      "budget": 27.5
      },
      {
       "item": "Infield loading",
-      "actual": 12.24,
-      "budget": 16.88
+      "actual": 1.39,
+      "budget": 12.01
      },
      {
       "item": "Internal transport",
-      "actual": 16.05,
-      "budget": 13.0
+      "actual": 16.13,
+      "budget": 14.5
      },
      {
       "item": "Harvesting tools/implements",
-      "actual": 0.75,
-      "budget": 1.3
+      "actual": 0.0,
+      "budget": 1.0
+     },
+     {
+      "item": "External transport",
+      "actual": 0.02,
+      "budget": 0.0
      }
     ]
    },
    {
     "name": "Upkeep & cultivation",
-    "actual": 141.32,
-    "budget": 146.66,
+    "actual": 170.56,
+    "budget": 123.38,
     "items": [
      {
       "item": "Upkeep supervision",
-      "actual": 1.74,
-      "budget": 3.12,
+      "actual": 2.47,
+      "budget": 1.18,
       "calc": true
      },
      {
-      "item": "Weeding - selective/blanket spray",
-      "actual": 4.01,
-      "budget": 5.86,
+      "item": "Weeding",
+      "actual": 8.11,
+      "budget": 8.5,
       "calc": true
      },
      {
-      "item": "Weeding - circle spray",
-      "actual": 3.79,
-      "budget": 5.4,
-      "calc": true
-     },
-     {
-      "item": "Manuring - labour",
-      "actual": 3.05,
-      "budget": 3.97,
-      "calc": true
-     },
-     {
-      "item": "Manuring - transport",
-      "actual": 3.1,
-      "budget": 4.1,
-      "calc": true
-     },
-     {
-      "item": "Manuring - material",
-      "actual": 61.52,
-      "budget": 71.81,
-      "calc": true
-     },
-     {
-      "item": "Rat baiting",
-      "actual": 0.05,
-      "budget": 3.73,
-      "calc": true
-     },
-     {
-      "item": "Pest & disease - others",
-      "actual": 3.41,
-      "budget": 3.02,
+      "item": "Manuring",
+      "actual": 87.36,
+      "budget": 63.95,
       "calc": true
      },
      {
       "item": "Composting",
-      "actual": 28.87,
-      "budget": 21.72,
+      "actual": 16.94,
+      "budget": 19.0,
+      "calc": true
+     },
+     {
+      "item": "Pests & diseases",
+      "actual": 12.93,
+      "budget": 4.96,
+      "calc": true
+     },
+     {
+      "item": "Census & thinning out",
+      "actual": 0.2,
+      "budget": 0.08,
       "calc": true
      },
      {
       "item": "Drains",
-      "actual": 0.27,
-      "budget": 1.48,
+      "actual": 0.36,
+      "budget": 1.07,
       "calc": true
      },
      {
       "item": "Roads & bridges",
-      "actual": 2.68,
-      "budget": 9.98,
+      "actual": 0.9,
+      "budget": 7.68,
       "calc": true
      },
      {
-      "item": "Soil/water conservation (palm base mounding)",
-      "actual": 20.01,
-      "budget": 0.0,
+      "item": "Soil/water conservation (palm mounding)",
+      "actual": 10.44,
+      "budget": 12.83,
+      "calc": true
+     },
+     {
+      "item": "Boundaries, survey, fences",
+      "actual": 1.32,
+      "budget": 0.08,
       "calc": true
      },
      {
       "item": "Pruning",
-      "actual": 7.57,
-      "budget": 9.53,
+      "actual": 12.24,
+      "budget": 5.94,
       "calc": true
      },
      {
-      "item": "Other (5 items)",
-      "actual": 1.25,
-      "budget": 2.94,
+      "item": "Tools",
+      "actual": 0.02,
+      "budget": 0.0,
       "calc": true
      }
     ]
    },
    {
     "name": "General charges",
-    "actual": 55.99,
-    "budget": 62.82,
+    "actual": 90.58,
+    "budget": 47.01,
     "items": [
      {
       "item": "Staff salary & allowance",
-      "actual": 8.98,
-      "budget": 11.66,
+      "actual": 12.53,
+      "budget": 10.33,
       "calc": true
      },
      {
       "item": "Staff bonus",
-      "actual": 2.44,
-      "budget": 2.75,
+      "actual": 3.89,
+      "budget": 2.45,
       "calc": true
      },
      {
       "item": "Staff EPF",
-      "actual": 2.05,
-      "budget": 2.16,
+      "actual": 2.46,
+      "budget": 1.91,
       "calc": true
      },
      {
       "item": "Labour wages & allowance",
-      "actual": 2.9,
-      "budget": 2.98,
+      "actual": 2.72,
+      "budget": 2.17,
+      "calc": true
+     },
+     {
+      "item": "Labour EPF",
+      "actual": 2.11,
+      "budget": 0.6,
       "calc": true
      },
      {
       "item": "Labour SOCSO, EIS & HRDF",
-      "actual": 1.58,
-      "budget": 1.82,
+      "actual": 1.86,
+      "budget": 1.43,
       "calc": true
      },
      {
       "item": "Labour recruitment",
-      "actual": 6.05,
-      "budget": 4.9,
+      "actual": 10.04,
+      "budget": 3.56,
       "calc": true
      },
      {
       "item": "Labour medical expenses",
-      "actual": 1.62,
-      "budget": 2.25,
+      "actual": 2.95,
+      "budget": 1.62,
       "calc": true
      },
      {
       "item": "Labour paid leave",
-      "actual": 6.66,
-      "budget": 8.16,
+      "actual": 10.91,
+      "budget": 5.93,
       "calc": true
      },
      {
       "item": "OSHA/DOSH",
-      "actual": 0.9,
-      "budget": 1.64,
+      "actual": 2.05,
+      "budget": 0.92,
       "calc": true
      },
      {
       "item": "Cess/rate/rent",
-      "actual": 8.27,
-      "budget": 9.3,
-      "calc": true
-     },
-     {
-      "item": "Sustainability (MSPO)",
-      "actual": 0.58,
-      "budget": 1.75,
-      "calc": true
-     },
-     {
-      "item": "Security",
-      "actual": 1.92,
-      "budget": 1.54,
+      "actual": 10.75,
+      "budget": 6.76,
       "calc": true
      },
      {
       "item": "Water/electricity",
-      "actual": 1.94,
-      "budget": 1.87,
+      "actual": 3.36,
+      "budget": 1.36,
       "calc": true
      },
      {
-      "item": "Other (24 items)",
-      "actual": 10.07,
-      "budget": 10.02,
+      "item": "Other building maint.",
+      "actual": 1.42,
+      "budget": 0.62,
+      "calc": true
+     },
+     {
+      "item": "Other (26 items)",
+      "actual": 11.59,
+      "budget": 8.47,
       "calc": true
      }
     ]
    }
   ],
   "total": {
-   "actual": 281.75,
-   "budget": 296.9
+   "actual": 351.74,
+   "budget": 217.8
   },
   "notes": [
-   "Harvest items are per tonne as printed in PA Table 19 (they sum to 84.45 actual / 87.41 budget). Upkeep and general-charge items are calc: RM amounts in PA Table 6 and Appendix 1–2 divided by FFB 34,259.92 t actual and 30,453 t budget (Table 21 tonnage, as the report does).",
-   "Upkeep (18 lines) and general charges (37 lines) exceed 14 lines, so the 13 largest are kept and the rest summed as Other. Upkeep Other = Weeding - others, Bagworm treatment, Census & thinning out, Boundaries/survey/fences, Tools. General charges Other = Staff SOCSO, Staff EIS & HRDF, Staff medical, Staff reimbursement, Staff welfare & benefit, Staff accommodation, Upkeep lines/electricity & water supply, Labour EPF, Labour welfare & benefit, Labour fringe benefits, General office expenses, Postage, printing & stationery, Telecommunication, Insurance & road tax, Non-capitalised fixed asset, Assessment, Computer maintenance, Office equipment/fitting maint., Licence/permits, Subscription fee, Donation/sponsor/entertainment, Transport & travelling, Other building maint., Guest house.",
-   "Upkeep items sum exactly to Table 6 total RM4,841,525.61 (budget RM4,466,212). General-charge lines in Appendix 1-2 sum to RM1,917,770.33 (budget RM1,912,692) vs printed RM1,918,123.98 (RM1,913,192): the Other Expenses block lines add to RM584,644.93 / RM583,613 vs printed sub-total RM584,998.58 / RM584,113, so item rows here sum to 55.96/62.80 vs printed group 55.99/62.82. Group per-tonne totals match Table 21 (55.99, 141.32, 84.45).",
-   "Soil/water conservation (palm base mounding) RM685,476.58 (RM20.01/t) had no budget and is the main reason upkeep is RM375,314 over budget in RM terms; composting RM989,199 vs RM661,475 budget (rate raised to 17.03 t/ha). Table 16 mounding cost RM464,709 does not match Table 6 RM685,476.58.",
-   "Contract harvesting & collection RM446,188 and loose fruit collection RM68,727 had no budget; harvesting own FFB RM1,254,880 vs RM1,562,210 budget."
+   "Group totals are PA Table 22 as printed. Table 20 prints harvesting & collection RM85.84/t vs RM77.18 budget (items above, external transport 0.02 shown separately), not the RM90.60 vs RM47.41 in Table 22.",
+   "Upkeep and general charges items are RM to date ÷ 13,180.56 t (actual) and ÷ 20,935 t (budget). They add to about RM153.29/t upkeep and RM78.63/t general charges, below Table 22's printed RM170.56 and RM90.58.",
+   "Table 22 annual budget for harvesting & collection (RM55.61/t) equals general charges (RM55.61/t); Table 20 annual budget is RM79.34/t."
   ]
  },
  "upkeep": [
   {
    "item": "Upkeep supervision",
-   "actual": 39.19,
-   "budget": 62.36
+   "actual": 21.41,
+   "budget": 16.28
   },
   {
    "item": "Weeding",
-   "actual": 175.61,
-   "budget": 225.29
+   "actual": 70.22,
+   "budget": 116.88
   },
   {
    "item": "Manuring",
-   "actual": 1523.15,
-   "budget": 1598.27
-  },
-  {
-   "item": "Pest & diseases",
-   "actual": 102.88,
-   "budget": 162.89
+   "actual": 756.51,
+   "budget": 879.53
   },
   {
    "item": "Composting",
-   "actual": 649.9,
-   "budget": 434.59
+   "actual": 146.71,
+   "budget": 261.39
+  },
+  {
+   "item": "Pests & diseases",
+   "actual": 111.94,
+   "budget": 68.22
   },
   {
    "item": "Census & thinning out",
-   "actual": 1.2,
-   "budget": 2.33
+   "actual": 1.72,
+   "budget": 1.15
   },
   {
    "item": "Drains",
-   "actual": 6.03,
-   "budget": 29.57
+   "actual": 3.1,
+   "budget": 14.77
   },
   {
    "item": "Roads & bridges",
-   "actual": 60.22,
-   "budget": 199.65
+   "actual": 7.81,
+   "budget": 105.58
   },
   {
-   "item": "Soil/water conservation (mounding)",
-   "actual": 450.36,
-   "budget": 0.0
+   "item": "Soil/water conservation (palm mounding)",
+   "actual": 90.43,
+   "budget": 176.52
   },
   {
    "item": "Boundaries/survey/fences",
-   "actual": 3.41,
-   "budget": 28.72
+   "actual": 11.45,
+   "budget": 1.15
   },
   {
    "item": "Pruning",
-   "actual": 170.49,
-   "budget": 190.63
+   "actual": 105.98,
+   "budget": 81.66
   },
   {
    "item": "Tools",
-   "actual": 2.49,
+   "actual": 0.14,
    "budget": 0.0
   }
  ],
  "labour": [
   {
-   "cat": "FFB harvester",
-   "actual": 62,
-   "req": 69
+   "cat": "Cutter",
+   "actual": 35,
+   "req": 28
   },
   {
-   "cat": "MTG driver (FFB & compost)",
-   "actual": 6,
-   "req": 13
+   "cat": "Carrier",
+   "actual": 29,
+   "req": 14
   },
   {
-   "cat": "Farm tractor driver",
-   "actual": 3,
-   "req": 6
+   "cat": "LF loaders",
+   "actual": 0,
+   "req": 27
   },
   {
-   "cat": "Manuring",
-   "actual": 10,
-   "req": 5
-  },
-  {
-   "cat": "Sprayer",
-   "actual": 13,
+   "cat": "Manual FFB loader",
+   "actual": 0,
    "req": 4
   },
   {
-   "cat": "Mandore",
-   "actual": 7,
-   "req": 5
+   "cat": "Manual FFB tractor driver",
+   "actual": 0,
+   "req": 2
   },
   {
-   "cat": "Pest & disease team",
-   "actual": 2,
-   "req": 3
+   "cat": "MTG loader",
+   "actual": 6,
+   "req": 6
   },
   {
-   "cat": "Security",
+   "cat": "Bin shuttling driver",
    "actual": 1,
+   "req": 0
+  },
+  {
+   "cat": "Box grabber driver",
+   "actual": 0,
+   "req": 1
+  },
+  {
+   "cat": "Checkers",
+   "actual": 0,
    "req": 3
+  },
+  {
+   "cat": "Watchmen",
+   "actual": 0,
+   "req": 3
+  },
+  {
+   "cat": "Tractor driver",
+   "actual": 2,
+   "req": 2
+  },
+  {
+   "cat": "Water pump attendant",
+   "actual": 0,
+   "req": 1
+  },
+  {
+   "cat": "Line sweeper",
+   "actual": 0,
+   "req": 1
   },
   {
    "cat": "Pruner",
-   "actual": 13,
+   "actual": 10,
    "req": 19
   },
   {
-   "cat": "Line sweeper / pump attendant",
+   "cat": "Mist blower sprayers",
+   "actual": 11,
+   "req": 4
+  },
+  {
+   "cat": "Manual manuring workers",
+   "actual": 8,
+   "req": 5
+  },
+  {
+   "cat": "Ramp attendants",
    "actual": 0,
+   "req": 1
+  },
+  {
+   "cat": "Census workers",
+   "actual": 7,
    "req": 2
+  },
+  {
+   "cat": "Office errand",
+   "actual": 0,
+   "req": 1
+  },
+  {
+   "cat": "Mandores",
+   "actual": 5,
+   "req": 5
   }
  ],
  "blocks": [
@@ -463,12 +499,56 @@
    "detail": {
     "spraying": [
      {
-      "k": "Weeding rounds FY2025/26 (May 2025–Apr 2026) (Agro)",
+      "k": "Weeding rounds FY2025/26 (Agro)",
       "v": "Interrow rounds 1–3 all 100%; circle rounds 1 and 2 100%, round 3 blank (as printed; differs from the PA circle figures)",
       "src": "Agro 1/2026"
+     },
+     {
+      "k": "Spraying FY2025/26 (PA)",
+      "v": "Circle & path: 1,439.76 of 1,439.76 ha, 100%, 3.00 of 3 rounds | Selective: 1,439.76 of 1,439.76 ha, 100%, 3.00 of 3 rounds",
+      "src": "PA 1/2026",
+      "tbl": {
+       "cols": [
+        "Type",
+        "Done (ha)",
+        "%",
+        "Rounds"
+       ],
+       "rows": [
+        [
+         "Circle & path",
+         "1,439.76 of 1,439.76",
+         "100%",
+         "3.00 of 3"
+        ],
+        [
+         "Selective",
+         "1,439.76 of 1,439.76",
+         "100%",
+         "3.00 of 3"
+        ]
+       ]
+      }
      }
     ],
     "pests": [
+     {
+      "k": "Barn owls Sep 2026",
+      "v": "Sep 2026: 35 boxes of 48 required; 13 occupied last month, 37.10% occupancy",
+      "src": "PA 2/2026",
+      "stats": [
+       {
+        "l": "Boxes",
+        "v": "35",
+        "d": "48 required"
+       },
+       {
+        "l": "Occupied",
+        "v": "13",
+        "d": "37.10%"
+       }
+      ]
+     },
      {
       "k": "Ganoderma census Apr 2026",
       "v": "4,995 infected palms (8.20% of 60,913 standing) and 10,115 dead palms (18%); 21.27% of 71,028 palms planted if dead palms are counted as Ganoderma; 55,918 healthy; 127 SPH",
@@ -514,13 +594,13 @@
     ],
     "yield": [
      {
-      "k": "FFB yield FY2020/21–FY2025/26 (2021–2026)",
+      "k": "FFB yield FY2020/21–FY2025/26",
       "v": "t/ha by FY: 24.26, 16.70, 23.55, 14.50, 20.78, 19.34",
       "src": "Agro 1/2026",
       "hide": true
      },
      {
-      "k": "FFB yield FY2025/26 (May 2025–Apr 2026)",
+      "k": "FFB yield FY2025/26",
       "v": "19.34 t/ha vs 20.78 t/ha in FY2024/25; lowest field",
       "src": "Agro 1/2026",
       "hide": true
@@ -557,26 +637,47 @@
     ],
     "harvesting": [
      {
-      "k": "Harvester output Oct 2025",
-      "v": "3.09 t per man-day at RM31.00/t, earning RM89.94 a day",
-      "src": "PA 1/2026",
+      "k": "Harvesting rounds May–Sep 2026",
+      "v": "3 rounds in Sep 2026; 15.8 rounds to date (FY2026/27); interval 10–11 days",
+      "src": "PA 2/2026",
+      "stats": [
+       {
+        "l": "Rounds Sep 2026",
+        "v": "3"
+       },
+       {
+        "l": "Rounds to date",
+        "v": "15.8",
+        "d": "May–Sep 2026"
+       },
+       {
+        "l": "Interval",
+        "v": "10–11 days"
+       }
+      ]
+     },
+     {
+      "k": "Harvester output Sep 2026",
+      "v": "3.09 t per man-day at RM31/t, earning RM89.94 a day (same figures as PA 1/2026 printed for Oct 2025)",
+      "src": "PA 2/2026",
       "stats": [
        {
         "l": "Output",
         "v": "3.09 t/man-day"
        },
        {
-        "l": "Harvest rate",
-        "v": "RM31.00/t"
+        "l": "Rate",
+        "v": "RM31/t"
        },
        {
         "l": "Earning",
         "v": "RM89.94/day"
        }
-      ]
+      ],
+      "note": "Identical to the Oct 2025 figures in PA 1/2026"
      },
      {
-      "k": "Harvesting rounds FY2025/26 (May 2025–Apr 2026)",
+      "k": "Harvesting rounds FY2025/26",
       "v": "3.00 rounds in Apr 2026; 24.00 rounds for the year (budget 24); interval 13-15 days",
       "src": "PA 1/2026",
       "stats": [
@@ -596,7 +697,7 @@
       ]
      },
      {
-      "k": "Harvesting interval by month FY2025/26 (May 2025–Apr 2026)",
+      "k": "Harvesting interval by month FY2025/26",
       "v": "Days, May to Apr: 10-14 · 10 · 11-13 · 20-26 · 15-20 · 10-13 · 19.22 (as printed) · 10-13 · 10-12 · 12-15 · 12-14 · 8-12. Long intervals Aug–Sep 2025 from peak crop; Nov–Dec 2025 from rain and floods in P07",
       "src": "Agro 1/2026",
       "tbl": {
@@ -660,7 +761,23 @@
     ],
     "pruning": [
      {
-      "k": "Progressive pruning FY2025/26 (May 2025–Apr 2026)",
+      "k": "Progressive pruning May–Sep 2026",
+      "v": "FY2026/27 to Sep 2026: rounds 1 and 2 each 483.03 ha, 100%; programme 1,932.12 ha (4.0 rounds paid for the year); quality satisfactory",
+      "src": "PA 2/2026",
+      "stats": [
+       {
+        "l": "Rounds 1–2",
+        "v": "100% each",
+        "d": "483.03 ha"
+       },
+       {
+        "l": "Programme",
+        "v": "1,932.12 ha"
+       }
+      ]
+     },
+     {
+      "k": "Progressive pruning FY2025/26",
       "v": "Rounds 1–4 each 100% of 479.92 ha (programme 1,919.7 ha); Agro: 1st and 2nd half both 100%, four rounds achieved",
       "src": "PA 1/2026 · Agro 1/2026",
       "stats": [
@@ -681,7 +798,27 @@
     ],
     "field": [
      {
-      "k": "Palm base mounding FY2025/26 (May 2025–Apr 2026)",
+      "k": "Palm mounding to Sep 2026",
+      "v": "Cumulative from start to Sep 2026: 52,035 palms on 479.92 ha at RM7.20 per palm, RM374,652.00; earlier practice in P2005 was in line with the recommendation",
+      "src": "PA 2/2026",
+      "stats": [
+       {
+        "l": "Palms mounded",
+        "v": "52,035",
+        "d": "479.92 ha"
+       },
+       {
+        "l": "Cost",
+        "v": "RM374,652.00",
+        "d": "RM7.20/palm"
+       }
+      ],
+      "pts": [
+       "Earlier practice in P2005 was in line with the recommendation"
+      ]
+     },
+     {
+      "k": "Palm base mounding FY2025/26",
       "v": "52,035 palms on 479.92 ha (100% of field 2005) at RM7.20 per palm, RM374,652 (PA). Agro Table 13: 52,014 of 60,913 palms (85%)",
       "src": "PA 1/2026 · Agro 1/2026",
       "stats": [
@@ -718,50 +855,70 @@
       "note": "Last census Jul 2024; new census requested"
      },
      {
-      "k": "Area Apr 2026",
-      "v": "483.03 ha, 126 SPH (PA area statement); all mature, no replanting in the next two financial years",
-      "src": "PA 1/2026",
+      "k": "Area Sep 2026",
+      "v": "483.03 ha, 31.7% of the planted area; no change since the last visit; no replanting in the next 2 financial years. Stand 126 SPH in the Apr 2026 area statement (PA 1/2026)",
+      "src": "PA 2/2026 · PA 1/2026",
       "stats": [
        {
         "l": "Area",
-        "v": "483.03 ha"
+        "v": "483.03 ha",
+        "d": "31.7% of planted"
        },
        {
         "l": "Palms/ha",
-        "v": "126"
+        "v": "126",
+        "d": "Apr 2026 (PA 1/2026)"
        }
-      ],
-      "note": "PA area statement; all mature, no replanting in the next two financial years"
+      ]
+     }
+    ],
+    "manuring": [
+     {
+      "k": "Compost FY2025/26 (PA)",
+      "v": "12,746.86 t applied vs 4,826.50 t programme, 264% (26.39 t/ha)",
+      "src": "PA 1/2026",
+      "stats": [
+       {
+        "l": "Compost",
+        "v": "12,746.86 t",
+        "d": "26.39 t/ha"
+       },
+       {
+        "l": "Vs programme",
+        "v": "264%",
+        "d": "4,826.50 t"
+       }
+      ]
      }
     ],
     "progress": {
      "manuring": [
       {
        "k": "Compost",
-       "pct": 264,
-       "note": "12,746.86 of 4,826.50 t · 26.39 t/ha",
-       "src": "PA 1/2026",
+       "pct": 88.4,
+       "note": "9,505.58 of 10,747.83 t",
+       "src": "PA 2/2026",
        "calc": false
       }
      ],
-     "manuringPeriod": "May 2025–Apr 2026 (FY2025/26; no FY2026/27 progress printed yet)",
+     "manuringPeriod": "May–Sep 2026 (FY2026/27)",
      "spraying": [
       {
        "k": "Circle & path spraying",
-       "pct": 100,
-       "note": "3.00 of 3 rounds · 1,439.76 of 1,439.76 ha",
-       "src": "PA 1/2026",
+       "pct": 4.6,
+       "note": "66.00 of 1,449.09 ha · 0.33 rounds",
+       "src": "PA 2/2026",
        "calc": false
       },
       {
        "k": "Selective spraying",
-       "pct": 100,
-       "note": "3.00 of 3 rounds · 1,439.76 of 1,439.76 ha",
-       "src": "PA 1/2026",
+       "pct": 58.9,
+       "note": "854.07 of 1,449.09 ha · 2.00 rds · target 42–50%",
+       "src": "PA 2/2026",
        "calc": false
       }
      ],
-     "sprayingPeriod": "May 2025–Apr 2026 (FY2025/26; no FY2026/27 progress printed yet)"
+     "sprayingPeriod": "May–Sep 2026 (FY2026/27)"
     }
    },
    "yhist": {
@@ -773,7 +930,7 @@
      "2025": 20.78,
      "2026": 19.34
     },
-    "src": "Agro 1/2026 (visit 1-2026) Table 11"
+    "src": "Agro 1/2026 (visit 7 May 2026) Table 11"
    }
   },
   {
@@ -807,7 +964,7 @@
    "detail": {
     "spraying": [
      {
-      "k": "Weeding rounds FY2025/26 (May 2025–Apr 2026) (Agro)",
+      "k": "Weeding rounds FY2025/26 (Agro)",
       "v": "Interrow rounds 1–3 all 100%; circle rounds 1 and 2 100%, round 3 blank (as printed; differs from the PA circle figures)",
       "src": "Agro 1/2026"
      },
@@ -820,9 +977,53 @@
       "k": "Circle spraying 2006",
       "v": "Only 1.50 rounds (33%); PA notes some circle spraying was intentionally omitted where circles were clean",
       "src": "PA 1/2026"
+     },
+     {
+      "k": "Spraying FY2025/26 (PA)",
+      "v": "Circle & path: 921.35 of 1,842.69 ha, 33%, 1.50 of 3 rounds | Selective: 1,183.81 of 1,842.69 ha, 64%, 1.93 of 3 rounds",
+      "src": "PA 1/2026",
+      "tbl": {
+       "cols": [
+        "Type",
+        "Done (ha)",
+        "%",
+        "Rounds"
+       ],
+       "rows": [
+        [
+         "Circle & path",
+         "921.35 of 1,842.69",
+         "33%",
+         "1.50 of 3"
+        ],
+        [
+         "Selective",
+         "1,183.81 of 1,842.69",
+         "64%",
+         "1.93 of 3"
+        ]
+       ]
+      }
      }
     ],
     "pests": [
+     {
+      "k": "Barn owls Sep 2026",
+      "v": "Sep 2026: 39 boxes of 61 required; 10 occupied last month, 25.60% occupancy",
+      "src": "PA 2/2026",
+      "stats": [
+       {
+        "l": "Boxes",
+        "v": "39",
+        "d": "61 required"
+       },
+       {
+        "l": "Occupied",
+        "v": "10",
+        "d": "25.60%"
+       }
+      ]
+     },
      {
       "k": "Ganoderma census Apr 2026",
       "v": "5,915 infected palms (7.01% of 84,365 standing) and 6,541 dead palms (8%); 13.70% of 90,906 palms planted if dead palms are counted as Ganoderma; 78,450 healthy; 137 SPH",
@@ -868,13 +1069,13 @@
     ],
     "yield": [
      {
-      "k": "FFB yield FY2020/21–FY2025/26 (2021–2026)",
+      "k": "FFB yield FY2020/21–FY2025/26",
       "v": "t/ha by FY: 25.90, 19.71, 25.62, 18.19, 23.40, 25.69",
       "src": "Agro 1/2026",
       "hide": true
      },
      {
-      "k": "FFB yield FY2025/26 (May 2025–Apr 2026)",
+      "k": "FFB yield FY2025/26",
       "v": "25.69 t/ha vs 23.40 t/ha in FY2024/25; best field",
       "src": "Agro 1/2026",
       "hide": true
@@ -911,26 +1112,47 @@
     ],
     "harvesting": [
      {
-      "k": "Harvester output Oct 2025",
-      "v": "3.38 t per man-day at RM32.00/t, earning RM95.21 a day",
-      "src": "PA 1/2026",
+      "k": "Harvesting rounds May–Sep 2026",
+      "v": "2.9 rounds in Sep 2026; 15.6 rounds to date (FY2026/27); interval 10–12 days",
+      "src": "PA 2/2026",
+      "stats": [
+       {
+        "l": "Rounds Sep 2026",
+        "v": "2.9"
+       },
+       {
+        "l": "Rounds to date",
+        "v": "15.6",
+        "d": "May–Sep 2026"
+       },
+       {
+        "l": "Interval",
+        "v": "10–12 days"
+       }
+      ]
+     },
+     {
+      "k": "Harvester output Sep 2026",
+      "v": "3.38 t per man-day at RM32/t, earning RM95.21 a day (same figures as PA 1/2026 printed for Oct 2025)",
+      "src": "PA 2/2026",
       "stats": [
        {
         "l": "Output",
         "v": "3.38 t/man-day"
        },
        {
-        "l": "Harvest rate",
-        "v": "RM32.00/t"
+        "l": "Rate",
+        "v": "RM32/t"
        },
        {
         "l": "Earning",
         "v": "RM95.21/day"
        }
-      ]
+      ],
+      "note": "Identical to the Oct 2025 figures in PA 1/2026"
      },
      {
-      "k": "Harvesting rounds FY2025/26 (May 2025–Apr 2026)",
+      "k": "Harvesting rounds FY2025/26",
       "v": "2.70 rounds in Apr 2026; 23.70 rounds for the year (budget 24); interval 14-16 days",
       "src": "PA 1/2026",
       "stats": [
@@ -950,7 +1172,7 @@
       ]
      },
      {
-      "k": "Harvesting interval by month FY2025/26 (May 2025–Apr 2026)",
+      "k": "Harvesting interval by month FY2025/26",
       "v": "Days, May to Apr: 10-13 · 10-11 · 10-12 · 18-23 · 18-23 · 10-13 · 17-21 · 17-21 · 9-11 · 12-15 · 9-12 · 9-11. Long intervals Aug–Sep 2025 from peak crop; Nov–Dec 2025 from rain and floods in P07",
       "src": "Agro 1/2026",
       "tbl": {
@@ -1014,7 +1236,23 @@
     ],
     "pruning": [
      {
-      "k": "Progressive pruning FY2025/26 (May 2025–Apr 2026)",
+      "k": "Progressive pruning May–Sep 2026",
+      "v": "FY2026/27 to Sep 2026: rounds 1 and 2 each 614.23 ha, 100%; programme 2,456.92 ha (4.0 rounds paid for the year); quality satisfactory",
+      "src": "PA 2/2026",
+      "stats": [
+       {
+        "l": "Rounds 1–2",
+        "v": "100% each",
+        "d": "614.23 ha"
+       },
+       {
+        "l": "Programme",
+        "v": "2,456.92 ha"
+       }
+      ]
+     },
+     {
+      "k": "Progressive pruning FY2025/26",
       "v": "Rounds 1–4 each 100% of 614.23 ha (programme 2,456.9 ha); Agro: 1st and 2nd half both 100%, four rounds achieved",
       "src": "PA 1/2026 · Agro 1/2026",
       "stats": [
@@ -1035,7 +1273,27 @@
     ],
     "field": [
      {
-      "k": "Palm base mounding FY2025/26 (May 2025–Apr 2026)",
+      "k": "Palm mounding to Sep 2026",
+      "v": "Cumulative from start to Sep 2026: 76,687 palms on 617.68 ha at RM7.20 per palm, RM552,146.40 (617.68 ha is more than the 614.23 ha field area, as printed)",
+      "src": "PA 2/2026",
+      "stats": [
+       {
+        "l": "Palms mounded",
+        "v": "76,687",
+        "d": "617.68 ha"
+       },
+       {
+        "l": "Cost",
+        "v": "RM552,146.40",
+        "d": "RM7.20/palm"
+       }
+      ],
+      "pts": [
+       "617.68 ha mounded is more than the 614.23 ha field area (as printed)"
+      ]
+     },
+     {
+      "k": "Palm base mounding FY2025/26",
       "v": "12,508 palms on 118.97 ha at RM7.20 per palm, RM90,057; PA text says 90% of field 2006. Agro Table 13 prints 54,843 of 84,365 palms (65%) — the two reports differ",
       "src": "PA 1/2026 · Agro 1/2026",
       "stats": [
@@ -1073,20 +1331,26 @@
       "note": "Last census Jul 2024; new census requested"
      },
      {
-      "k": "Area Apr 2026",
-      "v": "614.23 ha, 137 SPH (PA area statement); all mature, no replanting in the next two financial years",
-      "src": "PA 1/2026",
+      "k": "Area Sep 2026",
+      "v": "614.23 ha, 40.4% of the planted area; no change since the last visit; no replanting in the next 2 financial years. Stand 137 SPH in the Apr 2026 area statement (PA 1/2026)",
+      "src": "PA 2/2026 · PA 1/2026",
       "stats": [
        {
         "l": "Area",
-        "v": "614.23 ha"
+        "v": "614.23 ha",
+        "d": "40.4% of planted"
        },
        {
         "l": "Palms/ha",
-        "v": "137"
+        "v": "137",
+        "d": "Apr 2026 (PA 1/2026)"
        }
-      ],
-      "note": "PA area statement; all mature, no replanting in the next two financial years"
+      ]
+     },
+     {
+      "k": "Roads (Dec 2026 visit)",
+      "v": "Harvester path compacted and damaged by farm tractors; collection road to be laterited in field 2006 (photos)",
+      "src": "PA 2/2026"
      }
     ],
     "other": [
@@ -1096,34 +1360,53 @@
       "src": "PA 1/2026"
      }
     ],
+    "manuring": [
+     {
+      "k": "Compost FY2025/26 (PA)",
+      "v": "8,245.76 t applied vs 6,143.60 t programme, 134% (13.42 t/ha)",
+      "src": "PA 1/2026",
+      "stats": [
+       {
+        "l": "Compost",
+        "v": "8,245.76 t",
+        "d": "13.42 t/ha"
+       },
+       {
+        "l": "Vs programme",
+        "v": "134%",
+        "d": "6,143.60 t"
+       }
+      ]
+     }
+    ],
     "progress": {
      "manuring": [
       {
        "k": "Compost",
-       "pct": 134,
-       "note": "8,245.76 of 6,143.60 t · 13.42 t/ha",
-       "src": "PA 1/2026",
+       "pct": 61.2,
+       "note": "8,340.60 of 13,618.12 t",
+       "src": "PA 2/2026",
        "calc": false
       }
      ],
-     "manuringPeriod": "May 2025–Apr 2026 (FY2025/26; no FY2026/27 progress printed yet)",
+     "manuringPeriod": "May–Sep 2026 (FY2026/27)",
      "spraying": [
       {
        "k": "Circle & path spraying",
-       "pct": 33,
-       "note": "1.50 of 3 rounds · 921.35 of 1,842.69 ha",
-       "src": "PA 1/2026",
+       "pct": 0,
+       "note": "0 of 1,842.69 ha · not started",
+       "src": "PA 2/2026",
        "calc": false
       },
       {
        "k": "Selective spraying",
-       "pct": 64,
-       "note": "1.93 of 3 rounds · 1,183.81 of 1,842.69 ha",
-       "src": "PA 1/2026",
+       "pct": 32.7,
+       "note": "601.84 of 1,842.69 ha · 1.00 rds · target 42–50%",
+       "src": "PA 2/2026",
        "calc": false
       }
      ],
-     "sprayingPeriod": "May 2025–Apr 2026 (FY2025/26; no FY2026/27 progress printed yet)"
+     "sprayingPeriod": "May–Sep 2026 (FY2026/27)"
     }
    },
    "yhist": {
@@ -1135,7 +1418,7 @@
      "2025": 23.4,
      "2026": 25.69
     },
-    "src": "Agro 1/2026 (visit 1-2026) Table 11"
+    "src": "Agro 1/2026 (visit 7 May 2026) Table 11"
    }
   },
   {
@@ -1169,11 +1452,11 @@
    "detail": {
     "manuring": [
      {
-      "k": "Manuring delayed by floods FY2025/26 (May 2025–Apr 2026)",
+      "k": "Manuring delayed by floods FY2025/26",
       "v": "Fertiliser application in flood-prone low-lying P07A, B, C, D, E, F, G and K delayed by flooding Nov 2025–Feb 2026; estate expected to finish by end Jun 2026",
       "src": "Agro 1/2026",
       "pts": [
-       "Fertiliser application in flood-prone low-lying P07A, B, C, D, E, F, G and K delayed by flooding Nov 2025–Feb 2026",
+       "Flooding Nov 2025–Feb 2026 delayed manuring in low-lying P07A–G and K",
        "Estate expected to finish by end Jun 2026"
       ]
      },
@@ -1186,11 +1469,39 @@
        "Mainly P07 plantings (131.52 ha)",
        "EMDEK spreader elsewhere"
       ]
+     },
+     {
+      "k": "Compost FY2025/26 (PA)",
+      "v": "2,834.42 t applied vs 3,787.48 t programme, 75% (9.38 t/ha)",
+      "src": "PA 1/2026",
+      "stats": [
+       {
+        "l": "Compost",
+        "v": "2,834.42 t",
+        "d": "9.38 t/ha"
+       },
+       {
+        "l": "Vs programme",
+        "v": "75%",
+        "d": "3,787.48 t"
+       }
+      ]
      }
     ],
     "spraying": [
      {
-      "k": "Weeding rounds FY2025/26 (May 2025–Apr 2026) (Agro)",
+      "k": "Circle & path spraying May–Sep 2026",
+      "v": "FY2026/27 to Sep 2026: programme 1,274.43 ha (3.00 rounds on 424.81 ha); table lists 66.00 ha completed but 0% and 0 rounds, and the text says no work done yet (as printed). Some areas in field 2007 needed circle spraying",
+      "src": "PA 2/2026",
+      "note": "Table 8 conflict: 66.00 ha completed vs 0% / no work done",
+      "pts": [
+       "Programme 1,274.43 ha (3.00 rounds); text: no work done yet",
+       "Table 8 lists 66.00 ha completed but 0% and 0 rounds",
+       "Some areas in field 2007 needed circle spraying (visit Dec 2026)"
+      ]
+     },
+     {
+      "k": "Weeding rounds FY2025/26 (Agro)",
       "v": "Interrow rounds 1–3 all 100%; circle rounds 1 and 2 100%, round 3 blank (as printed; differs from the PA circle figures)",
       "src": "Agro 1/2026"
      },
@@ -1198,9 +1509,59 @@
       "k": "Circle spraying due (Jun 2026 visit)",
       "v": "Areas due for circle spraying seen in field 2007, delayed",
       "src": "PA 1/2026"
+     },
+     {
+      "k": "Spraying FY2025/26 (PA)",
+      "v": "Circle & path: 492.39 of 1,274.43 ha, 39%, 1.16 of 3 rounds | Selective: 1,274.43 of 1,274.43 ha, 100%, 3.00 of 3 rounds",
+      "src": "PA 1/2026",
+      "tbl": {
+       "cols": [
+        "Type",
+        "Done (ha)",
+        "%",
+        "Rounds"
+       ],
+       "rows": [
+        [
+         "Circle & path",
+         "492.39 of 1,274.43",
+         "39%",
+         "1.16 of 3"
+        ],
+        [
+         "Selective",
+         "1,274.43 of 1,274.43",
+         "100%",
+         "3.00 of 3"
+        ]
+       ]
+      }
+     },
+     {
+      "k": "Weed control quality (Dec 2026 visit)",
+      "v": "Woody weeds only half-killed in field 2007 (photo); estate-wide, kill of target weeds was far from complete",
+      "src": "PA 2/2026"
      }
     ],
     "pests": [
+     {
+      "k": "Barn owls Sep 2026",
+      "v": "Sep 2026: 33 boxes of 42 required; 35 occupied last month, 36.40% occupancy; reported occupied units (35) exceed the 33 boxes available, so occupancy is not verified and records must be checked",
+      "src": "PA 2/2026",
+      "stats": [
+       {
+        "l": "Boxes",
+        "v": "33",
+        "d": "42 required"
+       },
+       {
+        "l": "Occupied",
+        "v": "35",
+        "d": "36.40%"
+       }
+      ],
+      "note": "Occupied (35) exceeds boxes (33): not verified"
+     },
      {
       "k": "Ganoderma census Apr 2026",
       "v": "4,754 infected palms (8.36% of 56,885 standing) and 5,986 dead palms (11%); 17.08% of 62,871 palms planted if dead palms are counted as Ganoderma; 52,131 healthy; 134 SPH",
@@ -1246,13 +1607,13 @@
     ],
     "yield": [
      {
-      "k": "FFB yield FY2020/21–FY2025/26 (2021–2026)",
+      "k": "FFB yield FY2020/21–FY2025/26",
       "v": "t/ha by FY: 24.34, 20.10, 23.96, 15.82, 22.45, 22.06",
       "src": "Agro 1/2026",
       "hide": true
      },
      {
-      "k": "FFB yield FY2025/26 (May 2025–Apr 2026)",
+      "k": "FFB yield FY2025/26",
       "v": "22.06 t/ha vs 22.45 t/ha in FY2024/25",
       "src": "Agro 1/2026",
       "hide": true
@@ -1289,26 +1650,47 @@
     ],
     "harvesting": [
      {
-      "k": "Harvester output Oct 2025",
-      "v": "3.06 t per man-day at RM32.00/t, earning RM91.36 a day",
-      "src": "PA 1/2026",
+      "k": "Harvesting rounds May–Sep 2026",
+      "v": "3 rounds in Sep 2026; 14 rounds to date (FY2026/27); interval 10–13 days",
+      "src": "PA 2/2026",
+      "stats": [
+       {
+        "l": "Rounds Sep 2026",
+        "v": "3"
+       },
+       {
+        "l": "Rounds to date",
+        "v": "14",
+        "d": "May–Sep 2026"
+       },
+       {
+        "l": "Interval",
+        "v": "10–13 days"
+       }
+      ]
+     },
+     {
+      "k": "Harvester output Sep 2026",
+      "v": "3.06 t per man-day at RM32/t, earning RM91.36 a day (same figures as PA 1/2026 printed for Oct 2025)",
+      "src": "PA 2/2026",
       "stats": [
        {
         "l": "Output",
         "v": "3.06 t/man-day"
        },
        {
-        "l": "Harvest rate",
-        "v": "RM32.00/t"
+        "l": "Rate",
+        "v": "RM32/t"
        },
        {
         "l": "Earning",
         "v": "RM91.36/day"
        }
-      ]
+      ],
+      "note": "Identical to the Oct 2025 figures in PA 1/2026"
      },
      {
-      "k": "Harvesting rounds FY2025/26 (May 2025–Apr 2026)",
+      "k": "Harvesting rounds FY2025/26",
       "v": "2.90 rounds in Apr 2026; 24.00 rounds for the year (budget 24); interval 13-15 days",
       "src": "PA 1/2026",
       "stats": [
@@ -1328,7 +1710,7 @@
       ]
      },
      {
-      "k": "Harvesting interval by month FY2025/26 (May 2025–Apr 2026)",
+      "k": "Harvesting interval by month FY2025/26",
       "v": "Days, May to Apr: 10-11 · 13-15 · 15-16 · 13-15 · 19-22 · 10-12 · 16-20 · 20-26 · 11-13 · 12-14 · 11-13 · 8-10. Long intervals Aug–Sep 2025 from peak crop; Nov–Dec 2025 from rain and floods in P07",
       "src": "Agro 1/2026",
       "tbl": {
@@ -1392,7 +1774,23 @@
     ],
     "pruning": [
      {
-      "k": "Progressive pruning FY2025/26 (May 2025–Apr 2026)",
+      "k": "Progressive pruning May–Sep 2026",
+      "v": "FY2026/27 to Sep 2026: rounds 1 and 2 each 424.81 ha, 100%; programme 1,699.24 ha (4.0 rounds paid for the year); quality satisfactory",
+      "src": "PA 2/2026",
+      "stats": [
+       {
+        "l": "Rounds 1–2",
+        "v": "100% each",
+        "d": "424.81 ha"
+       },
+       {
+        "l": "Programme",
+        "v": "1,699.24 ha"
+       }
+      ]
+     },
+     {
+      "k": "Progressive pruning FY2025/26",
       "v": "Rounds 1–4 each 100% of 424.81 ha (programme 1,699.2 ha); Agro: 1st and 2nd half both 100%, four rounds achieved",
       "src": "PA 1/2026 · Agro 1/2026",
       "stats": [
@@ -1413,7 +1811,28 @@
     ],
     "field": [
      {
-      "k": "Palm base mounding FY2025/26 (May 2025–Apr 2026)",
+      "k": "Palm mounding to Sep 2026",
+      "v": "Cumulative from start to Sep 2026: 7,371 palms on 263.99 ha at RM7.20 per palm, RM53,071.20. Recent work not in line with the recommended SOP: hole dug too close to the palm base, in the wrong place and direction; correct method demonstrated to the estate team; obtain the Agronomist's recommendation and supervise closely",
+      "src": "PA 2/2026",
+      "stats": [
+       {
+        "l": "Palms mounded",
+        "v": "7,371",
+        "d": "263.99 ha"
+       },
+       {
+        "l": "Cost",
+        "v": "RM53,071.20",
+        "d": "RM7.20/palm"
+       }
+      ],
+      "pts": [
+       "Recent work not to SOP: hole too close to palm base, wrong place and direction",
+       "Correct method demonstrated; get Agronomist's recommendation; supervise closely"
+      ]
+     },
+     {
+      "k": "Palm base mounding FY2025/26",
       "v": "Not yet mounded; recommended for the next financial year (FY2026/27)",
       "src": "PA 1/2026 · Agro 1/2026"
      },
@@ -1435,50 +1854,41 @@
       "note": "Last census Jul 2024; new census requested"
      },
      {
-      "k": "Area Apr 2026",
-      "v": "424.81 ha, 146 SPH (PA area statement); all mature, no replanting in the next two financial years",
-      "src": "PA 1/2026",
+      "k": "Area Sep 2026",
+      "v": "424.81 ha, 27.9% of the planted area; no change since the last visit; no replanting in the next 2 financial years. Stand 146 SPH in the Apr 2026 area statement (PA 1/2026)",
+      "src": "PA 2/2026 · PA 1/2026",
       "stats": [
        {
         "l": "Area",
-        "v": "424.81 ha"
+        "v": "424.81 ha",
+        "d": "27.9% of planted"
        },
        {
         "l": "Palms/ha",
-        "v": "146"
+        "v": "146",
+        "d": "Apr 2026 (PA 1/2026)"
        }
-      ],
-      "note": "PA area statement; all mature, no replanting in the next two financial years"
+      ]
      }
     ],
     "progress": {
-     "manuring": [
-      {
-       "k": "Compost",
-       "pct": 75,
-       "note": "2,834.42 of 3,787.48 t · 9.38 t/ha",
-       "src": "PA 1/2026",
-       "calc": false
-      }
-     ],
-     "manuringPeriod": "May 2025–Apr 2026 (FY2025/26; no FY2026/27 progress printed yet)",
      "spraying": [
       {
        "k": "Circle & path spraying",
-       "pct": 39,
-       "note": "1.16 of 3 rounds · 492.39 of 1,274.43 ha",
-       "src": "PA 1/2026",
+       "pct": 0,
+       "note": "0% printed · text: no work done",
+       "src": "PA 2/2026",
        "calc": false
       },
       {
        "k": "Selective spraying",
-       "pct": 100,
-       "note": "3.00 of 3 rounds · 1,274.43 of 1,274.43 ha",
-       "src": "PA 1/2026",
+       "pct": 25.7,
+       "note": "327.97 of 1,274.43 ha · 1.00 rds · target 42–50%",
+       "src": "PA 2/2026",
        "calc": false
       }
      ],
-     "sprayingPeriod": "May 2025–Apr 2026 (FY2025/26; no FY2026/27 progress printed yet)"
+     "sprayingPeriod": "May–Sep 2026 (FY2026/27)"
     }
    },
    "yhist": {
@@ -1490,7 +1900,7 @@
      "2025": 22.45,
      "2026": 22.06
     },
-    "src": "Agro 1/2026 (visit 1-2026) Table 11"
+    "src": "Agro 1/2026 (visit 7 May 2026) Table 11"
    }
   },
   {
@@ -1516,7 +1926,7 @@
    "detail": {
     "manuring": [
      {
-      "k": "Compost FY2025/26 (May 2025–Apr 2026)",
+      "k": "Compost FY2025/26",
       "v": "755.08 t on 35.54 ha, 21 t/ha, 100% of area (as of Nov 2025)",
       "src": "Agro 1/2026",
       "stats": [
@@ -1604,7 +2014,7 @@
      }
     ],
     "fertNow": {
-     "year": "FY2026/27",
+     "year": 2027,
      "rows": [
       {
        "k": "May",
@@ -1635,6 +2045,43 @@
        "k": "Note",
        "v": "4,247 palms, 119 SPH, 35.54 ha; 33.98 t of fertiliser for the year. Compost 10 t/ha in May 2026",
        "src": "Agro 1/2026"
+      }
+     ],
+     "label": "FY2026/27"
+    },
+    "fertPrev": {
+     "year": 2026,
+     "label": "FY2025/26",
+     "rows": [
+      {
+       "k": "May",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Aug",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Oct",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Feb",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Note",
+       "v": "35.54 ha, 4,247 palms, 119 SPH. Compost 10.0 t/ha (May). Appendix carries old note \"EFB Compost is scheduled to be applied in ..'24\"",
+       "src": "Agro 1/2025"
       }
      ]
     }
@@ -1667,7 +2114,7 @@
    "detail": {
     "manuring": [
      {
-      "k": "Compost FY2025/26 (May 2025–Apr 2026)",
+      "k": "Compost FY2025/26",
       "v": "729.34 t on 37.99 ha, 19 t/ha, 100% of area (as of Nov 2025)",
       "src": "Agro 1/2026",
       "stats": [
@@ -1786,7 +2233,7 @@
       "src": "Agro 1/2026",
       "pts": [
        "Fronds placed in the slant-cut trenches (photos)",
-       "This does not create an organic-matter fertiliser zone and may let fertiliser wash into the trenches"
+       "No organic-matter fertiliser zone; fertiliser may wash into the trenches"
       ]
      },
      {
@@ -1801,7 +2248,7 @@
      }
     ],
     "fertNow": {
-     "year": "FY2026/27",
+     "year": 2027,
      "rows": [
       {
        "k": "May",
@@ -1832,6 +2279,43 @@
        "k": "Note",
        "v": "4,397 palms, 116 SPH, 37.99 ha; 36.93 t of fertiliser for the year. Compost 10 t/ha in May 2026",
        "src": "Agro 1/2026"
+      }
+     ],
+     "label": "FY2026/27"
+    },
+    "fertPrev": {
+     "year": 2026,
+     "label": "FY2025/26",
+     "rows": [
+      {
+       "k": "May",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Aug",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Oct",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Feb",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Note",
+       "v": "37.99 ha, 4,397 palms, 116 SPH. Compost 10.0 t/ha (May). Appendix carries old note \"EFB Compost is scheduled to be applied in ..'24\"",
+       "src": "Agro 1/2025"
       }
      ]
     }
@@ -1864,7 +2348,7 @@
    "detail": {
     "manuring": [
      {
-      "k": "Compost FY2025/26 (May 2025–Apr 2026)",
+      "k": "Compost FY2025/26",
       "v": "828.14 t on 41.44 ha, 20 t/ha, 100% of area (as of Nov 2025)",
       "src": "Agro 1/2026",
       "stats": [
@@ -1967,10 +2451,15 @@
        "Subsoil with high silt content (photos): poor drainage and aeration, waterlogging",
        "Improve with organic matter through proper frond stacking"
       ]
+     },
+     {
+      "k": "Mounding method (Dec 2026 visit)",
+      "v": "Correct soil-digging method for mounding was previously done in 2005C (photo)",
+      "src": "PA 2/2026"
      }
     ],
     "fertNow": {
-     "year": "FY2026/27",
+     "year": 2027,
      "rows": [
       {
        "k": "May",
@@ -2002,6 +2491,43 @@
        "v": "5,191 palms, 125 SPH, 41.44 ha; 43.60 t of fertiliser for the year. Compost 10 t/ha in May 2026",
        "src": "Agro 1/2026"
       }
+     ],
+     "label": "FY2026/27"
+    },
+    "fertPrev": {
+     "year": 2026,
+     "label": "FY2025/26",
+     "rows": [
+      {
+       "k": "May",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Aug",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Oct",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Feb",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Note",
+       "v": "41.44 ha, 5,191 palms, 125 SPH. Compost 10.0 t/ha (May). Appendix carries old note \"EFB Compost is scheduled to be applied in ..'24\"",
+       "src": "Agro 1/2025"
+      }
      ]
     }
    }
@@ -2029,7 +2555,7 @@
    "detail": {
     "manuring": [
      {
-      "k": "Compost FY2025/26 (May 2025–Apr 2026)",
+      "k": "Compost FY2025/26",
       "v": "917.92 t on 42.55 ha, 22 t/ha, 100% of area (as of Nov 2025)",
       "src": "Agro 1/2026",
       "stats": [
@@ -2132,7 +2658,7 @@
      }
     ],
     "fertNow": {
-     "year": "FY2026/27",
+     "year": 2027,
      "rows": [
       {
        "k": "May",
@@ -2164,6 +2690,43 @@
        "v": "5,178 palms, 122 SPH, 42.55 ha; 41.42 t of fertiliser for the year. Compost 10 t/ha in May 2026",
        "src": "Agro 1/2026"
       }
+     ],
+     "label": "FY2026/27"
+    },
+    "fertPrev": {
+     "year": 2026,
+     "label": "FY2025/26",
+     "rows": [
+      {
+       "k": "May",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Aug",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Oct",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Feb",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Note",
+       "v": "42.55 ha, 5,178 palms, 122 SPH. Compost 10.0 t/ha (May). Appendix carries old note \"EFB Compost is scheduled to be applied in ..'24\"",
+       "src": "Agro 1/2025"
+      }
      ]
     }
    }
@@ -2191,7 +2754,7 @@
    "detail": {
     "manuring": [
      {
-      "k": "Compost FY2025/26 (May 2025–Apr 2026)",
+      "k": "Compost FY2025/26",
       "v": "606.82 t on 31.61 ha, 19 t/ha, 100% of area (as of Nov 2025)",
       "src": "Agro 1/2026",
       "stats": [
@@ -2290,7 +2853,7 @@
      }
     ],
     "fertNow": {
-     "year": "FY2026/27",
+     "year": 2027,
      "rows": [
       {
        "k": "May",
@@ -2327,6 +2890,43 @@
        "v": "4,039 palms, 128 SPH, 31.61 ha; 36.35 t of fertiliser for the year. Compost 10 t/ha in May 2026",
        "src": "Agro 1/2026"
       }
+     ],
+     "label": "FY2026/27"
+    },
+    "fertPrev": {
+     "year": 2026,
+     "label": "FY2025/26",
+     "rows": [
+      {
+       "k": "May",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Aug",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Oct",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Feb",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Note",
+       "v": "31.61 ha, 4,039 palms, 128 SPH. Compost 10.0 t/ha (May). Appendix carries old note \"EFB Compost is scheduled to be applied in ..'24\"",
+       "src": "Agro 1/2025"
+      }
      ]
     }
    }
@@ -2354,7 +2954,7 @@
    "detail": {
     "manuring": [
      {
-      "k": "Compost FY2025/26 (May 2025–Apr 2026)",
+      "k": "Compost FY2025/26",
       "v": "912.16 t on 36.42 ha, 25 t/ha, 100% of area (as of Nov 2025)",
       "src": "Agro 1/2026",
       "stats": [
@@ -2442,7 +3042,7 @@
      }
     ],
     "fertNow": {
-     "year": "FY2026/27",
+     "year": 2027,
      "rows": [
       {
        "k": "May",
@@ -2479,6 +3079,43 @@
        "v": "4,624 palms, 127 SPH, 36.42 ha; 41.62 t of fertiliser for the year. Compost 10 t/ha in Jun 2026",
        "src": "Agro 1/2026"
       }
+     ],
+     "label": "FY2026/27"
+    },
+    "fertPrev": {
+     "year": 2026,
+     "label": "FY2025/26",
+     "rows": [
+      {
+       "k": "May",
+       "v": "Mix B 2,250 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Aug",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Oct",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan",
+       "v": "RP 1,750 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Feb",
+       "v": "Mix B 2,250 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Note",
+       "v": "36.42 ha, 4,624 palms, 127 SPH. Compost 10.0 t/ha (Jun). Appendix carries old note \"EFB Compost is scheduled to be applied in ..'24\"",
+       "src": "Agro 1/2025"
+      }
      ]
     }
    }
@@ -2506,7 +3143,7 @@
    "detail": {
     "manuring": [
      {
-      "k": "Compost FY2025/26 (May 2025–Apr 2026)",
+      "k": "Compost FY2025/26",
       "v": "974.52 t on 42.07 ha, 23 t/ha, 100% of area (as of Nov 2025)",
       "src": "Agro 1/2026",
       "stats": [
@@ -2594,7 +3231,7 @@
      }
     ],
     "fertNow": {
-     "year": "FY2026/27",
+     "year": 2027,
      "rows": [
       {
        "k": "May",
@@ -2631,6 +3268,43 @@
        "v": "5,680 palms, 135 SPH, 42.07 ha; 51.12 t of fertiliser for the year. Compost 10 t/ha in Jun 2026",
        "src": "Agro 1/2026"
       }
+     ],
+     "label": "FY2026/27"
+    },
+    "fertPrev": {
+     "year": 2026,
+     "label": "FY2025/26",
+     "rows": [
+      {
+       "k": "May",
+       "v": "Mix B 2,250 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Aug",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Oct",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan",
+       "v": "RP 1,750 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Feb",
+       "v": "Mix B 2,250 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Note",
+       "v": "42.07 ha, 5,680 palms, 135 SPH. Compost 10.0 t/ha (Jun). Appendix carries old note \"EFB Compost is scheduled to be applied in ..'24\"",
+       "src": "Agro 1/2025"
+      }
      ]
     }
    }
@@ -2654,7 +3328,7 @@
    "detail": {
     "manuring": [
      {
-      "k": "Compost FY2025/26 (May 2025–Apr 2026)",
+      "k": "Compost FY2025/26",
       "v": "923.74 t on 37.37 ha, 25 t/ha, 100% of area (as of Nov 2025)",
       "src": "Agro 1/2026",
       "stats": [
@@ -2734,7 +3408,7 @@
      }
     ],
     "fertNow": {
-     "year": "FY2026/27",
+     "year": 2027,
      "rows": [
       {
        "k": "May",
@@ -2771,6 +3445,43 @@
        "v": "5,223 palms, 140 SPH, 37.37 ha; 47.01 t of fertiliser for the year. Compost 10 t/ha in Jun 2026",
        "src": "Agro 1/2026"
       }
+     ],
+     "label": "FY2026/27"
+    },
+    "fertPrev": {
+     "year": 2026,
+     "label": "FY2025/26",
+     "rows": [
+      {
+       "k": "May",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Aug",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Oct",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Feb",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Note",
+       "v": "37.37 ha, 5,223 palms, 140 SPH. Compost 10.0 t/ha (Jun). Appendix carries old note \"EFB Compost is scheduled to be applied in ..'24\"",
+       "src": "Agro 1/2025"
+      }
      ]
     }
    }
@@ -2798,7 +3509,7 @@
    "detail": {
     "manuring": [
      {
-      "k": "Compost FY2025/26 (May 2025–Apr 2026)",
+      "k": "Compost FY2025/26",
       "v": "587.42 t on 25.71 ha, 23 t/ha, 100% of area (as of Nov 2025)",
       "src": "Agro 1/2026",
       "stats": [
@@ -2893,7 +3604,7 @@
      }
     ],
     "fertNow": {
-     "year": "FY2026/27",
+     "year": 2027,
      "rows": [
       {
        "k": "May",
@@ -2925,6 +3636,43 @@
        "v": "3,282 palms, 128 SPH, 25.71 ha; 26.26 t of fertiliser for the year. Compost 10 t/ha in Jun 2026",
        "src": "Agro 1/2026"
       }
+     ],
+     "label": "FY2026/27"
+    },
+    "fertPrev": {
+     "year": 2026,
+     "label": "FY2025/26",
+     "rows": [
+      {
+       "k": "May",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Aug",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Oct",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Feb",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Note",
+       "v": "25.71 ha, 3,282 palms, 128 SPH. Compost 10.0 t/ha (Jun). Appendix carries old note \"EFB Compost is scheduled to be applied in ..'24\"",
+       "src": "Agro 1/2025"
+      }
      ]
     }
    }
@@ -2952,7 +3700,7 @@
    "detail": {
     "manuring": [
      {
-      "k": "Compost FY2025/26 (May 2025–Apr 2026)",
+      "k": "Compost FY2025/26",
       "v": "1,008.92 t on 36.81 ha, 27 t/ha, 100% of area (as of Nov 2025)",
       "src": "Agro 1/2026",
       "stats": [
@@ -3054,7 +3802,7 @@
      }
     ],
     "fertNow": {
-     "year": "FY2026/27",
+     "year": 2027,
      "rows": [
       {
        "k": "May",
@@ -3086,6 +3834,43 @@
        "v": "4,624 palms, 126 SPH, 36.81 ha; 36.99 t of fertiliser for the year. Compost 10 t/ha in Jun 2026",
        "src": "Agro 1/2026"
       }
+     ],
+     "label": "FY2026/27"
+    },
+    "fertPrev": {
+     "year": 2026,
+     "label": "FY2025/26",
+     "rows": [
+      {
+       "k": "May",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Aug",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Oct",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Feb",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Note",
+       "v": "36.81 ha, 4,624 palms, 126 SPH. Compost 10.0 t/ha (Jun). Appendix carries old note \"EFB Compost is scheduled to be applied in ..'24\"",
+       "src": "Agro 1/2025"
+      }
      ]
     }
    }
@@ -3113,7 +3898,7 @@
    "detail": {
     "manuring": [
      {
-      "k": "Compost FY2025/26 (May 2025–Apr 2026)",
+      "k": "Compost FY2025/26",
       "v": "908.92 t on 36.44 ha, 25 t/ha, 100% of area (as of Nov 2025)",
       "src": "Agro 1/2026",
       "stats": [
@@ -3200,7 +3985,7 @@
      }
     ],
     "fertNow": {
-     "year": "FY2026/27",
+     "year": 2027,
      "rows": [
       {
        "k": "May",
@@ -3231,6 +4016,43 @@
        "k": "Note",
        "v": "4,470 palms, 123 SPH, 36.44 ha; 37.55 t of fertiliser for the year. Compost 10 t/ha in Jun 2026",
        "src": "Agro 1/2026"
+      }
+     ],
+     "label": "FY2026/27"
+    },
+    "fertPrev": {
+     "year": 2026,
+     "label": "FY2025/26",
+     "rows": [
+      {
+       "k": "May",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Aug",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Oct",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Feb",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Note",
+       "v": "36.44 ha, 4,470 palms, 123 SPH. Compost 10.0 t/ha (Jun). Appendix carries old note \"EFB Compost is scheduled to be applied in ..'24\"",
+       "src": "Agro 1/2025"
       }
      ]
     }
@@ -3263,7 +4085,7 @@
    "detail": {
     "manuring": [
      {
-      "k": "Compost FY2025/26 (May 2025–Apr 2026)",
+      "k": "Compost FY2025/26",
       "v": "992.08 t on 42.07 ha, 24 t/ha, 100% of area (as of Nov 2025)",
       "src": "Agro 1/2026",
       "stats": [
@@ -3366,7 +4188,7 @@
       "src": "Agro 1/2026",
       "pts": [
        "Fronds placed in the slant-cut trenches (photos)",
-       "This does not create an organic-matter fertiliser zone and may let fertiliser wash into the trenches"
+       "No organic-matter fertiliser zone; fertiliser may wash into the trenches"
       ]
      },
      {
@@ -3381,7 +4203,7 @@
      }
     ],
     "fertNow": {
-     "year": "FY2026/27",
+     "year": 2027,
      "rows": [
       {
        "k": "May",
@@ -3412,6 +4234,43 @@
        "k": "Note",
        "v": "4,963 palms, 118 SPH, 42.07 ha; 41.69 t of fertiliser for the year. Compost 10 t/ha in Jul 2026",
        "src": "Agro 1/2026"
+      }
+     ],
+     "label": "FY2026/27"
+    },
+    "fertPrev": {
+     "year": 2026,
+     "label": "FY2025/26",
+     "rows": [
+      {
+       "k": "May",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Aug",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Oct",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Feb",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Note",
+       "v": "42.07 ha, 4,963 palms, 118 SPH. Compost 10.0 t/ha (Jul). Appendix carries old note \"EFB Compost is scheduled to be applied in ..'24\"",
+       "src": "Agro 1/2025"
       }
      ]
     }
@@ -3444,7 +4303,7 @@
    "detail": {
     "manuring": [
      {
-      "k": "Compost FY2025/26 (May 2025–Apr 2026)",
+      "k": "Compost FY2025/26",
       "v": "916.22 t on 37.01 ha, 25 t/ha, 100% of area (as of Nov 2025)",
       "src": "Agro 1/2026",
       "stats": [
@@ -3594,7 +4453,7 @@
      }
     ],
     "fertNow": {
-     "year": "FY2026/27",
+     "year": 2027,
      "rows": [
       {
        "k": "May",
@@ -3626,6 +4485,43 @@
        "v": "4,995 palms, 135 SPH, 37.01 ha; 41.96 t of fertiliser for the year. Compost 10 t/ha in Jul 2026",
        "src": "Agro 1/2026"
       }
+     ],
+     "label": "FY2026/27"
+    },
+    "fertPrev": {
+     "year": 2026,
+     "label": "FY2025/26",
+     "rows": [
+      {
+       "k": "May",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Aug",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Oct",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Feb",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Note",
+       "v": "37.01 ha, 4,995 palms, 135 SPH. Compost 10.0 t/ha (Jul). Appendix carries old note \"EFB Compost is scheduled to be applied in ..'24\"",
+       "src": "Agro 1/2025"
+      }
      ]
     }
    }
@@ -3653,7 +4549,7 @@
    "detail": {
     "manuring": [
      {
-      "k": "Compost FY2025/26 (May 2025–Apr 2026)",
+      "k": "Compost FY2025/26",
       "v": "538.10 t on 53.81 ha, 10 t/ha, 100% of area (as of Nov 2025)",
       "src": "Agro 1/2026",
       "stats": [
@@ -3752,7 +4648,7 @@
      }
     ],
     "fertNow": {
-     "year": "FY2026/27",
+     "year": 2027,
      "rows": [
       {
        "k": "Jun",
@@ -3784,6 +4680,43 @@
        "v": "7,501 palms, 140 SPH, 53.81 ha; 63.01 t of fertiliser for the year. Compost 10 t/ha in Jul 2026",
        "src": "Agro 1/2026"
       }
+     ],
+     "label": "FY2026/27"
+    },
+    "fertPrev": {
+     "year": 2026,
+     "label": "FY2025/26",
+     "rows": [
+      {
+       "k": "Jun",
+       "v": "Mix B 2,250 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Sep",
+       "v": "Mix B 2,250 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Feb",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Apr",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Note",
+       "v": "53.81 ha, 7,501 palms, 140 SPH. Compost 10.0 t/ha (Jul). Appendix carries old note \"EFB Compost is scheduled to be applied in ..'24\"",
+       "src": "Agro 1/2025"
+      }
      ]
     }
    }
@@ -3811,7 +4744,7 @@
    "detail": {
     "manuring": [
      {
-      "k": "Compost FY2025/26 (May 2025–Apr 2026)",
+      "k": "Compost FY2025/26",
       "v": "651.60 t on 65.16 ha, 10 t/ha, 100% of area (as of Nov 2025)",
       "src": "Agro 1/2026",
       "stats": [
@@ -3899,7 +4832,7 @@
      }
     ],
     "fertNow": {
-     "year": "FY2026/27",
+     "year": 2027,
      "rows": [
       {
        "k": "Jun",
@@ -3936,6 +4869,50 @@
        "v": "9,575 palms, 147 SPH, 65.16 ha; 86.18 t of fertiliser for the year. Compost 10 t/ha in Jul 2026",
        "src": "Agro 1/2026"
       }
+     ],
+     "label": "FY2026/27"
+    },
+    "spraying": [
+     {
+      "k": "Palm circle (Dec 2026 visit)",
+      "v": "Clean palm circle in field 2006B (photo)",
+      "src": "PA 2/2026"
+     }
+    ],
+    "fertPrev": {
+     "year": 2026,
+     "label": "FY2025/26",
+     "rows": [
+      {
+       "k": "Jun",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Sep",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Feb",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Apr",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Note",
+       "v": "65.16 ha, 9,575 palms, 147 SPH. Compost 10.0 t/ha (Jul). Appendix carries old note \"EFB Compost is scheduled to be applied in ..'24\"",
+       "src": "Agro 1/2025"
+      }
      ]
     }
    }
@@ -3963,7 +4940,7 @@
    "detail": {
     "manuring": [
      {
-      "k": "Compost FY2025/26 (May 2025–Apr 2026)",
+      "k": "Compost FY2025/26",
       "v": "311.10 t on 31.11 ha, 10 t/ha, 100% of area (as of Nov 2025)",
       "src": "Agro 1/2026",
       "stats": [
@@ -4051,7 +5028,7 @@
      }
     ],
     "fertNow": {
-     "year": "FY2026/27",
+     "year": 2027,
      "rows": [
       {
        "k": "Jun",
@@ -4088,6 +5065,43 @@
        "v": "3,468 palms, 111 SPH, 31.11 ha; 31.21 t of fertiliser for the year. Compost 10 t/ha in Jul 2026",
        "src": "Agro 1/2026"
       }
+     ],
+     "label": "FY2026/27"
+    },
+    "fertPrev": {
+     "year": 2026,
+     "label": "FY2025/26",
+     "rows": [
+      {
+       "k": "Jun",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Sep",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Feb",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Apr",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Note",
+       "v": "31.11 ha, 3,468 palms, 111 SPH. Compost 10.0 t/ha (Jul). Appendix carries old note \"EFB Compost is scheduled to be applied in ..'24\"",
+       "src": "Agro 1/2025"
+      }
      ]
     }
    }
@@ -4111,7 +5125,7 @@
    "detail": {
     "manuring": [
      {
-      "k": "Compost FY2025/26 (May 2025–Apr 2026)",
+      "k": "Compost FY2025/26",
       "v": "290.60 t on 29.06 ha, 10 t/ha, 100% of area (as of Nov 2025)",
       "src": "Agro 1/2026",
       "stats": [
@@ -4126,6 +5140,11 @@
        }
       ],
       "note": "As of Nov 2025"
+     },
+     {
+      "k": "Tractor manuring (Dec 2026 visit)",
+      "v": "Farm tractor used for semi-mechanised manuring in 2006D, causing path compaction; PA says this practice should be terminated (photo)",
+      "src": "PA 2/2026"
      }
     ],
     "pests": [
@@ -4191,7 +5210,7 @@
      }
     ],
     "fertNow": {
-     "year": "FY2026/27",
+     "year": 2027,
      "rows": [
       {
        "k": "Jun",
@@ -4228,6 +5247,43 @@
        "v": "3,883 palms, 134 SPH, 29.06 ha; 34.95 t of fertiliser for the year. Compost 10 t/ha in Aug 2026",
        "src": "Agro 1/2026"
       }
+     ],
+     "label": "FY2026/27"
+    },
+    "fertPrev": {
+     "year": 2026,
+     "label": "FY2025/26",
+     "rows": [
+      {
+       "k": "Jun",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Sep",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Feb",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Apr",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Note",
+       "v": "29.06 ha, 3,883 palms, 134 SPH. Compost 10.0 t/ha (Aug). Appendix carries old note \"EFB Compost is scheduled to be applied in ..'24\"",
+       "src": "Agro 1/2025"
+      }
      ]
     }
    }
@@ -4255,7 +5311,7 @@
    "detail": {
     "manuring": [
      {
-      "k": "Compost FY2025/26 (May 2025–Apr 2026)",
+      "k": "Compost FY2025/26",
       "v": "527.30 t on 52.73 ha, 10 t/ha, 100% of area (as of Nov 2025)",
       "src": "Agro 1/2026",
       "stats": [
@@ -4359,7 +5415,7 @@
      }
     ],
     "fertNow": {
-     "year": "FY2026/27",
+     "year": 2027,
      "rows": [
       {
        "k": "Jun",
@@ -4396,6 +5452,43 @@
        "v": "6,617 palms, 125 SPH, 52.73 ha; 59.55 t of fertiliser for the year. Compost 10 t/ha in Aug 2026",
        "src": "Agro 1/2026"
       }
+     ],
+     "label": "FY2026/27"
+    },
+    "fertPrev": {
+     "year": 2026,
+     "label": "FY2025/26",
+     "rows": [
+      {
+       "k": "Jun",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Sep",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Feb",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Apr",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Note",
+       "v": "52.73 ha, 6,617 palms, 125 SPH. Compost 10.0 t/ha (Aug). Appendix carries old note \"EFB Compost is scheduled to be applied in ..'24\"",
+       "src": "Agro 1/2025"
+      }
      ]
     }
    }
@@ -4423,7 +5516,7 @@
    "detail": {
     "manuring": [
      {
-      "k": "Compost FY2025/26 (May 2025–Apr 2026)",
+      "k": "Compost FY2025/26",
       "v": "333.30 t on 33.33 ha, 10 t/ha, 100% of area (as of Nov 2025)",
       "src": "Agro 1/2026",
       "stats": [
@@ -4538,7 +5631,7 @@
      }
     ],
     "fertNow": {
-     "year": "FY2026/27",
+     "year": 2027,
      "rows": [
       {
        "k": "Jun",
@@ -4575,6 +5668,43 @@
        "v": "3,846 palms, 136 SPH, 28.33 ha as printed in the programme (blocking table 33.33 ha); 34.61 t of fertiliser for the year. Compost 10 t/ha in Aug 2026",
        "src": "Agro 1/2026"
       }
+     ],
+     "label": "FY2026/27"
+    },
+    "fertPrev": {
+     "year": 2026,
+     "label": "FY2025/26",
+     "rows": [
+      {
+       "k": "Jun",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Sep",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Feb",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Apr",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Note",
+       "v": "33.33 ha, 3,846 palms, 115 SPH. Compost 10.0 t/ha (Aug). Appendix carries old note \"EFB Compost is scheduled to be applied in ..'24\"",
+       "src": "Agro 1/2025"
+      }
      ]
     }
    }
@@ -4602,7 +5732,7 @@
    "detail": {
     "manuring": [
      {
-      "k": "Compost FY2025/26 (May 2025–Apr 2026)",
+      "k": "Compost FY2025/26",
       "v": "287.50 t on 28.75 ha, 10 t/ha, 100% of area (as of Nov 2025)",
       "src": "Agro 1/2026",
       "stats": [
@@ -4708,7 +5838,7 @@
      }
     ],
     "fertNow": {
-     "year": "FY2026/27",
+     "year": 2027,
      "rows": [
       {
        "k": "Jun",
@@ -4745,6 +5875,43 @@
        "v": "4,514 palms, 134 SPH, 33.75 ha as printed in the programme (blocking table 28.75 ha); 40.63 t of fertiliser for the year. Compost 10 t/ha in Aug 2026",
        "src": "Agro 1/2026"
       }
+     ],
+     "label": "FY2026/27"
+    },
+    "fertPrev": {
+     "year": 2026,
+     "label": "FY2025/26",
+     "rows": [
+      {
+       "k": "Jun",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Sep",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Feb",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Apr",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Note",
+       "v": "28.75 ha, 4,514 palms, 157 SPH. Compost 10.0 t/ha (Aug). Appendix carries old note \"EFB Compost is scheduled to be applied in ..'24\"",
+       "src": "Agro 1/2025"
+      }
      ]
     }
    }
@@ -4772,7 +5939,7 @@
    "detail": {
     "manuring": [
      {
-      "k": "Compost FY2025/26 (May 2025–Apr 2026)",
+      "k": "Compost FY2025/26",
       "v": "323.92 t on 32.88 ha, 10 t/ha, 100% of area (as of Nov 2025)",
       "src": "Agro 1/2026",
       "stats": [
@@ -4830,7 +5997,7 @@
     ],
     "pruning": [
      {
-      "k": "Pruning and frond stacking (Jun 2026 visit)",
+      "k": "Pruning & fronds (Jun 2026 visit)",
       "v": "Satisfactory pruned-palm appearance; cut frond stacking began to be realigned slanting between two palms (photos)",
       "src": "PA 1/2026",
       "pts": [
@@ -4846,6 +6013,11 @@
        "Satisfactory pruning condition (photo)",
        "Estate pruning up to date with only minor dry hanging fronds"
       ]
+     },
+     {
+      "k": "Pruning (Dec 2026 visit)",
+      "v": "Satisfactory palm pruning appearance in field 2006H (photo)",
+      "src": "PA 2/2026"
      }
     ],
     "nutrients": [
@@ -4889,7 +6061,7 @@
      }
     ],
     "fertNow": {
-     "year": "FY2026/27",
+     "year": 2027,
      "rows": [
       {
        "k": "Jun",
@@ -4926,6 +6098,43 @@
        "v": "4,730 palms, 144 SPH, 32.88 ha; 44.94 t of fertiliser for the year. Compost 10 t/ha in Aug 2026",
        "src": "Agro 1/2026"
       }
+     ],
+     "label": "FY2026/27"
+    },
+    "fertPrev": {
+     "year": 2026,
+     "label": "FY2025/26",
+     "rows": [
+      {
+       "k": "Jun",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Sep",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Feb",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Apr",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Note",
+       "v": "32.88 ha, 4,730 palms, 144 SPH. Compost 10.0 t/ha (Aug). Appendix carries old note \"EFB Compost is scheduled to be applied in ..'24\"",
+       "src": "Agro 1/2025"
+      }
      ]
     }
    }
@@ -4957,7 +6166,7 @@
    "detail": {
     "manuring": [
      {
-      "k": "Compost FY2025/26 (May 2025–Apr 2026)",
+      "k": "Compost FY2025/26",
       "v": "315.50 t on 31.55 ha, 10 t/ha, 100% of area (as of Nov 2025)",
       "src": "Agro 1/2026",
       "stats": [
@@ -5018,7 +6227,7 @@
     ],
     "pruning": [
      {
-      "k": "Pruning and frond stacking (Jun 2026 visit)",
+      "k": "Pruning & fronds (Jun 2026 visit)",
       "v": "Satisfactory pruned-palm appearance; cut frond stacking began to be realigned slanting between two palms (photos)",
       "src": "PA 1/2026",
       "pts": [
@@ -5077,7 +6286,7 @@
      }
     ],
     "fertNow": {
-     "year": "FY2026/27",
+     "year": 2027,
      "rows": [
       {
        "k": "Jun",
@@ -5114,6 +6323,43 @@
        "v": "4,377 palms, 139 SPH, 31.55 ha; 39.39 t of fertiliser for the year. Compost 10 t/ha in Aug 2026",
        "src": "Agro 1/2026"
       }
+     ],
+     "label": "FY2026/27"
+    },
+    "fertPrev": {
+     "year": 2026,
+     "label": "FY2025/26",
+     "rows": [
+      {
+       "k": "Jun",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Sep",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Feb",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Apr",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Note",
+       "v": "31.55 ha, 4,377 palms, 139 SPH. Compost 10.0 t/ha (Aug). Appendix carries old note \"EFB Compost is scheduled to be applied in ..'24\"",
+       "src": "Agro 1/2025"
+      }
      ]
     }
    }
@@ -5141,7 +6387,7 @@
    "detail": {
     "manuring": [
      {
-      "k": "Compost FY2025/26 (May 2025–Apr 2026)",
+      "k": "Compost FY2025/26",
       "v": "288.00 t on 33.18 ha, 9 t/ha, 100% of area (as of Nov 2025)",
       "src": "Agro 1/2026",
       "stats": [
@@ -5236,7 +6482,7 @@
      }
     ],
     "fertNow": {
-     "year": "FY2026/27",
+     "year": 2027,
      "rows": [
       {
        "k": "Jun",
@@ -5273,6 +6519,43 @@
        "v": "4,484 palms, 135 SPH, 33.18 ha; 40.36 t of fertiliser for the year. Compost 10 t/ha in Sep 2026",
        "src": "Agro 1/2026"
       }
+     ],
+     "label": "FY2026/27"
+    },
+    "fertPrev": {
+     "year": 2026,
+     "label": "FY2025/26",
+     "rows": [
+      {
+       "k": "Jun",
+       "v": "Mix B 2,250 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Sep",
+       "v": "Mix B 2,250 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Feb",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Apr",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Note",
+       "v": "33.18 ha, 4,484 palms, 135 SPH. Compost 10.0 t/ha (Sep). Appendix carries old note \"EFB Compost is scheduled to be applied in ..'24\"",
+       "src": "Agro 1/2025"
+      }
      ]
     }
    }
@@ -5300,7 +6583,7 @@
    "detail": {
     "manuring": [
      {
-      "k": "Compost FY2025/26 (May 2025–Apr 2026)",
+      "k": "Compost FY2025/26",
       "v": "410.66 t on 40.37 ha, 10 t/ha, 100% of area (as of Nov 2025)",
       "src": "Agro 1/2026",
       "stats": [
@@ -5388,7 +6671,7 @@
      }
     ],
     "fertNow": {
-     "year": "FY2026/27",
+     "year": 2027,
      "rows": [
       {
        "k": "Jun",
@@ -5425,6 +6708,43 @@
        "v": "5,132 palms, 139 SPH, 36.92 ha as printed in the programme (blocking table 40.37 ha); 46.19 t of fertiliser for the year. Compost 10 t/ha in Sep 2026",
        "src": "Agro 1/2026"
       }
+     ],
+     "label": "FY2026/27"
+    },
+    "fertPrev": {
+     "year": 2026,
+     "label": "FY2025/26",
+     "rows": [
+      {
+       "k": "Jun",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Sep",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Feb",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Apr",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Note",
+       "v": "40.37 ha, 5,132 palms, 127 SPH. Compost 10.0 t/ha (Sep). Appendix carries old note \"EFB Compost is scheduled to be applied in ..'24\"",
+       "src": "Agro 1/2025"
+      }
      ]
     }
    }
@@ -5448,7 +6768,7 @@
    "detail": {
     "manuring": [
      {
-      "k": "Compost FY2025/26 (May 2025–Apr 2026)",
+      "k": "Compost FY2025/26",
       "v": "486.28 t on 46.95 ha, 10 t/ha, 100% of area (as of Nov 2025)",
       "src": "Agro 1/2026",
       "stats": [
@@ -5528,7 +6848,7 @@
      }
     ],
     "fertNow": {
-     "year": "FY2026/27",
+     "year": 2027,
      "rows": [
       {
        "k": "Jun",
@@ -5565,6 +6885,43 @@
        "v": "7,075 palms, 140 SPH, 50.40 ha as printed in the programme (blocking table 46.95 ha); 63.68 t of fertiliser for the year. Compost 10 t/ha in Sep 2026",
        "src": "Agro 1/2026"
       }
+     ],
+     "label": "FY2026/27"
+    },
+    "fertPrev": {
+     "year": 2026,
+     "label": "FY2025/26",
+     "rows": [
+      {
+       "k": "Jun",
+       "v": "Mix B 2,250 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Sep",
+       "v": "Mix B 2,250 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Feb",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Apr",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Note",
+       "v": "46.95 ha, 7,075 palms, 151 SPH. Compost 10.0 t/ha (Sep). Appendix carries old note \"EFB Compost is scheduled to be applied in ..'24\"",
+       "src": "Agro 1/2025"
+      }
      ]
     }
    }
@@ -5592,7 +6949,7 @@
    "detail": {
     "manuring": [
      {
-      "k": "Compost FY2025/26 (May 2025–Apr 2026)",
+      "k": "Compost FY2025/26",
       "v": "400.28 t on 38.76 ha, 10 t/ha, 100% of area (as of Nov 2025)",
       "src": "Agro 1/2026",
       "stats": [
@@ -5698,7 +7055,7 @@
      }
     ],
     "fertNow": {
-     "year": "FY2026/27",
+     "year": 2027,
      "rows": [
       {
        "k": "Jun",
@@ -5735,6 +7092,43 @@
        "v": "5,478 palms, 141 SPH, 38.76 ha; 49.30 t of fertiliser for the year. Compost 10 t/ha in Sep 2026",
        "src": "Agro 1/2026"
       }
+     ],
+     "label": "FY2026/27"
+    },
+    "fertPrev": {
+     "year": 2026,
+     "label": "FY2025/26",
+     "rows": [
+      {
+       "k": "Jun",
+       "v": "Mix B 2,250 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Sep",
+       "v": "Mix B 2,250 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Feb",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Apr",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Note",
+       "v": "38.76 ha, 5,478 palms, 141 SPH. Compost 10.0 t/ha (Sep). Appendix carries old note \"EFB Compost is scheduled to be applied in ..'24\"",
+       "src": "Agro 1/2025"
+      }
      ]
     }
    }
@@ -5766,7 +7160,7 @@
    "detail": {
     "manuring": [
      {
-      "k": "Compost FY2025/26 (May 2025–Apr 2026)",
+      "k": "Compost FY2025/26",
       "v": "341.58 t on 33.91 ha, 10 t/ha, 100% of area (as of Nov 2025)",
       "src": "Agro 1/2026",
       "stats": [
@@ -5861,7 +7255,7 @@
      }
     ],
     "fertNow": {
-     "year": "FY2026/27",
+     "year": 2027,
      "rows": [
       {
        "k": "Jun",
@@ -5898,6 +7292,43 @@
        "v": "4,949 palms, 146 SPH, 33.91 ha; 44.54 t of fertiliser for the year. Compost 10 t/ha in Sep 2026",
        "src": "Agro 1/2026"
       }
+     ],
+     "label": "FY2026/27"
+    },
+    "fertPrev": {
+     "year": 2026,
+     "label": "FY2025/26",
+     "rows": [
+      {
+       "k": "Jun",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Sep",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Feb",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Apr",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Note",
+       "v": "33.91 ha, 4,949 palms, 146 SPH. Compost 10.0 t/ha (Sep). Appendix carries old note \"EFB Compost is scheduled to be applied in ..'24\"",
+       "src": "Agro 1/2025"
+      }
      ]
     }
    }
@@ -5929,7 +7360,7 @@
    "detail": {
     "manuring": [
      {
-      "k": "Compost FY2025/26 (May 2025–Apr 2026)",
+      "k": "Compost FY2025/26",
       "v": "348.12 t on 32.71 ha, 11 t/ha, 100% of area (as of Nov 2025)",
       "src": "Agro 1/2026",
       "stats": [
@@ -6024,7 +7455,7 @@
      }
     ],
     "fertNow": {
-     "year": "FY2026/27",
+     "year": 2027,
      "rows": [
       {
        "k": "Jun",
@@ -6061,6 +7492,43 @@
        "v": "4,393 palms, 134 SPH, 32.71 ha; 39.54 t of fertiliser for the year. Compost 10 t/ha in Sep 2026",
        "src": "Agro 1/2026"
       }
+     ],
+     "label": "FY2026/27"
+    },
+    "fertPrev": {
+     "year": 2026,
+     "label": "FY2025/26",
+     "rows": [
+      {
+       "k": "Jun",
+       "v": "Mix B 2,250 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Sep",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Feb",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Apr",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Note",
+       "v": "32.71 ha, 4,393 palms, 134 SPH. Compost 10.0 t/ha (Sep). Appendix carries old note \"EFB Compost is scheduled to be applied in ..'24\"",
+       "src": "Agro 1/2025"
+      }
      ]
     }
    }
@@ -6092,7 +7560,7 @@
    "detail": {
     "manuring": [
      {
-      "k": "Compost FY2025/26 (May 2025–Apr 2026)",
+      "k": "Compost FY2025/26",
       "v": "310.70 t on 29.97 ha, 10 t/ha, 100% of area (as of Nov 2025)",
       "src": "Agro 1/2026",
       "stats": [
@@ -6114,6 +7582,11 @@
       "k": "Ground cover (May 2026 visit)",
       "v": "Interrow predominantly soft grasses but sparse, mixed with undesirable weeds (photo)",
       "src": "Agro 1/2026"
+     },
+     {
+      "k": "Palm circle (Dec 2026 visit)",
+      "v": "Clean palm circle in field 2006P (photo)",
+      "src": "PA 2/2026"
      }
     ],
     "pests": [
@@ -6230,7 +7703,7 @@
      }
     ],
     "fertNow": {
-     "year": "FY2026/27",
+     "year": 2027,
      "rows": [
       {
        "k": "Jun",
@@ -6267,6 +7740,43 @@
        "v": "4,334 palms, 145 SPH, 29.97 ha; 39.01 t of fertiliser for the year. Compost 10 t/ha in Oct 2026",
        "src": "Agro 1/2026"
       }
+     ],
+     "label": "FY2026/27"
+    },
+    "fertPrev": {
+     "year": 2026,
+     "label": "FY2025/26",
+     "rows": [
+      {
+       "k": "Jun",
+       "v": "Mix B 2,250 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Sep",
+       "v": "Mix B 2,250 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Feb",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Apr",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Note",
+       "v": "29.97 ha, 4,334 palms, 145 SPH. Compost 10.0 t/ha (Oct). Appendix carries old note \"EFB Compost is scheduled to be applied in ..'24\"",
+       "src": "Agro 1/2025"
+      }
      ]
     }
    }
@@ -6298,7 +7808,7 @@
    "detail": {
     "manuring": [
      {
-      "k": "Compost FY2025/26 (May 2025–Apr 2026)",
+      "k": "Compost FY2025/26",
       "v": "263.56 t on 26.54 ha (section 1 area), 10 t/ha, 100% of area (as of Nov 2025)",
       "src": "Agro 1/2026",
       "stats": [
@@ -6315,7 +7825,7 @@
       "note": "As of Nov 2025; section 1 area"
      },
      {
-      "k": "Manuring delayed by floods FY2025/26 (May 2025–Apr 2026)",
+      "k": "Manuring delayed by floods FY2025/26",
       "v": "Fertiliser application delayed by flooding Nov 2025–Feb 2026; estate to complete the FY2025/26 programme by end Jun 2026 (PA: completed by the Jun 2026 visit, estate-wide)",
       "src": "Agro 1/2026",
       "pts": [
@@ -6396,7 +7906,7 @@
      }
     ],
     "fertNow": {
-     "year": "FY2026/27",
+     "year": 2027,
      "rows": [
       {
        "k": "Jun (Sect.1)",
@@ -6443,6 +7953,60 @@
        "v": "Section 1: 25.33 ha, 3,742 palms, 148 SPH, 33.68 t; compost 10 t/ha in Oct 2026. Section 2 (flood-prone): 20.13 ha, 2,979 palms, 148 SPH, 26.81 t; no compost; Mix B buried in 3–4 pockets, 1,500–2,000 g per pocket",
        "src": "Agro 1/2026"
       }
+     ],
+     "label": "FY2026/27"
+    },
+    "spraying": [
+     {
+      "k": "Interrow cover (Dec 2026 visit)",
+      "v": "Satisfactory soft grasses dominate field 2007A (photo)",
+      "src": "PA 2/2026"
+     }
+    ],
+    "fertPrev": {
+     "year": 2026,
+     "label": "FY2025/26",
+     "rows": [
+      {
+       "k": "Jun (Sect.1)",
+       "v": "Mix B 2,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Sep (Sect.1)",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan (Sect.1)",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Feb (Sect.1)",
+       "v": "Mix B 2,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Apr (Sect.1)",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jul (Sect.2)",
+       "v": "Mix B 8,000 g/palm, sub-soil",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan (Sect.2)",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Note",
+       "v": "45.46 ha, 6,721 palms, 148 SPH. Compost 10.0 t/ha (Oct). Sect.2 (flood-prone): no compost; Mix B buried in 3–4 pockets, 1.50–2.00 kg per pocket. Section areas not printed; both sections listed against the whole block. Appendix carries old note \"EFB Compost is scheduled to be applied in ..'24\"",
+       "src": "Agro 1/2025"
+      }
      ]
     }
    }
@@ -6474,7 +8038,7 @@
    "detail": {
     "manuring": [
      {
-      "k": "Compost FY2025/26 (May 2025–Apr 2026)",
+      "k": "Compost FY2025/26",
       "v": "333.14 t on 30.29 ha (section 1 area), 11 t/ha, 100% of area (as of Nov 2025)",
       "src": "Agro 1/2026",
       "stats": [
@@ -6491,7 +8055,7 @@
       "note": "As of Nov 2025; section 1 area"
      },
      {
-      "k": "Manuring delayed by floods FY2025/26 (May 2025–Apr 2026)",
+      "k": "Manuring delayed by floods FY2025/26",
       "v": "Fertiliser application delayed by flooding Nov 2025–Feb 2026; estate to complete the FY2025/26 programme by end Jun 2026 (PA: completed by the Jun 2026 visit, estate-wide)",
       "src": "Agro 1/2026",
       "pts": [
@@ -6572,7 +8136,7 @@
      }
     ],
     "fertNow": {
-     "year": "FY2026/27",
+     "year": 2027,
      "rows": [
       {
        "k": "Jun (Sect.1)",
@@ -6619,6 +8183,53 @@
        "v": "Section 1: 29.34 ha, 4,239 palms, 145 SPH, 38.15 t; compost 10 t/ha in Oct 2026. Section 2 (flood-prone): 15.78 ha, 2,288 palms, 145 SPH, 20.59 t; no compost; Mix B buried in 3–4 pockets, 1,500–2,000 g per pocket",
        "src": "Agro 1/2026"
       }
+     ],
+     "label": "FY2026/27"
+    },
+    "fertPrev": {
+     "year": 2026,
+     "label": "FY2025/26",
+     "rows": [
+      {
+       "k": "Jun (Sect.1)",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Sep (Sect.1)",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan (Sect.1)",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Feb (Sect.1)",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Apr (Sect.1)",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jul (Sect.2)",
+       "v": "Mix B 8,000 g/palm, sub-soil",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan (Sect.2)",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Note",
+       "v": "45.12 ha, 6,527 palms, 145 SPH. Compost 10.0 t/ha (Oct). Sect.2 (flood-prone): no compost; Mix B buried in 3–4 pockets, 1.50–2.00 kg per pocket. Section areas not printed; both sections listed against the whole block. Appendix carries old note \"EFB Compost is scheduled to be applied in ..'24\"",
+       "src": "Agro 1/2025"
+      }
      ]
     }
    }
@@ -6650,7 +8261,7 @@
    "detail": {
     "manuring": [
      {
-      "k": "Compost FY2025/26 (May 2025–Apr 2026)",
+      "k": "Compost FY2025/26",
       "v": "161.40 t on 16.33 ha (section 1 area), 10 t/ha, 100% of area (as of Nov 2025)",
       "src": "Agro 1/2026",
       "stats": [
@@ -6667,7 +8278,7 @@
       "note": "As of Nov 2025; section 1 area"
      },
      {
-      "k": "Manuring delayed by floods FY2025/26 (May 2025–Apr 2026)",
+      "k": "Manuring delayed by floods FY2025/26",
       "v": "Fertiliser application delayed by flooding Nov 2025–Feb 2026; estate to complete the FY2025/26 programme by end Jun 2026 (PA: completed by the Jun 2026 visit, estate-wide)",
       "src": "Agro 1/2026",
       "pts": [
@@ -6748,7 +8359,7 @@
      }
     ],
     "fertNow": {
-     "year": "FY2026/27",
+     "year": 2027,
      "rows": [
       {
        "k": "Jun (Sect.1)",
@@ -6790,6 +8401,65 @@
        "v": "Section 1: 19.23 ha, 2,597 palms, 135 SPH, 21.81 t; compost 10 t/ha in Oct 2026. Section 2 (flood-prone): 22.71 ha, 3,066 palms, 135 SPH, 24.53 t; no compost; Mix B buried in 3–4 pockets, 1,500–2,000 g per pocket",
        "src": "Agro 1/2026"
       }
+     ],
+     "label": "FY2026/27"
+    },
+    "pruning": [
+     {
+      "k": "Pruning (Dec 2026 visit)",
+      "v": "Satisfactory palm pruning appearance in field 2007C (photo)",
+      "src": "PA 2/2026"
+     }
+    ],
+    "fertPrev": {
+     "year": 2026,
+     "label": "FY2025/26",
+     "rows": [
+      {
+       "k": "Jun (Sect.1)",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jul (Sect.1)",
+       "v": "Kieserite 1,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Sep (Sect.1)",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan (Sect.1)",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Feb (Sect.1)",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Apr (Sect.1)",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jul (Sect.2)",
+       "v": "Mix B 8,000 g/palm, sub-soil",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan (Sect.2)",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Note",
+       "v": "36.67 ha, 5,663 palms, 154 SPH. Compost 10.0 t/ha (Oct). Sect.2 (flood-prone): no compost; Mix B buried in 3–4 pockets, 1.50–2.00 kg per pocket. Section areas not printed; both sections listed against the whole block. Appendix carries old note \"EFB Compost is scheduled to be applied in ..'24\"",
+       "src": "Agro 1/2025"
+      }
      ]
     }
    }
@@ -6821,7 +8491,7 @@
    "detail": {
     "manuring": [
      {
-      "k": "Compost FY2025/26 (May 2025–Apr 2026)",
+      "k": "Compost FY2025/26",
       "v": "349.94 t on 38.70 ha (section 1 area), 9 t/ha, 100% of area (as of Nov 2025)",
       "src": "Agro 1/2026",
       "stats": [
@@ -6838,7 +8508,7 @@
       "note": "As of Nov 2025; section 1 area"
      },
      {
-      "k": "Manuring delayed by floods FY2025/26 (May 2025–Apr 2026)",
+      "k": "Manuring delayed by floods FY2025/26",
       "v": "Fertiliser application delayed by flooding Nov 2025–Feb 2026; estate to complete the FY2025/26 programme by end Jun 2026 (PA: completed by the Jun 2026 visit, estate-wide)",
       "src": "Agro 1/2026",
       "pts": [
@@ -6937,7 +8607,7 @@
      }
     ],
     "fertNow": {
-     "year": "FY2026/27",
+     "year": 2027,
      "rows": [
       {
        "k": "Jun (Sect.1)",
@@ -6984,6 +8654,53 @@
        "v": "Section 1: 32.98 ha, 4,897 palms, 148 SPH, 46.52 t; compost 10 t/ha in Oct 2026. Section 2 (flood-prone): 7.38 ha, 1,092 palms, 148 SPH, 10.37 t; no compost; Mix B buried in 3–4 pockets, 1,500–2,000 g per pocket",
        "src": "Agro 1/2026"
       }
+     ],
+     "label": "FY2026/27"
+    },
+    "fertPrev": {
+     "year": 2026,
+     "label": "FY2025/26",
+     "rows": [
+      {
+       "k": "Jun (Sect.1)",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Sep (Sect.1)",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan (Sect.1)",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Feb (Sect.1)",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Apr (Sect.1)",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jul (Sect.2)",
+       "v": "Mix B 8,000 g/palm, sub-soil",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan (Sect.2)",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Note",
+       "v": "45.63 ha, 5,989 palms, 131 SPH. Compost 10.0 t/ha (Oct). Sect.2 (flood-prone): no compost; Mix B buried in 3–4 pockets, 1.50–2.00 kg per pocket. Section areas not printed; both sections listed against the whole block. Appendix carries old note \"EFB Compost is scheduled to be applied in ..'24\"",
+       "src": "Agro 1/2025"
+      }
      ]
     }
    }
@@ -7015,7 +8732,7 @@
    "detail": {
     "manuring": [
      {
-      "k": "Compost FY2025/26 (May 2025–Apr 2026)",
+      "k": "Compost FY2025/26",
       "v": "300.24 t on 29.78 ha (section 1 area), 10 t/ha, 100% of area (as of Nov 2025)",
       "src": "Agro 1/2026",
       "stats": [
@@ -7032,7 +8749,7 @@
       "note": "As of Nov 2025; section 1 area"
      },
      {
-      "k": "Manuring delayed by floods FY2025/26 (May 2025–Apr 2026)",
+      "k": "Manuring delayed by floods FY2025/26",
       "v": "Fertiliser application delayed by flooding Nov 2025–Feb 2026; estate to complete the FY2025/26 programme by end Jun 2026 (PA: completed by the Jun 2026 visit, estate-wide)",
       "src": "Agro 1/2026",
       "pts": [
@@ -7136,7 +8853,7 @@
      }
     ],
     "fertNow": {
-     "year": "FY2026/27",
+     "year": 2027,
      "rows": [
       {
        "k": "Jun (Sect.1)",
@@ -7173,6 +8890,53 @@
        "v": "Section 1: 29.29 ha, 4,230 palms, 145 SPH, 37.22 t; compost 10 t/ha in Oct 2026. Section 2 (flood-prone): 7.06 ha, 1,024 palms, 145 SPH, 8.19 t; no compost; Mix B buried in 3–4 pockets, 1,500–2,000 g per pocket",
        "src": "Agro 1/2026"
       }
+     ],
+     "label": "FY2026/27"
+    },
+    "fertPrev": {
+     "year": 2026,
+     "label": "FY2025/26",
+     "rows": [
+      {
+       "k": "Jun (Sect.1)",
+       "v": "Mix B 2,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Sep (Sect.1)",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan (Sect.1)",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Feb (Sect.1)",
+       "v": "Mix B 2,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Apr (Sect.1)",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jul (Sect.2)",
+       "v": "Mix B 8,000 g/palm, sub-soil",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan (Sect.2)",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Note",
+       "v": "36.35 ha, 5,254 palms, 145 SPH. Compost 10.0 t/ha (Oct). Sect.2 (flood-prone): no compost; Mix B buried in 3–4 pockets, 1.50–2.00 kg per pocket. Section areas not printed; both sections listed against the whole block. Appendix carries old note \"EFB Compost is scheduled to be applied in ..'24\"",
+       "src": "Agro 1/2025"
+      }
      ]
     }
    }
@@ -7200,7 +8964,7 @@
    "detail": {
     "manuring": [
      {
-      "k": "Compost FY2025/26 (May 2025–Apr 2026)",
+      "k": "Compost FY2025/26",
       "v": "258.32 t on 25.66 ha (section 1 area), 10 t/ha, 100% of area (as of Nov 2025)",
       "src": "Agro 1/2026",
       "stats": [
@@ -7217,7 +8981,7 @@
       "note": "As of Nov 2025; section 1 area"
      },
      {
-      "k": "Manuring delayed by floods FY2025/26 (May 2025–Apr 2026)",
+      "k": "Manuring delayed by floods FY2025/26",
       "v": "Fertiliser application delayed by flooding Nov 2025–Feb 2026; estate to complete the FY2025/26 programme by end Jun 2026 (PA: completed by the Jun 2026 visit, estate-wide)",
       "src": "Agro 1/2026",
       "pts": [
@@ -7308,7 +9072,7 @@
      }
     ],
     "fertNow": {
-     "year": "FY2026/27",
+     "year": 2027,
      "rows": [
       {
        "k": "Jun (Sect.1)",
@@ -7345,6 +9109,53 @@
        "v": "Section 1: 24.62 ha, 3,579 palms, 146 SPH, 30.06 t; compost 10 t/ha in Nov 2026. Section 2 (flood-prone): 17.24 ha, 2,517 palms, 146 SPH, 20.14 t; no compost; Mix B buried in 3–4 pockets, 1,500–2,000 g per pocket",
        "src": "Agro 1/2026"
       }
+     ],
+     "label": "FY2026/27"
+    },
+    "fertPrev": {
+     "year": 2026,
+     "label": "FY2025/26",
+     "rows": [
+      {
+       "k": "Jun (Sect.1)",
+       "v": "Mix B 2,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Sep (Sect.1)",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan (Sect.1)",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Feb (Sect.1)",
+       "v": "Mix B 2,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Apr (Sect.1)",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jul (Sect.2)",
+       "v": "Mix B 8,000 g/palm, sub-soil",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan (Sect.2)",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Note",
+       "v": "41.86 ha, 6,096 palms, 146 SPH. Compost 10.0 t/ha (Nov). Sect.2 (flood-prone): no compost; Mix B buried in 3–4 pockets, 1.50–2.00 kg per pocket. Section areas not printed; both sections listed against the whole block. Appendix carries old note \"EFB Compost is scheduled to be applied in ..'24\"",
+       "src": "Agro 1/2025"
+      }
      ]
     }
    }
@@ -7372,12 +9183,12 @@
    "detail": {
     "manuring": [
      {
-      "k": "Compost FY2025/26 (May 2025–Apr 2026)",
+      "k": "Compost FY2025/26",
       "v": "No tonnage printed; 8.79 ha (section 1 area) listed as 100% done at 0 t/ha (as of Nov 2025)",
       "src": "Agro 1/2026"
      },
      {
-      "k": "Manuring delayed by floods FY2025/26 (May 2025–Apr 2026)",
+      "k": "Manuring delayed by floods FY2025/26",
       "v": "Fertiliser application delayed by flooding Nov 2025–Feb 2026; estate to complete the FY2025/26 programme by end Jun 2026 (PA: completed by the Jun 2026 visit, estate-wide)",
       "src": "Agro 1/2026",
       "pts": [
@@ -7479,7 +9290,7 @@
      }
     ],
     "fertNow": {
-     "year": "FY2026/27",
+     "year": 2027,
      "rows": [
       {
        "k": "Jun (Sect.1)",
@@ -7526,6 +9337,58 @@
        "v": "Section 1: 8.45 ha, 1,239 palms, 148 SPH, 11.77 t; compost 10 t/ha in Nov 2026. Section 2 (flood-prone): 22.55 ha, 3,337 palms, 148 SPH, 30.03 t; no compost; Mix B buried in 3–4 pockets, 1,500–2,000 g per pocket",
        "src": "Agro 1/2026"
       }
+     ],
+     "label": "FY2026/27"
+    },
+    "fertPrev": {
+     "year": 2026,
+     "label": "FY2025/26",
+     "rows": [
+      {
+       "k": "Jun (Sect.1)",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jul (Sect.1)",
+       "v": "Kieserite 1,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Sep (Sect.1)",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan (Sect.1)",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Feb (Sect.1)",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Apr (Sect.1)",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jul (Sect.2)",
+       "v": "Mix B 8,000 g/palm, sub-soil",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan (Sect.2)",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Note",
+       "v": "29.98 ha, 4,576 palms, 153 SPH. Compost 10.0 t/ha (Nov). Sect.2 (flood-prone): no compost; Mix B buried in 3–4 pockets, 1.50–2.00 kg per pocket. Section areas not printed; both sections listed against the whole block. Appendix carries old note \"EFB Compost is scheduled to be applied in ..'24\"",
+       "src": "Agro 1/2025"
+      }
      ]
     }
    }
@@ -7553,7 +9416,7 @@
    "detail": {
     "manuring": [
      {
-      "k": "Compost FY2025/26 (May 2025–Apr 2026)",
+      "k": "Compost FY2025/26",
       "v": "257.96 t on 24.42 ha (section 1 area), 11 t/ha, 100% of area (as of Nov 2025)",
       "src": "Agro 1/2026",
       "stats": [
@@ -7669,7 +9532,7 @@
      }
     ],
     "fertNow": {
-     "year": "FY2026/27",
+     "year": 2027,
      "rows": [
       {
        "k": "Jun (Sect.1)",
@@ -7706,6 +9569,53 @@
        "v": "Section 1: 14.35 ha, 2,027 palms, 141 SPH, 16.22 t; compost 10 t/ha in Nov 2026. Section 2 (flood-prone): 2.94 ha, 415 palms, 141 SPH, 3.32 t; no compost; Mix B buried in 3–4 pockets, 1,500–2,000 g per pocket",
        "src": "Agro 1/2026"
       }
+     ],
+     "label": "FY2026/27"
+    },
+    "fertPrev": {
+     "year": 2026,
+     "label": "FY2025/26",
+     "rows": [
+      {
+       "k": "Jun (Sect.1)",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Sep (Sect.1)",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan (Sect.1)",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Feb (Sect.1)",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Apr (Sect.1)",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jul (Sect.2)",
+       "v": "Mix B 6,000 g/palm, sub-soil",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan (Sect.2)",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Note",
+       "v": "27.17 ha, 2,442 palms, 90 SPH. Compost 10.0 t/ha (Nov). Sect.2 (flood-prone): no compost; Mix B buried in 3–4 pockets, 1.50–2.00 kg per pocket. Section areas not printed; both sections listed against the whole block. Appendix carries old note \"EFB Compost is scheduled to be applied in ..'24\"",
+       "src": "Agro 1/2025"
+      }
      ]
     }
    }
@@ -7733,7 +9643,7 @@
    "detail": {
     "manuring": [
      {
-      "k": "Compost FY2025/26 (May 2025–Apr 2026)",
+      "k": "Compost FY2025/26",
       "v": "250.08 t on 25.15 ha (section 1 area), 10 t/ha, 100% of area (as of Nov 2025)",
       "src": "Agro 1/2026",
       "stats": [
@@ -7871,7 +9781,7 @@
      }
     ],
     "fertNow": {
-     "year": "FY2026/27",
+     "year": 2027,
      "rows": [
       {
        "k": "Jun (Sect.1)",
@@ -7918,6 +9828,58 @@
        "v": "Section 1: 33.67 ha, 5,014 palms, 149 SPH, 47.63 t; compost 10 t/ha in Nov 2026. Section 2 (flood-prone): 5.37 ha, 800 palms, 149 SPH, 7.20 t; no compost; Mix B buried in 3–4 pockets, 1,500–2,000 g per pocket",
        "src": "Agro 1/2026"
       }
+     ],
+     "label": "FY2026/27"
+    },
+    "fertPrev": {
+     "year": 2026,
+     "label": "FY2025/26",
+     "rows": [
+      {
+       "k": "Jun (Sect.1)",
+       "v": "Mix B 2,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jul (Sect.1)",
+       "v": "Kieserite 1,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Sep (Sect.1)",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan (Sect.1)",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Feb (Sect.1)",
+       "v": "Mix B 2,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Apr (Sect.1)",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jul (Sect.2)",
+       "v": "Mix B 6,000 g/palm, sub-soil",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan (Sect.2)",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Note",
+       "v": "30.19 ha, 5,814 palms, 193 SPH. Compost 10.0 t/ha (Nov). Sect.2 (flood-prone): no compost; Mix B buried in 3–4 pockets, 1.50–2.00 kg per pocket. Section areas not printed; both sections listed against the whole block. Appendix carries old note \"EFB Compost is scheduled to be applied in ..'24\"",
+       "src": "Agro 1/2025"
+      }
      ]
     }
    }
@@ -7945,7 +9907,7 @@
    "detail": {
     "manuring": [
      {
-      "k": "Compost FY2025/26 (May 2025–Apr 2026)",
+      "k": "Compost FY2025/26",
       "v": "291.56 t on 32.10 ha (section 1 area), 9 t/ha, 100% of area (as of Nov 2025)",
       "src": "Agro 1/2026",
       "stats": [
@@ -8063,7 +10025,7 @@
      }
     ],
     "fertNow": {
-     "year": "FY2026/27",
+     "year": 2027,
      "rows": [
       {
        "k": "Jun (Sect.1)",
@@ -8110,6 +10072,58 @@
        "v": "Section 1: 31.95 ha, 4,717 palms, 148 SPH, 44.81 t; compost 10 t/ha in Nov 2026. Section 2 (flood-prone): 2.37 ha, 351 palms, 148 SPH, 3.16 t; no compost; Mix B buried in 3–4 pockets, 1,500–2,000 g per pocket",
        "src": "Agro 1/2026"
       }
+     ],
+     "label": "FY2026/27"
+    },
+    "fertPrev": {
+     "year": 2026,
+     "label": "FY2025/26",
+     "rows": [
+      {
+       "k": "Jun (Sect.1)",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jul (Sect.1)",
+       "v": "Kieserite 1,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Sep (Sect.1)",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan (Sect.1)",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Feb (Sect.1)",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Apr (Sect.1)",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jul (Sect.2)",
+       "v": "Mix B 6,000 g/palm, sub-soil",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan (Sect.2)",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Note",
+       "v": "34.32 ha, 5,068 palms, 148 SPH. Compost 10.0 t/ha (Nov). Sect.2 (flood-prone): no compost; Mix B buried in 3–4 pockets, 1.50–2.00 kg per pocket. Section areas not printed; both sections listed against the whole block. Appendix carries old note \"EFB Compost is scheduled to be applied in ..'24\"",
+       "src": "Agro 1/2025"
+      }
      ]
     }
    }
@@ -8137,7 +10151,7 @@
    "detail": {
     "manuring": [
      {
-      "k": "Compost FY2025/26 (May 2025–Apr 2026)",
+      "k": "Compost FY2025/26",
       "v": "397.84 t on 44.55 ha (section 1 area), 9 t/ha, 100% of area (as of Nov 2025)",
       "src": "Agro 1/2026",
       "stats": [
@@ -8154,7 +10168,7 @@
       "note": "As of Nov 2025; section 1 area"
      },
      {
-      "k": "Manuring delayed by floods FY2025/26 (May 2025–Apr 2026)",
+      "k": "Manuring delayed by floods FY2025/26",
       "v": "Fertiliser application delayed by flooding Nov 2025–Feb 2026; estate to complete the FY2025/26 programme by end Jun 2026 (PA: completed by the Jun 2026 visit, estate-wide)",
       "src": "Agro 1/2026",
       "pts": [
@@ -8246,7 +10260,7 @@
      }
     ],
     "fertNow": {
-     "year": "FY2026/27",
+     "year": 2027,
      "rows": [
       {
        "k": "Jun (Sect.1)",
@@ -8282,6 +10296,53 @@
        "k": "Note",
        "v": "Section 1: 44.07 ha, 6,624 palms, 150 SPH, 52.99 t; compost 10 t/ha in Nov 2026. Section 2 (flood-prone): 8.00 ha, 1,198 palms, 150 SPH, 9.58 t; no compost; Mix B buried in 3–4 pockets, 1,500–2,000 g per pocket",
        "src": "Agro 1/2026"
+      }
+     ],
+     "label": "FY2026/27"
+    },
+    "fertPrev": {
+     "year": 2026,
+     "label": "FY2025/26",
+     "rows": [
+      {
+       "k": "Jun (Sect.1)",
+       "v": "Mix B 2,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Sep (Sect.1)",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan (Sect.1)",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Feb (Sect.1)",
+       "v": "Mix B 2,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Apr (Sect.1)",
+       "v": "Mix B 2,000 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jul (Sect.2)",
+       "v": "Mix B 8,000 g/palm, sub-soil",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Jan (Sect.2)",
+       "v": "RP 1,500 g/palm",
+       "src": "Agro 1/2025"
+      },
+      {
+       "k": "Note",
+       "v": "52.06 ha, 7,822 palms, 150 SPH. Compost 10.0 t/ha (Nov). Sect.2 (flood-prone): no compost; Mix B buried in 3–4 pockets, 1.50–2.00 kg per pocket. Section areas not printed; both sections listed against the whole block. Appendix carries old note \"EFB Compost is scheduled to be applied in ..'24\"",
+       "src": "Agro 1/2025"
       }
      ]
     }
@@ -8328,15 +10389,78 @@
    "yph": 22.51
   }
  ],
- "rainfall": [],
+ "rainfall": [
+  {
+   "year": 2020,
+   "label": "FY2019/20",
+   "mm": 1179.84,
+   "days": 98
+  },
+  {
+   "year": 2021,
+   "label": "FY2020/21",
+   "mm": 3715.54,
+   "days": 113
+  },
+  {
+   "year": 2022,
+   "label": "FY2021/22",
+   "mm": 2386.5,
+   "days": 114
+  },
+  {
+   "year": 2023,
+   "label": "FY2022/23",
+   "mm": 2046,
+   "days": 114
+  },
+  {
+   "year": 2024,
+   "label": "FY2023/24",
+   "mm": 1985,
+   "days": 100
+  },
+  {
+   "year": 2025,
+   "label": "FY2024/25",
+   "mm": 2172.5,
+   "days": 151
+  },
+  {
+   "year": 2026,
+   "label": "FY2025/26",
+   "mm": 1594,
+   "days": 119
+  }
+ ],
  "summary": [
-  "Jan–Apr 2026 yield 4.58 t/ha, 22% below 5.88 t/ha in Jan–Apr 2025; P2005 down 35% (Agro Table 12).",
-  "FY2025/26 (May 2025–Apr 2026): 34,259.92 t FFB, 22.51 t/ha vs 20.01 budget (+13%) and 22.30 last year (PA).",
-  "Ex-estate cost RM281.75/t vs RM296.90 budget (-5%), helped by the higher crop; upkeep RM3,180.87/ha is 8% over budget on unbudgeted mounding (RM685k) and extra compost (PA).",
-  "Ganoderma is the main threat: 15,664 infected palms (7.75% of standing), 17.04% counting dead palms; Agro also flags silty subsoil and harmful slant-cut mounding trenches.",
-  "Labour 117 vs 129 needed, harvesting contracted to Purple Lavender; Agro sees overripe bunches at 8–15% and intervals up to 26 days during flooding."
+  "FY2026/27 to date (May–Sep 2026): 13,180.56 t FFB, 37% below the 20,935 t budget; 8.65 t/ha vs 13.75 budget and 14.02 in May–Sep 2025 (PA 2/2026).",
+  "Cost RM351.74/t vs RM217.80 budget (+61%), mainly from the low crop; upkeep spend is under budget (RM1,090.5/ha vs RM1,435.96) because weeding, manuring, roads and drains are behind (PA).",
+  "Field work behind: circle spraying 66 of 4,566.21 ha (1.45%), selective 39%, manuring 616.4 of 868.42 mt due by Sep 2026 (71%); PA sees small, weak palm canopies and heavily compacted harvester paths.",
+  "Harvesting satisfactory: intervals 10–13 days in Sep 2026, 14–15.8 rounds May–Sep; 70 harvesters incl. MTG drivers, 114 workers vs 129 needed (PA).",
+  "Ganoderma remains the main threat (15,664 infected palms, 7.75%, Apr 2026); 136,093 palms mounded to Sep 2026, but recent P2007 mounding used the wrong method (PA 2/2026, PA 1/2026)."
  ],
  "actions": [
+  {
+   "item": "Review compost application method and cost-benefit with the Agronomist (P2005 88.4%, P2006 61.2% done to Sep 2026)",
+   "src": "PA 2/2026",
+   "status": "open"
+  },
+  {
+   "item": "Cut MTG and tractor traffic on harvester paths (50% of interrows heavily compacted); review the collection arrangement",
+   "src": "PA 2/2026",
+   "status": "open"
+  },
+  {
+   "item": "Stop heavy farm tractor/trailer manuring (path compaction, 2006D); use a Badang or 3-wheel EV",
+   "src": "PA 2/2026",
+   "status": "open"
+  },
+  {
+   "item": "Raise selective spraying quality and pace: check sprayer calibration and instruct workers (39% done; flowering broadleaves, Lalang, Stenochlaena, Lantana)",
+   "src": "PA 2/2026",
+   "status": "open"
+  },
   {
    "item": "Stop slant-cut trenching for mounding; dig straight trenches parallel to the harvesting path",
    "src": "Agro 1/2026",
@@ -8344,9 +10468,9 @@
    "times": 3
   },
   {
-   "item": "Complete palm base mounding in field 2007 (remaining palms) next FY",
-   "src": "PA 1/2026",
-   "status": "open"
+   "item": "Redo P2007 palm mounding to the recommended method (holes too close to palm base, wrong place and direction); get the Agronomist's advice",
+   "src": "PA 2/2026",
+   "status": "repeat"
   },
   {
    "item": "Hold harvesting interval at 15 days or less to cut overripe bunches (8–15%)",
@@ -8359,8 +10483,8 @@
    "status": "open"
   },
   {
-   "item": "Close the gap between fertiliser schedule and application; finish Mix B and RP catch-up",
-   "src": "Agro 1/2026",
+   "item": "Catch up manuring (71% of programme due by Sep 2026) and discuss revising the programme and method with the Agronomist",
+   "src": "PA 2/2026 · Agro 1/2026",
    "status": "repeat"
   },
   {
@@ -8395,8 +10519,8 @@
    "status": "repeat"
   },
   {
-   "item": "Clean and maintain barn owl boxes (occupancy 41%)",
-   "src": "Agro 1/2026",
+   "item": "Check and correct barn owl records (P2007 shows 35 occupied of 33 boxes); keep box-cleaning records",
+   "src": "PA 2/2026 · Agro 1/2026",
    "status": "repeat"
   },
   {
@@ -8405,8 +10529,8 @@
    "status": "repeat"
   },
   {
-   "item": "Start annual de-silting, especially Serting River low-lying and silty areas",
-   "src": "Agro 1/2026",
+   "item": "Desilt the low-lying Serting River area as soon as conditions permit",
+   "src": "PA 2/2026 · Agro 1/2026",
    "status": "repeat"
   },
   {
@@ -8426,9 +10550,9 @@
    "times": 2
   },
   {
-   "item": "Realign frond stacking (slant between palms) gradually and systematically",
-   "src": "PA 1/2026",
-   "status": "open"
+   "item": "Improve frond stacking; remove loose fronds from palm circles",
+   "src": "PA 2/2026",
+   "status": "repeat"
   },
   {
    "item": "Weed vacant points and spray Stenochlaena/Dicranopteris (Garlon + Ally, Plantek rotation); spare Nephrolepis",
@@ -8441,13 +10565,13 @@
    "status": "open"
   },
   {
-   "item": "Bring circle spraying (62%) and selective spraying in 2006 back on schedule",
-   "src": "PA 1/2026",
+   "item": "Speed up circle spraying (66 of 4,566.21 ha, 1.45%, May–Sep 2026) where needed, e.g. field 2007",
+   "src": "PA 2/2026",
    "status": "repeat"
   },
   {
-   "item": "Prioritise road grading with motor grader",
-   "src": "PA 1/2026",
+   "item": "Grade roads; restore grassy, non-functional collection roads (laterite in field 2006)",
+   "src": "PA 2/2026",
    "status": "repeat"
   },
   {
@@ -8456,23 +10580,23 @@
    "status": "repeat"
   },
   {
-   "item": "Cover the 7-harvester shortfall (62 vs 69) with the 13 pruners in peak months",
-   "src": "PA 1/2026",
-   "status": "open"
+   "item": "Harvester numbers: 70 incl. MTG drivers (1 per 22 ha), adequate by Sep 2026",
+   "src": "PA 2/2026",
+   "status": "done"
   },
   {
-   "item": "Monitor contract harvesters' welfare and income; keep coaching the contractor",
-   "src": "PA 1/2026",
-   "status": "open"
+   "item": "Monitor contractor performance and harvesters' welfare and income",
+   "src": "PA 2/2026",
+   "status": "repeat"
   },
   {
-   "item": "Tighten boundary security (Felda border); patrol; no FFB left at the boundary overnight",
-   "src": "PA 1/2026",
-   "status": "open"
+   "item": "Keep up boundary patrols and prompt FFB collection (Felda border bushes cleared, ditch deepened)",
+   "src": "PA 2/2026",
+   "status": "repeat"
   },
   {
-   "item": "Sell, transfer or write off surplus and broken vehicles",
-   "src": "PA 1/2026",
+   "item": "Write off the severely damaged vehicle; sell under-used vehicles, preferably to the contractors",
+   "src": "PA 2/2026",
    "status": "repeat"
   },
   {
@@ -8499,48 +10623,43 @@
  "issues": [
   {
    "sev": "bad",
-   "title": "Fertiliser programme: PA and Agro tables disagree",
-   "detail": "PA Table 10 (FY2025/26 to Apr 2026): programme 2,156.50 mt, delivered and applied 1,905.70 mt (88%), incl. kieserite 161.49 mt (July). Agro Table 4: programme 2,023.17 mt (Mix B 1,696.18, kieserite 13.55, RP 313.44), applied 1,702.75 mt. Kieserite 161.49 vs 13.55 mt. Agro prints total completion 91% and RP 91%, but applied/programme is 84% and 45% (91% is applied vs delivered)."
-  },
-  {
-   "sev": "bad",
-   "title": "Weeding progress: PA 62%/85% vs Agro 100%",
-   "detail": "PA Tables 7 and 9: circle 1.87 rounds (62%), selective 2.56 rounds (85%), field 2006 selective 1.93 rounds. Agro Table 8 shows interrow 3 rounds 100% and circle 2 rounds 100% in all fields."
+   "title": "PA 2/2026 cost tables disagree",
+   "detail": "Table 22 harvesting & collection RM90.60/t vs budget RM47.41; Table 20 gives RM85.84 vs RM77.18 (text 7.11 uses 85.84). Table 22 general charges RM90.58/t but Table 5 RM1,036,382.60 / 13,180.56 t = RM78.63; upkeep RM170.56/t vs Table 7 RM2,020,415.64 / 13,180.56 = RM153.29. Table 22 annual H&C budget 55.61 equals general charges 55.61 (Table 20 annual 79.34)."
   },
   {
    "sev": "warn",
-   "title": "PA Table 7 field 2006 circle % wrong",
-   "detail": "921.35 of 1,842.69 ha = 50% (1.50 rounds as printed), but the table prints 33%."
+   "title": "Circle and selective spraying tables",
+   "detail": "PA 2/2026 Table 8: P2005 and P2007 each 66.00 ha completed but total 66.00; P2007 shows 66 ha yet 0% and text says no work done; P2005 0.33 rounds for 66 of 483 ha (4.6%). Table 9 % column prints fractions (0.59, 0.33, 0.26) and P2005 2.00 rounds for 854.07 of 1,449.09 ha."
   },
   {
    "sev": "warn",
-   "title": "Harvesting interval: 13–16 days (PA) vs up to 26 days (Agro)",
-   "detail": "PA 7.6 and 11.13 say intervals were kept within 13–16 days throughout. Agro Table 6 monthly intervals reach 20–26 days (P05 Aug 2025), 18–23 (P06 Aug–Sep), 19–22 and 20–26 (P07 Sep, Dec 2025)."
+   "title": "Harvester count 64 vs 70",
+   "detail": "PA 2/2026 Table 2 total harvesters 64 vs 69; text 3.2/7.1 says 70 incl. cutter, carrier and MTG driver and '8 more than last visit' (PA 1/2026 had 62). Table 3 contractor 52 actual vs 69 printed as variance +17."
   },
   {
    "sev": "warn",
-   "title": "Mounding count: 64,543 (PA) vs 106,857 palms (Agro)",
-   "detail": "PA Table 16: 2005 52,035 palms, 2006 12,508 palms (text says 90% of field 2006, but 2006 has 84,365 standing palms, so 15%). Agro Table 13: P05 52,014 (85%), P06 54,843 (65%), total 106,857; Agro SPH column total printed 398 (a sum, not an average). PA Table 16 cost RM464,709 vs Table 6 soil/water conservation RM685,476.58."
+   "title": "Harvester productivity table unchanged",
+   "detail": "PA 2/2026 Table 18 (Sep 2026) rates, output and earnings (2005 RM31, 3.09 t, RM89.94; 2006 RM32, 3.38 t, RM95.21; 2007 RM32, 3.06 t, RM91.36) are identical to PA 1/2026 Table 17 (Oct 2025), and earnings still do not equal rate × output."
   },
   {
    "sev": "warn",
-   "title": "Pruning rounds: 3 vs 4",
-   "detail": "PA Table 15 shows 4 rounds 100% (programme 6,088.3 ha) and Agro 4.2.2 says four rounds, but PA 6.7.1 says all 3.0 planned rounds and 11.12 says 3 payments. Table 15 field 2005 is 479.92 ha (fields sum to 1,518.96) vs 483.03 ha and total 1,522.07 elsewhere."
+   "title": "Palm mounding rate and area",
+   "detail": "PA 2/2026 Table 16 rate RM7.20/palm; text 6.8.2 says RM7.10. P2006 617.68 ha mounded vs 614.23 ha field. Cumulative 136,093 palms vs PA 1/2026 64,543 (Agro 1/2026 106,857)."
   },
   {
    "sev": "warn",
-   "title": "Harvester earnings do not equal rate x output",
-   "detail": "PA Table 17 (Oct 2025): 2005 RM31 x 3.09 t = RM95.79 (printed 89.94); 2006 RM32 x 3.38 t = RM108.16 (printed 95.21); 2007 RM32 x 3.06 t = RM97.92 (printed 91.36)."
+   "title": "Barn owl occupancy over 100% of boxes",
+   "detail": "PA 2/2026 Table 13: field 2007 35 occupied of 33 boxes, 36.40% printed (PA notes it). 'This month' column blank."
   },
   {
    "sev": "warn",
-   "title": "General charges text and sub-totals",
-   "detail": "PA 11.4 gives budget RM1,260.21/ha (same as actual); Table 5 says RM1,256.97. Appendix 2 Other Expenses lines sum to RM584,644.93 actual / RM583,613 budget vs printed RM584,998.58 / RM584,113. PA 5.2 says upkeep lines/electricity and water exceeded budget by 41% and labour EPF by 15%, but Appendix 1 shows 241% and 215% of budget (over by 141% and 115%). Appendix variance column prints underspends as positive (e.g. staff sub-total 41,421, labour medical 12,916, MSPO 33,441)."
+   "title": "General charges text vs table",
+   "detail": "PA 2/2026 5.2 says expenditure exceeded the seasonal budget by 10% (table 103%) and labour EPF by 21% (table 221%). Pruning 4.0 rounds of payment for the year (6.5.1) but Table 15 shows 2 rounds done."
   },
   {
    "sev": "warn",
-   "title": "Upkeep text typos",
-   "detail": "PA 6.1.3.7 selective budget printed RM17.25/ha (table 117.25). Weeding per ha: text RM171.55 vs table sub-total RM175.61 (table per-ha omits the -RM6,177.14 'others' credit). PA 6.4.2.2 bagworm RM24.97 vs RM27.81 called 10% above budget; it is 10% below. PA 6.5.3 culvert maintenance RM2,701 quoted as RM11.18/ha (table: 1.78 actual, 11.18 is budget)."
+   "title": "Small typos in PA 2/2026",
+   "detail": "Table 21 last year bunches printed '102,8337'. Table 10 delivered column 0 for all months though 616.4 mt applied. Page headers read 'South East Pahang 1-2026 (Visit for 1-2026)'. Cover spells the manager 'Bakar', text 'Bakal'. Table 2 'TOTAL Warvesters'."
   },
   {
    "sev": "warn",
@@ -8549,38 +10668,8 @@
   },
   {
    "sev": "warn",
-   "title": "Ganoderma % dead column and SPH",
-   "detail": "PA Table 13 '% dead palm' (2005 18, 2006 8, 2007 11, total 12) matches neither dead/planted (14.2, 7.2, 9.5, 10.1) nor dead/standing (16.6, 7.8, 10.5, 11.2). Estate SPH: PA 133 vs Agro 136."
-  },
-  {
-   "sev": "warn",
    "title": "Agro fertiliser appendix areas differ from blocking table",
    "detail": "Appendix 1(d) 2006 F 28.33, G 33.75, K 36.92, L 50.40 ha vs Agro Table 2 33.33, 28.75, 40.37, 46.95; compost quantities for F and G look swapped (282.79 vs total 333.30; 336.87 vs 287.50). Agro 6.1 says no manuring for blocks to be replanted in 2027, but PA says no replanting in the next two years. Compost notes still say 'scheduled May'24'. P2007 sub-block sections also disagree with Table 2: C 19.23+22.71=41.94 vs 36.67 ha, D 40.36 vs 45.63, G 31.00 vs 29.98, H 17.29 vs 27.17, I 39.04 vs 30.19 (field total still 424.81)."
-  },
-  {
-   "sev": "warn",
-   "title": "Compost totals and typo",
-   "detail": "PA item 8 prints '23,8277 tons'; Table 12 23,827.04 t on 1,399.51 ha (17.03 t/ha) for FY2025/26. Agro Table 5 (to Nov 2025): 20,089.86 t on 1,399.57 ha (14 t/ha); field 2007 302.25 ha (PA) and 2007G shows no tonnage."
-  },
-  {
-   "sev": "warn",
-   "title": "Contractor variance sign",
-   "detail": "PA Table 3: Purple Lavender 55 harvesters vs 69 required printed as variance +14 (should be -14)."
-  },
-  {
-   "sev": "warn",
-   "title": "PA vehicle table and file text layer",
-   "detail": "Table 22 BNV 3502 budget 1.00 hrs with budget RM/hr printed 51,211. PA PDF text layer carries hidden template text from another estate (Tagar Properties, Ladang Tagar 3, Dr Chua Chin Kok, 'Agronomy Report'), and cover spells the manager 'Bakar' vs 'Bakal'."
-  },
-  {
-   "sev": "warn",
-   "title": "Manuring text vs Table 10",
-   "detail": "PA 11.8 says March and April manuring were 50% and 52% complete; Table 10 shows April Mix B 157.85 of 254.52 mt = 62% (printed 62)."
-  },
-  {
-   "sev": "warn",
-   "title": "Harvester adequacy contradicts itself",
-   "detail": "PA 3.2 and 11.2 call 62 harvesters (1 per 25 ha) adequate; PA 7.1 calls the same ratio slightly inadequate vs optimum 1:22 (69 harvesters)."
   },
   {
    "sev": "warn",
@@ -8588,7 +10677,7 @@
    "detail": "Agro Table 9 total 850.23 ha vs text 4.5.1 850.35 ha; block 2005A listed as 32.54 ha vs 35.54 ha in Agro Table 2."
   }
  ],
- "kb": "SOUTH EAST PAHANG ESTATE, South East Pahang Oil Palm Berhad (United Malacca Berhad group, UMB). Fact pack from PA Report 1/2026 (Planting Advisor En Adnan Bin Mustafa, visit 25 June 2026, review period May 2025 to April 2026, 12 months, financial year FY2025/26; previous PA visit 9 December 2025) and Agronomy Report 1/2026 (Senior Agronomist Mr Lai Hong Heng, visit 7 May 2026, previous agronomy visit 31 December 2025; manuring programme FY2026/27). Plantation Controller (Peninsular Malaysia) Mr Low Fook Sin. Estate Senior Manager Ts. Mohamed Rezal Bin Bakal (PA cover spells Bakar), who also manages Bukit Senorang Estate. The estate financial year runs May to April. Single estate; not a combined report.\n\nAREA (PA Table 1, as of April 2026; Agro Tables 1-3): Estate title 1,618.73 ha. Planted 1,522.07 ha, all mature (93% of title): 2005 planting 483.03 ha (126 SPH), 2006 planting 614.23 ha (137 SPH), 2007 planting 424.81 ha (146 SPH). Roads 89.64 ha, buildings/river 7.02 ha (buildings, ex-nursery, orchards, football fields). No change since last visit and no replanting planned in the next two financial years (PA). Agro: 72% of palms aged 20-25, 28% prime. Sub-blocks (Agro Table 2): P2005 A-M (13), P2006 A-P (16), P2007 A-K (11). Palm census (Agro Table 3, last census July 2024): 2005 60,913 palms, 131 to 126 SPH; 2006 84,466 palms, 144 to 137 SPH; 2007 61,972 palms, 142 to 146 SPH; total 207,351 palms, 136 SPH (previous 142). Agro asks for a new palm census. Runt palms (P07K) not removed in FY2025/26; Agro advises 50 mL glyphosate trunk injection.\n\nLABOUR (PA Table 2, April 2026): 117 workers vs 129 required (-12), 15 more than last visit; 1 worker per 13 ha, judged adequate. FFB harvesters 62 vs 69; MTG drivers (FFB and compost) 6 vs 13; farm tractor drivers 3 vs 6; manuring 10 vs 5; sprayers 13 vs 4; mandores 7 vs 5; pest and disease team 2 vs 3; security 1 vs 3; pruners 13 vs 19; line sweeper/pump attendant 0 vs 2. Harvester ratio 1 to 25 ha; PA 3.2 calls it adequate (mechanised infield collection), but 7.1 calls it slightly inadequate against the optimum 1 to 22 ha (69 harvesters); the 13 pruners can harvest in peak months. Harvesting fully contracted to one contractor, Purple Lavender, covering 2005, 2006 and 2007 (Section 1), 1,391.30 ha, 55 harvesters vs 69 required. The contractor pays harvesters and MTG drivers and maintains the estate mini tractors; estate should watch harvester welfare and income. Manuring (10) and spraying (13) workers also work on Bukit Senorang Estate.\n\nSTAFF (PA Table 4): 9 staff incl. Senior Manager (joined estate July 2019), new Assistant Manager from March 2026, Chief Clerk, 2 clerks, Chief Foreman, Field Supervisor. Adequate except Field Supervisors: 1 in post, 3 recommended at 1 per 500 ha.\n\nGENERAL CHARGES (PA Table 5 and Appendix 1-2, FY2025/26): actual RM1,918,123.98 vs budget RM1,913,192; RM1,260.21/ha vs RM1,256.97/ha, judged satisfactory. Staff salary and related RM517,199.24 (RM339.80/ha vs 367.01); labour overhead RM782,372.91 (514.02 vs 487.36); office and related RM584,998.58 (384.34 vs 383.76); office and premise upkeep RM33,553.25 (22.04 vs 18.83). Overspends over 10%: staff welfare +RM8,162 (588% of budget); upkeep lines/water +RM27,425 (241% of budget; text says 41%); labour wages +RM8,804; labour EPF +RM18,010 (215% of budget; text says 15%; 2% foreign-worker EPF); labour recruitment +RM58,030 (39%, more recruits than budgeted; actual RM207,337.50); security +RM18,614 (40%, more security staff; actual RM65,614.16); water and electricity +RM9,530 (17%, repairs by the Bukit Senorang mill wireman).\n\nUPKEEP AND CULTIVATION (PA Table 6, FY2025/26, per planted ha 1,522.07): total RM4,841,525.61 vs RM4,466,212 budget; RM3,180.87/ha vs RM2,934.31 (8% over). Per ha actual vs budget: upkeep supervision 39.19 vs 62.36; weeding 175.61 vs 225.29 (selective 90.25 vs 117.25, circle 85.36 vs 108.04, others credit -RM6,177.14; text quotes total weeding RM171.55/ha, 24% under); manuring 1,523.15 vs 1,598.27 (labour 68.54, transport 69.78, material 1,384.84 vs 1,436.72); pest and disease 102.88 vs 162.89 (bagworm 24.97 vs 27.81, rat baiting 1.23 vs 74.69, others 76.68 vs 60.39); composting 649.90 vs 434.59 (49% over, higher rate recommended by the Agronomist); census and thinning 1.20 vs 2.33; drains 6.03 vs 29.57; roads and bridges 60.22 vs 199.65; soil and water conservation (palm base mounding) 450.36 vs nil budget (RM685,476.58 unbudgeted); boundaries 3.41 vs 28.72; pruning 170.49 vs 190.63; tools 2.49 vs nil.\n\nWEEDING (PA): Contracted out, 13 workers who also spray Bukit Senorang. Circle and path spraying (Table 7): programme 4,566.21 ha at 3 rounds; 2,853.50 ha done, 62%, 1.87 rounds; 2005 3.00 rounds (100%), 2006 1.50 rounds (921.35 ha, printed 33%), 2007 1.16 rounds (39%). Circles generally weed-free, helped by soil mounding; field 2007 had areas due for spraying. Selective (Table 9): 3,898.00 of 4,566.21 ha, 85%, 2.56 rounds; 2005 and 2007 3.00 rounds, 2006 1.93 rounds (64%), intentionally delayed by field condition; broadleaves regenerating in 2006. Output 5.0 ha per man-day at RM15/ha, RM75/day; could return to 7.0 ha/day. Agro Table 8 shows interrow 3 rounds and circle 2 rounds all 100% in every field. Agro: vegetation about 50% soft grasses and 50% Nephrolepis; Nephrolepis dominant in P05M, P07I, P07H, P07K, P07J, P07E, P07F, P07D (beneficial, suited to silty wet soils, do not over-spray); soft grasses sparse with weeds in P06F, P06I, P06E, P06P, P06O, P05K, P06N, P05E, P05D, P05B. Vacant points overgrown (P07E, P06F, P05D, P05J). For Stenochlaena/Dicranopteris: 150 mL Garlon + 25 g Ally per 10 L water by mist blower with one-sided nozzle cover, rotated with 200 mL Plantek (32.1% triclopyr-butotyl), 3 rounds a year.\n\nMANURING (PA Table 10, FY2025/26 to April 2026): programme 2,156.50 mt, delivered and applied 1,905.70 mt (88%): Mix B May 124.4, Jun 274.43, Jul 157.9, Aug 121.83, Sep 103.78, Oct 121.83, Feb 537.43 mt all 100%; kieserite Jul 161.49 mt 100%; RP Jan 72.38 of 144.75 (50%), RP Mar 72.38 of 154.14 (50%); Mix B Apr 157.85 of 254.52 (62%). Delay due to late delivery; PA says the programme was completed by the visit. Mechanical spreader where density over 100 palms/ha, semi-mechanised elsewhere, sub-surface in flood-affected areas. Productivity: semi-mechanised 30 bags/man-day (target 40), sub-surface 10 (target 20). Cost RM1,523.15/ha, 5% below budget. Agro Table 4 (at May 2026): programme 2,023.17 mt (Mix B 1,696.18, kieserite 13.55, RP 313.44), delivered 1,866.45, applied 1,702.75 mt (Mix B 1,546.77, kieserite 13.55, RP 142.43), printed 91%. Delayed in flood-prone P07A-G and P07K by flooding Nov 2025 to Feb 2026; completion expected end June 2026. EMDEK spreader on 1,390.55 ha (91.4%), sub-soil on 131.52 ha mainly P07.\n\nFERTILISER PROGRAMME FY2026/27 (Agro Appendix 1, kg per palm, stored in grams): P2005 Mix A 2.00-2.20 kg four times (8.00-8.40 kg/yr), E, F, G, H also RP 1.00 kg (9.00 kg); compost/EFB 10 t/ha. P2006 Mix A 2.00-2.20 kg four times plus RP 1.00 kg (H 1.50 kg), 9.00-9.50 kg/yr (A 8.40, no RP); compost 10 t/ha. P2007 Section 1: Mix B 2.00-2.20 kg twice and Mix A 2.00-2.20 kg twice, RP 1.00-1.50 kg in A, B, D, G, I, J (8.00-9.50 kg/yr), compost 10 t/ha. P2007 Section 2 flood-prone (A 20.13, B 15.78, C 22.71, D 7.38, E 7.06, F 17.24, G 22.55, H 2.94, I 5.37, J 2.37, K 8.00 ha): Mix B 8.00 kg sub-soil in 3-4 pockets of 1.50-2.00 kg, plus RP 1.00-1.50 kg in some; no compost. Mix B has 1% borate; Mix A none. Section splits in the appendix do not match Table 2 sub-block areas for C, D, G, H, I.\n\nFOLIAR ANALYSIS (Agro Appendix 2, per sub-block in the dashboard block notes, Budi-JS Laboratory, samples 21 June 2025, results 12 July 2025, 40 sub-blocks): leaf N 2.40-2.77%, simple averages P05 2.56, P06 2.52, P07 2.54; K 0.80-1.08% (P06 lowest, P06/P 0.82; P07/A 0.80); P 0.149-0.170%; Mg 0.29-0.39%; Ca 0.52-0.67%; B 14.55-24.18 ppm. CEO comment: leaf N and K not yet optimum.\n\nCOMPOSTING: PA Table 12 FY2025/26: programme 14,757.58 t (10.54 t/ha), actual 23,827.04 t on 1,399.51 ha, 17.03 t/ha, 161%; 2005 12,746.86 t (26.39 t/ha, 264%), 2006 8,245.76 t (13.42, 134%), 2007 2,834.42 t on 302.25 ha (9.38, 75%). Cost RM649.90/ha vs RM434.59. Agro Table 5 (to Nov 2025): 20,089.86 t on 1,399.57 ha, 14 t/ha. Agro: EFB at 20 t/ha replaces compost from May 2026; compost (no inoculant now) barely differs from EFB, so compare C/N to justify its cost. Compost uneven; do not place compost in waterlogged trenches (P05L).\n\nMOUNDING, FRONDS AND SOIL (both): PA Table 16 palm base soil mounding FY2025/26: 2005 52,035 palms (479.92 ha, 100%), 2006 12,508 palms (118.97 ha, PA says 90%), total 64,543 palms at RM7.20 = RM464,709; RM450/ha, unbudgeted; remaining 2007 next year. Agro Table 13: P05 52,014 (85%), P06 54,843 (65%), P07 none, total 106,857 palms (52.8%). Agro strongly objects to slant-cut trenches toward the harvesting path (P06F, P06P, P05B, P05L): severe root damage, 4-5 ft trenches in the fertiliser zone may lose over 30% of EMDEK-spread fertiliser; discontinue immediately and dig straight trenches parallel to the harvesting path. Fronds placed in trenches (P05B, P05L) do not give the intended runoff barrier and organic fertiliser zone. Subsoil has high silt (P05C, P06M), poor drainage and aeration; palms pale green to yellowish. No de-silting in FY2024/25 or FY2025/26; annual targeted de-silting advised. PA drains RM6.03/ha (20% of budget), Serting River low-lying area to be desilted after floods.\n\nPEST AND DISEASE: Rat (PA): no serious attack, no treatment, RM1.23/ha vs RM74.69; census every 3 months, bait above 10%. Agro Table 9 Q1 2026 rat damage census covered 850.35 ha (55.86%): P2005 sub-blocks 26-55% (Jan), P2006 32-61% (Feb, P06P 61%, P06C 51%), P2007 19-38% (Mar); baiting started April 2026; Agro says finish the census first, then bait systematically in one direction. Barn owl occupancy (May-Jun 2025) 41% (P2005 37% of 64 boxes, P2006 46% of 50, P2007 41% of 23; 137 boxes), boxes not cleaned in FY2025/26, planned May 2026. Zinc-plate trial on 293 palms in P06P. Bagworm controlled, RM24.97/ha. Ganoderma (PA Table 13, April 2026): 15,664 infected of 202,163 standing (7.75%); with 22,642 dead palms 17.04% of 224,805 planted; 2005 4,995 (8.20%; 21.27%), 2006 5,915 (7.01%; 13.70%), 2007 4,754 (8.36%; 17.08%); SPH 127/137/134, 133 overall. Agro sees mild to moderately severe Ganoderma (P07I, P06M, P06P, P06E) as the main vigour limiter.\n\nROADS (PA Table 14): no lateriting; road grading RM1,352.54 (RM0.89/ha vs 103.43); road maintenance by backhoe and crusher run RM82,850.92 (RM54.43/ha vs 67.03); culvert maintenance RM2,701.78 (RM1.78/ha vs 11.18; text says 11.18). Roads passable; motor grading should be prioritised.\n\nPRUNING: PA Table 15 shows 4 rounds 100% on all fields (programme 6,088.3 ha); text says 3.0 rounds. Quality satisfactory, no hanging dried fronds except Ganoderma palms; RM170.49/ha vs RM190.63, RM1.28 per palm at 133 SPH. Agro Table 7: both halves 100%, four rounds, minimal over or under-pruning.\n\nHARVESTING: FFB goes to Bukit Senorang Palm Oil Mill. PA Table 17 (Oct 2025): 2005 RM31/t, 3.09 t/man-day, RM89.94; 2006 RM32, 3.38 t, RM95.21; 2007 RM32, 3.06 t, RM91.36. Table 18: rounds to date 24.00 (2005), 23.70 (2006), 24.00 (2007) vs 24 budget; intervals 13-15, 14-16, 13-15 days. Agro Table 6 monthly intervals May 2025-Apr 2026: P05 8-26 days (20-26 Aug), P06 9-23 (18-23 Aug-Sep, 17-21 Nov-Dec), P07 8-26 (19-22 Sep, 20-26 Dec), longer in Aug-Sep due to peak crop and Nov-Dec due to rain and P07 flooding. Overripe bunches at visit 8-15% (P05B 15%, P07H 12%), still high though improved; leftover bunches P07J, P05D. Harvesting cost (Table 19): RM2,893,158.99 = RM84.45/t vs RM87.41: supervision 3.75, harvesting own FFB 36.63 (budget 51.30), contract harvesting and collection 13.02 (unbudgeted), loose fruit 2.01, infield loading 12.24 (16.88), internal transport 16.05 (13.00), tools 0.75.\n\nCROP (PA Table 20, FY2025/26): FFB 34,259.92 t vs budget 30,453 t (+13%), last year 33,942.99 t. Yield 22.51 t/ha vs 20.01 budget and 22.30 last year. CPO 6,653.58 t, OER 19.42% vs 19.50% (19.61% last year); CPO 4.37 t/ha vs 4.05. Kernel 1,146.92 t, KER 3.35% vs 5% budget (4.66% last year). Agro Table 11 FFB t/ha by FY 2020/21 to 2025/26: P2005 24.26, 16.70, 23.55, 14.50, 20.78, 19.34; P2006 25.90, 19.71, 25.62, 18.19, 23.40, 25.69; P2007 24.34, 20.10, 23.96, 15.82, 22.45, 22.06; estate 24.95, 18.90, 24.50, 16.36, 22.30, 22.51 (alternating pattern broken in FY2025/26). Agro Table 12 Jan-Apr: 2025 vs 2026 P2005 5.53 vs 3.59 (-35%), P2006 6.17 vs 5.11 (-17%), P2007 5.56 vs 4.96 (-11%), estate 5.88 vs 4.58 (-22%). No rainfall data in either report.\n\nPRODUCTION COST (PA Table 21, FY2025/26, ex-estate): RM9,652,808.58 = RM281.75/t vs RM296.90 budget (5% lower, due to crop 13% above budget). General charges 55.99 vs 62.82; upkeep and cultivation 141.32 vs 146.66; harvesting and collection 84.45 vs 87.41 RM/t. No depreciation, windfall tax or mill costs shown.\n\nVEHICLES (PA Table 22): 3 farm tractors 39-58% over budget per hour; 8 mini tractors (FFB and compost) RM25.38 to 52.40/hr, 5% to 138% over budget, due to low usage and repairs. PA: sell, transfer or write off surplus and broken vehicles since weeding, harvesting and collection are contracted.\n\nCONCLUSIONS: PA rates performance satisfactory and improving (weeding, pruning, productivity).\n\nBLOCK DATA: Block yields are field (year of planting) figures from Agro Table 11 for May 2025-Apr 2026 (FY2025/26); prevYtd is FY2024/25 (May 2024-Apr 2025). Neither report gives sub-block yields. The 40 sub-block rows carry ha, SPH, FY2026/27 fertiliser, leaf N/K, compost t/ha and Q1 2026 rat damage. Jan-Apr 2026 (4.58 t/ha) is calendar months inside FY2025/26, so it is not a separate current-FY figure.\n\nDATA CAVEATS: PA and Agro differ on fertiliser programme, weeding rounds, intervals, mounding counts and pruning rounds; see issues.",
+ "kb": "SOUTH EAST PAHANG ESTATE, South East Pahang Oil Palm Berhad (United Malacca Berhad group, UMB). Fact pack from PA Report 2/2026 (Planting Advisory Report, Planting Advisor En Adnan Bin Mustafa, visit 8 December 2026, review period May to September 2026, 5 months of financial year FY2026/27; previous PA visit 25 June 2026) and Agronomy Report 1/2026 (Senior Agronomist Mr Lai Hong Heng, visit 7 May 2026; manuring programme FY2026/27). FY2025/26 full-year figures come from PA Report 1/2026 (May 2025 to April 2026). Plantation Controller (Peninsular Malaysia) Mr Low Fook Sin. Estate Senior Manager Ts Mohamed Rezal Bin Bakal (PA cover spells Bakar), who also manages Bukit Senorang Estate. The estate financial year runs May to April. Single estate; not a combined report.\n\nAREA (PA 2/2026 Table 1, September 2026): title 1,618.73 ha; planted 1,522.07 ha, all mature: 2005 planting 483.03 ha, 2006 614.23 ha, 2007 424.81 ha. Roads 89.64 ha, building and settlement 1.1 ha, river/drainage 5.92 ha. No change since last visit; no replanting in the next 2 financial years. Agro 1/2026: 72% of palms aged 20-25, 28% prime; sub-blocks P2005 A-M, P2006 A-P, P2007 A-K; last palm census July 2024: 207,351 palms, 136 SPH (2005 126, 2006 137, 2007 146 SPH); Agro asks for a new census and removal of runt palms (P07K).\n\nLABOUR (PA 2/2026 Table 2, September 2026): 114 workers vs 129 required (-15), 1 worker per 13 ha. Cutters 35 vs 28, carriers 29 vs 14, LF loaders 0 vs 27, MTG loaders 6 vs 6, pruners 10 vs 19, mist blower sprayers 11 vs 4, manual manuring 8 vs 5, census workers 7 vs 2, mandores 5 vs 5, checkers 0 vs 3, watchmen 0 vs 3. Table total harvesters 64 vs 69; text says 70 harvesters including cutters, carriers and MTG infield collection drivers, 8 more than last visit, 1 per 22 ha, adequate because infield collection is mechanised; 10 pruners can harvest in high-crop months. Contractor Purple Lavender (fields 2005, 2006, 2007 Section 1, 1,391.30 ha): 52 workers vs 69 required (Table 3). The contractor pays harvesters and MTG drivers and maintains the estate mini tractors it uses; PA would prefer the contractor to own the machines. Manuring (8) and spraying (11) workers also work on Bukit Senorang Estate. Staff (Table 4): 10 staff incl. Senior Manager, Senior Assistant Manager, Assistant (from March 2026), Chief Clerk, Chief Foreman, Field Conductor; no change, adequate.\n\nGENERAL CHARGES (PA 2/2026 Tables 5-6, May-Sep 2026): RM1,036,382.60 vs RM1,007,856 budget to date (RM680.90/ha vs 662.16; annual budget RM2,016,477, RM1,324.82/ha), 3% over. Staff salary and related RM279,330.43 (183.52 vs 220.69/ha); labour overhead RM462,465.92 (303.84 vs 250.33/ha, 121%); office and premise upkeep RM275,237.30 (180.83 vs 181.73); misc RM19,348.95 (12.71 vs 9.41). Overspends: staff welfare 328% of budget (training and practical students), staff accommodation 127%, labour EPF RM27,752 vs 12,534 (221%; text says 21%; 2% EPF for foreign workers), labour recruitment RM132,389.21 vs 74,526 (178%, more recruits than budgeted), labour medical 115%, OSHA/DOSH 141%, insurance and road tax 205% (many vehicles), water/electricity RM44,298.49 vs 28,518 (155%, checks and repairs by the Bukit Senorang mill wireman), other building maintenance 143%. Depreciation RM102,070.87, amortisation RM519,268.80. PA: acceptable.\n\nUPKEEP AND CULTIVATION (PA 2/2026 Table 7, May-Sep 2026, RM per planted ha): total RM2,020,415.64 vs RM2,622,758 budget to date (RM1,090.50/ha vs 1,435.96; annual RM3,448.26/ha). Upkeep supervision 21.41 vs 16.28; weeding 70.22 vs 116.88 (40% below, work delayed); manuring 756.51 vs 879.53 (14% below, programme behind); composting 146.71 vs 261.39; pests and diseases 111.94 vs 68.22 (64% over, high since mounding is charged to soil conservation); census 1.72 vs 1.15; drains 3.10 vs 14.77 (no desilting); roads and bridges 7.81 vs 105.58 (backhoe maintenance and crusher run patching only); soil/water conservation (palm mounding) 90.43 vs 176.52; boundaries 11.45 vs 1.15 (bush clearing and deepening the boundary ditch beside the Felda settlement); pruning 105.98 vs 81.66 (30% over); tools 0.14.\n\nWEEDING (PA 2/2026): contracted out, 11 workers who also spray Bukit Senorang. Circle and path spraying (Table 8): programme 4,566.21 ha at 3 rounds; only 66.00 ha done by September 2026, 1.45% of the annual programme, 0.04 rounds, a very long delay: P2005 4.6% (0.33 rounds), P2006 none, P2007 none per the text. Circles still generally acceptable, mainly a few broadleaf shrubs such as Ageratum, helped by palm base mounds; field 2007 needs circle spraying. Battery knapsack sprayers, low-volume nozzle, pure glyphosate. Selective spraying (Table 9): 1,783.88 of 4,566.21 ha, 39%, 1.17 rounds: P2005 854.07 ha (58.9%), P2006 601.84 ha (32.7%), P2007 327.97 ha (25.7%) vs target 42-50% for 5 months; not satisfactory. Many patches of mature flowering broadleaf weeds plus Lalang, Stenochlaena, Lantana; flowering broadleaves need intervals of no more than 4 months. Mist blower with Garlon 250 on Clidemia hirta, Lantana, wild brinjal, bitter gourd; pure Ally on Hedyotis, Ageratum and broadleaves to favour soft grasses and Nephrolepis. Chemicals right but kill incomplete; sprayers found resting; check calibration and train workers. Agro 1/2026: vegetation about 50% soft grasses and 50% Nephrolepis (beneficial in P05M and P07 blocks, do not over-spray); weedy, sparse grass in P06F, P06I, P06E, P06P, P06O, P05K, P06N, P05E, P05D, P05B; for Stenochlaena/Dicranopteris 150 mL Garlon + 25 g Ally per 10 L by mist blower with one-sided nozzle cover, rotated with 200 mL Plantek, 3 rounds a year.\n\nMANURING (PA 2/2026 Table 10, FY2026/27): annual programme 1,787.73 mt; due by September 868.42 mt, applied 616.4 mt (71%). May Mix A 105.95 of 130.5 mt (81%); June Mix A 63.6 of 63.59 (100%); June Mix B 190 of 194.52 (98%); July Mix B 2.5 of 97.71 (3%); August Mix A 111.5 of 126.73 (88%); September Mix A 142.85 of 242.12 (59%); September Mix B 0 of 13.25. Still to come: Oct Mix A 130.5, Dec Mix A 11.56, Jan RP 141.96, Feb Mix A 292.04, Feb Mix B 87.89, Apr Mix A 255.37 mt. PA: palms not vigorous with small leaf areas; discuss revising the programme and the method with the Agronomist; stop using a heavy-duty tractor with a large trailer (path compaction, 2006D), use a Badang or 3-wheel EV. Cost RM756.51/ha, 14% below budget. FY2025/26 (PA 1/2026): 1,905.70 of 2,156.50 mt (88%) to April 2026. Agro 1/2026: EMDEK spreader on 1,390.55 ha, sub-soil pockets on 131.52 ha (mainly P07); flooding Nov 2025-Feb 2026 delayed P07A-G and P07K.\n\nFERTILISER PROGRAMME FY2026/27 (Agro 1/2026 Appendix 1, kg per palm, stored in grams): P2005 Mix A 2.00-2.20 kg four times (8.00-8.40 kg/yr), E, F, G, H also RP 1.00 kg; P2006 Mix A 2.00-2.20 kg four times plus RP 1.00 kg (H 1.50 kg); P2007 Section 1 Mix B twice and Mix A twice at 2.00-2.20 kg, RP 1.00-1.50 kg in A, B, D, G, I, J; P2007 Section 2 (flood-prone) Mix B 8.00 kg sub-soil in 3-4 pockets plus RP in some, no compost; compost/EFB 10 t/ha elsewhere. Mix B has 1% borate.\n\nFOLIAR ANALYSIS (Agro 1/2026 Appendix 2, samples 21 June 2025): leaf N 2.40-2.77%, K 0.80-1.08% (P06 lowest), P 0.149-0.170%, Mg 0.29-0.39%, Ca 0.52-0.67%, B 14.55-24.18 ppm; N and K not yet optimum. Per sub-block values are in the block detail.\n\nCOMPOSTING (PA 2/2026 Table 11, to September 2026): P2005 9,505.58 of 10,747.83 t (88.4%); P2006 8,340.60 of 13,618.12 t (61.2%). Cost RM146.71/ha, 56% of the RM261.39 budget; Agronomist to review cost-benefit. FY2025/26 (PA 1/2026): 23,827.04 t on 1,399.51 ha (161% of programme). Agro 1/2026: compare compost and EFB C/N to justify compost cost; apply evenly; no compost in waterlogged trenches.\n\nMOUNDING, SOIL AND DRAINS: PA 2/2026 Table 16, from the start to September 2026: P2005 52,035 palms (479.92 ha, RM374,652), P2006 76,687 palms (617.68 ha, RM552,146.40), P2007 7,371 palms (263.99 ha, RM53,071.20); total 136,093 palms on 1,361.59 ha at RM7.20 (text RM7.10), RM979,869.60. Recent P2007 work did not follow the SOP: holes too close to the palm base, wrong place and direction; the correct method (as done earlier in P2005, e.g. 2005C) was demonstrated. Agro 1/2026 also objected to slant-cut trenches toward the harvesting path (P06F, P06P, P05B, P05L) that cut roots and may lose over 30% of EMDEK-spread fertiliser. Silty subsoil (P05C, P06M) drains poorly. Drains generally acceptable except the low-lying Serting River area, to be desilted after the flood.\n\nROADS AND COMPACTION (PA 2/2026): main roads passable, collection roads grassy and practically non-functional; MTGs run on harvester paths in alternate interrows (50% of rows), which are heavily compacted. PA and Agronomist: this limits feeder roots and fertiliser and moisture uptake; reduce traffic and review the collection arrangement. Collection road in field 2006 to be laterited.\n\nPEST AND DISEASE: PA 2/2026: no rat baiting recorded (Table 12) though some rat damage on bunches was seen, not extensive; no bagworm treatment or outbreak (Table 14). Barn owls (Table 13, Sep 2026): 2005 35 of 48 boxes needed, 13 occupied (37.10%); 2006 39 of 61, 10 occupied (25.60%); 2007 33 of 42, 35 occupied reported (36.40%, more than boxes, records to be checked); occupancy low, likely damaged or uncleaned boxes; no case for more boxes. Agro 1/2026 rat census Q1 2026 on 850.35 ha: damage 19-61% (P06P 61%, P05B 55%), baiting from April 2026. Ganoderma (PA 1/2026 Table 13, April 2026): 15,664 infected of 202,163 standing palms (7.75%); with 22,642 dead palms 17.04%; 2005 8.20%, 2006 7.01%, 2007 8.36%. Agro sees Ganoderma as the main vigour limiter (P07I, P06M, P06P, P06E).\n\nPRUNING (PA 2/2026 Table 15): progressive pruning, programme 6,088.28 ha; rounds 1 and 2 done 100% on all fields (1,522.07 ha each); text says 4.0 rounds of payment for the year. Quality satisfactory, no hanging dried fronds except Ganoderma palms; frond stacking needs improving, fronds found in palm circles. Cost RM105.98/ha, 30% above RM81.66.\n\nHARVESTING (PA 2/2026): contract system unchanged; 5 groups of 12-16 harvesters: cutters cut fronds and ripe bunches, helpers line bunches along paths and collect loose fruit, MTGs load bins for Bukit Senorang Palm Oil Mill. Mechanisation (Table 17, Sep 2026): 5 mini tractors on 1,522 ha, 57 workers, 1 machine per 304 ha, 28.32 t/machine-day, 3.92 t/harvester-day (PA doubts accuracy). Table 18: rate RM31/t (2005), RM32 (2006, 2007); output 3.09, 3.38, 3.06 t/man-day; earnings RM89.94, 95.21, 91.36 (same as the Oct 2025 table). Table 19 (Sep 2026): rounds this month 3, 2.9, 3; to date 15.8, 15.6, 14; intervals 10-11, 10-12, 10-13 days. Quality satisfactory, isolated loose fruit. Costs (Table 20, RM/t to date vs budget): supervision 3.54 vs 3.00; harvesting own FFB 12.42 vs 19.35; contract harvesting and collection 53.22 vs 27.50; infield loading 1.39 vs 12.01; internal transport 16.13 vs 14.50; tools 0 vs 1.00; total 85.84 vs 77.18 (11% over, acceptable); external transport 0.02. Agro 1/2026 had seen overripe bunches 8-15% and intervals up to 26 days in Aug-Sep and Nov-Dec 2025.\n\nCROP (PA 2/2026 Table 21, May-September 2026): FFB 13,180.56 t vs 20,935 t budget to date (-37%); annual budget 36,259 t. Yield 8.65 t/ha vs 13.75 budget (5.10 t/ha short) and 14.02 same period last year (21,346.72 t). Palm oil 2,517.48 t vs 4,082.32 budget; OER 19.10% vs 19.50% (19.14% last year); CPO 1.44 t/ha vs 2.68. Bunches 667,343, average bunch weight 19.57 kg vs 20.76 kg same period last year (20.2 kg full year). Last year full 12 months (FY2025/26): 34,259.92 t, 22.51 t/ha, 6,646.42 t palm oil, OER 19.4%. PA: decline partly seasonal, but better weed control, timely manuring and less soil compaction would raise yield; no direct crop recovery loss seen; keep intervals under 15 days. Agro 1/2026 Table 11 FFB t/ha by FY 2020/21 to 2025/26: P2005 24.26, 16.70, 23.55, 14.50, 20.78, 19.34; P2006 25.90, 19.71, 25.62, 18.19, 23.40, 25.69; P2007 24.34, 20.10, 23.96, 15.82, 22.45, 22.06; estate 24.95, 18.90, 24.50, 16.36, 22.30, 22.51. FY2024/25 tonnage 33,942.99 t (PA 1/2026).\n\nPRODUCTION COST (PA 2/2026 Table 22, May-September 2026, ex-estate): RM351.74/t vs RM217.80 budget to date (61% over), annual budget RM256.00. General charges 90.58 vs 47.01; upkeep and cultivation 170.56 vs 123.38; harvesting and collection 90.60 vs 47.41 RM/t (Table 20 gives harvesting and collection 85.84 vs 77.18). Higher cost mainly from crop 37% below budget; upkeep under-spent due to delayed weeding, manuring, roads and drains. FY2025/26 (PA 1/2026): RM281.75/t vs RM296.90.\n\nVEHICLES (PA 2/2026 Table 23, to Sep 2026): 082 (2018) 878 hrs, RM14,893.96, RM16.96/hr vs 23.82; 074 (2016) 64 hrs, RM5,422.73, RM84.73/hr vs 44.28; 077 (2016) 1,101 hrs, RM26.34/hr vs 27.19; 083 (2018) 644 hrs, RM33,378.31, RM51.83/hr vs 27.28; 085 (2022) 1,449 hrs, RM62,227.46, RM42.95/hr vs 25.38. Running costs high and usage records low and need clarification. With harvesting, collection, FFB transport and weeding outsourced, cut the fleet: write off the severely damaged vehicle, sell under-used ones, preferably to the contractors.\n\nRAINFALL (PA 2/2026 Appendix 1, mm and wet days by FY): FY2026/27 May-Sep 787.5 mm, 46 days (May 111, Jun 148.5, Jul 93, Aug 170, Sep 265 mm); FY2025/26 1,594 mm, 119 days; FY2024/25 2,172.5 mm; FY2023/24 1,985 mm; FY2022/23 2,046 mm.\n\nCONCLUSIONS (PA 2/2026): yield very low vs budget and last year; upkeep delayed (weeding, manuring), weeding standard unsatisfactory, fertiliser uptake may be limited by compacted harvester paths and wrong mounding in P2007; pruning and harvesting satisfactory; harvesting cost acceptable; upkeep below budget due to delays.\n\nBLOCK DATA: Block yields are field (year of planting) figures from Agro 1/2026 Table 11 for FY2025/26 (May 2025-Apr 2026); no sub-block yields and no block yields for FY2026/27 in either report. PA 2/2026 data are by field (2005, 2006, 2007).",
  "ffbProd": {
   "years": [
    {
@@ -8606,12 +10695,123 @@
   ],
   "monthly": {},
   "combinedWith": null,
-  "notes": "Only the PA prints tonnage (Table 20, FY2025/26 and last year). The 'last year' column is actual, not budget (budget FY2025/26 is 30,453 t; last-year 22.30 t/ha matches Agro Table 11 FY2024/25). Agronomy Report 1/2026 gives t/ha only: Table 11 FY2020/21–FY2025/26 by block, and Table 12 calendar Jan–Apr 2025 vs 2026 (5.88 vs 4.58 t/ha, -22%), no tonnes. No monthly tonnage and no FY2026/27 to-date tonnage in either report."
+  "notes": "Full FYs from PA 1/2026 Table 20: FY2024/25 33,942.99 t and FY2025/26 34,259.92 t. PA 2/2026 Table 21 repeats FY2025/26 as 'last year actual 12 months' 34,259.92 t and gives last year actual same period (May–Sep 2025) 21,346.72 t (14.02 t/ha), both real actuals, not budget. FY2026/27 to date May–Sep 2026 (5 months) 13,180.56 t vs 20,935 t budget to date (-37%); annual budget 36,259 t. No monthly tonnage in either report; Agro 1/2026 gives t/ha only.",
+  "ytd": {
+   "year": 2027,
+   "label": "FY2026/27",
+   "from": 1,
+   "to": 5,
+   "t": 13180.56,
+   "src": "PA Report 2/2026 Table 21 and 8.1 (actual to date May–Sep 2026; budget to date 20,935 t; annual budget 36,259 t; 8.65 t/ha)"
+  }
  },
  "blockEstateWide": {
   "manuring": [
    {
-    "k": "Programme FY2025/26 (May 2025–Apr 2026) (PA)",
+    "k": "Manuring May–Sep 2026 (FY2026/27)",
+    "v": "Sub-total to Sep 2026: 616.4 of 868.42 t applied (71%); full-year programme 1,787.73 t (Oct Mix-A 130.5, Dec Mix-A 11.56, Jan RP 141.96, Feb Mix-A 292.04, Feb Mix-B 87.89, Apr Mix-A 255.37 t still to come). Delivered column shows 0 for every month (as printed). May Mix-A: 105.95 of 130.5 t (81%) | Jun Mix-A: 63.6 of 63.59 t (100%) | Jun Mix-B: 190 of 194.52 t (98%) | Jul Mix-B: 2.5 of 97.71 t (3%) | Aug Mix-A: 111.5 of 126.73 t (88%) | Sep Mix-A: 142.85 of 242.12 t (59%) | Sep Mix-B: 0 of 13.25 t (0%)",
+    "src": "PA 2/2026",
+    "tbl": {
+     "cols": [
+      "Month",
+      "Fertiliser",
+      "Applied (t)",
+      "%"
+     ],
+     "rows": [
+      [
+       "May",
+       "Mix-A",
+       "105.95 of 130.5",
+       "81%"
+      ],
+      [
+       "Jun",
+       "Mix-A",
+       "63.6 of 63.59",
+       "100%"
+      ],
+      [
+       "Jun",
+       "Mix-B",
+       "190 of 194.52",
+       "98%"
+      ],
+      [
+       "Jul",
+       "Mix-B",
+       "2.5 of 97.71",
+       "3%"
+      ],
+      [
+       "Aug",
+       "Mix-A",
+       "111.5 of 126.73",
+       "88%"
+      ],
+      [
+       "Sep",
+       "Mix-A",
+       "142.85 of 242.12",
+       "59%"
+      ],
+      [
+       "Sep",
+       "Mix-B",
+       "0 of 13.25",
+       "0%"
+      ],
+      [
+       "Sub-total",
+       "",
+       "616.4 of 868.42",
+       "71%"
+      ]
+     ]
+    },
+    "note": "Full-year programme 1,787.73 t; Delivered column 0 for all months (as printed)"
+   },
+   {
+    "k": "Manuring remarks (Dec 2026 visit)",
+    "v": "Behind schedule: only 71% done by Sep 2026; biggest shortfall Jul Mix-B (2.5 of 97.71 t). Most palms not vigorous, with small leaf areas. Estate to discuss revising the programme and the application method with the Agronomist. Heavy-duty tractor with large trailer used; PA suggests smaller machines (Badang or 3-wheel EV) to avoid soil compaction. 8 manuring workers, adequate",
+    "src": "PA 2/2026",
+    "pts": [
+     "Only 71% done by Sep 2026; Jul Mix-B 2.5 of 97.71 t",
+     "Palms not vigorous, small leaf areas",
+     "Discuss programme revision and method with the Agronomist",
+     "Heavy tractor + trailer: use Badang or 3-wheel EV instead"
+    ]
+   },
+   {
+    "k": "Manuring cost May–Sep 2026",
+    "v": "RM756.51/ha, 14% below the RM879.53/ha budget to date, mainly because the programme is behind schedule",
+    "src": "PA 2/2026",
+    "stats": [
+     {
+      "l": "Manuring cost",
+      "v": "RM756.51/ha",
+      "d": "budget RM879.53/ha (14% below)"
+     }
+    ]
+   },
+   {
+    "k": "Composting May–Sep 2026",
+    "v": "P2005 9,505.58 of 10,747.83 t (88.4%); P2006 8,340.60 of 13,618.12 t (61.2%). Cost RM146.71/ha, 56% of the RM261.39/ha budget, in line with progress; Agronomist to review cost-benefit and application method",
+    "src": "PA 2/2026",
+    "stats": [
+     {
+      "l": "Compost cost",
+      "v": "RM146.71/ha",
+      "d": "56% of RM261.39/ha budget"
+     }
+    ],
+    "pts": [
+     "P2005 88.4%, P2006 61.2% of programme",
+     "Agronomist to review cost-benefit and application method"
+    ]
+   },
+   {
+    "k": "Programme FY2025/26 (PA)",
     "v": "2,156.50 t programmed; 1,905.70 t delivered and applied by Apr 2026 (88%), slightly delayed mainly by late delivery; the programme was completed by the Jun 2026 visit",
     "src": "PA 1/2026",
     "stats": [
@@ -8710,7 +10910,7 @@
     "src": "PA 1/2026"
    },
    {
-    "k": "Programme FY2025/26 (May 2025–Apr 2026) (Agro, May 2026)",
+    "k": "Programme FY2025/26 (Agro, May 2026)",
     "v": "Mix B 1,546.77 of 1,696.18 t applied (91%); kieserite 13.55 of 13.55 t (100%); RP 142.43 of 313.44 t (table prints 91%; 156.72 t delivered); total 1,702.75 of 2,023.17 t (91%). Mix B and RP still to catch up at the May 2026 visit",
     "src": "Agro 1/2026",
     "tbl": {
@@ -8783,7 +10983,7 @@
     ]
    },
    {
-    "k": "Manuring cost FY2025/26 (May 2025–Apr 2026)",
+    "k": "Manuring cost FY2025/26",
     "v": "RM1,523.15/ha, 5% below the RM1,598.27/ha budget, mainly because the programme ran behind",
     "src": "PA 1/2026",
     "stats": [
@@ -8796,7 +10996,7 @@
     "note": "May 2025–Apr 2026; mainly because the programme ran behind"
    },
    {
-    "k": "Compost FY2025/26 (May 2025–Apr 2026)",
+    "k": "Compost FY2025/26",
     "v": "23,827.04 t on 1,399.51 ha (17.03 t/ha) vs 14,757.58 t programme (10.54 t/ha): 161%; 140 kg between 2 palms on the frond row, 2 rounds a year. Cost RM649.90/ha vs RM434.59/ha. Agro Table 5 (to Nov 2025): 20,089.86 t on 1,399.57 ha, 14 t/ha",
     "src": "PA 1/2026 · Agro 1/2026",
     "stats": [
@@ -8838,7 +11038,7 @@
     "src": "Agro 1/2026",
     "pts": [
      "Fronds not stacked as recommended",
-     "Slant-cut trenches with fronds inside do not create the intended organic-matter fertiliser zone",
+     "Slant-cut trenches with fronds don't create the intended organic-matter zone",
      "Stop slant-cut trenching",
      "For future mounding dig straight trenches in the interrow parallel to the harvesting path"
     ]
@@ -8853,11 +11053,73 @@
      "Mix B: 45% SOA, 40% MOP, 14% kieserite, 1% borate",
      "Appendix still carries old notes 'EFB compost scheduled May'24–Nov'24'"
     ]
+   },
+   {
+    "k": "FY2025/26 programme changes (Jul 2025)",
+    "v": "FY2025/26 programme in Agro 1/2025 Appendix 1a–i. One delayed FY2024/25 NK round carried forward: one round of Mix B in FY2025/26 replaced by one round of NK from remaining stock; delayed Hi-Kay for 70 ha replaced 1:1 by Mix B; RP only broadcast on the soil surface",
+    "src": "Agro 1/2025",
+    "pts": [
+     "One Mix B round replaced by carried-forward NK",
+     "Hi-Kay for 70 ha replaced 1:1 by Mix B",
+     "RP broadcast on soil surface only"
+    ]
    }
   ],
   "spraying": [
    {
-    "k": "Circle and path spraying FY2025/26 (May 2025–Apr 2026)",
+    "k": "Circle & path spraying May–Sep 2026",
+    "v": "66.00 of 4,566.21 ha programme (3.0 rounds a year), 1.45%, 0.04 rounds: very long delay. Circles still generally acceptable, mainly a few broadleaf shrubs such as Ageratum; palm base mounds help keep circles weed-free; some areas need circle spraying (field 2007). Battery knapsack sprayers, low-volume nozzle, pure glyphosate",
+    "src": "PA 2/2026",
+    "stats": [
+     {
+      "l": "Done",
+      "v": "1.45%",
+      "d": "66.00 of 4,566.21 ha · 0.04 rounds"
+     }
+    ],
+    "pts": [
+     "Very long delay, but circles generally acceptable (Ageratum)",
+     "Mounds help keep circles weed-free; field 2007 needs spraying",
+     "Battery knapsack, low-volume nozzle, pure glyphosate"
+    ]
+   },
+   {
+    "k": "Selective spraying May–Sep 2026",
+    "v": "1,783.88 of 4,566.21 ha (39%; table 39.07), 1.17 rounds; target over 5 months 42% to 50%; progress not satisfactory. Flowering broadleaf weeds need intervals of not more than 4 months; many patches of mature flowering broadleaf weeds, and Lalang, Stenochlaena, Lantana. Garlon 250 by motorised mist blower on Clidemia hirta, lantana, wild brinjal, bitter gourd; pure Ally in hedyotis, ageratum, broadleaf areas and Nephrolepis. Kill far from complete, many patches untouched; check sprayer calibration and train sprayers",
+    "src": "PA 2/2026",
+    "stats": [
+     {
+      "l": "Done",
+      "v": "39%",
+      "d": "1,783.88 of 4,566.21 ha · 1.17 rounds"
+     },
+     {
+      "l": "Target",
+      "v": "42–50%",
+      "d": "5 months"
+     }
+    ],
+    "pts": [
+     "Many flowering broadleaf patches; Lalang, Stenochlaena, Lantana",
+     "Garlon 250 on woody weeds; Ally on broadleaf/Nephrolepis",
+     "Kill far from complete; many patches untouched",
+     "Check sprayer calibration; train sprayers"
+    ]
+   },
+   {
+    "k": "Weeding cost May–Sep 2026",
+    "v": "RM70.22/ha, 40% below the RM116.88/ha budget, consistent with the delayed work; 11 contract workers (also spray at Bukit Senorang)",
+    "src": "PA 2/2026",
+    "stats": [
+     {
+      "l": "Weeding cost",
+      "v": "RM70.22/ha",
+      "d": "budget RM116.88/ha (40% below)"
+     }
+    ]
+   },
+   {
+    "k": "Circle and path spraying FY2025/26",
     "v": "2,853.50 of 4,566.21 ha (1.87 of 3.0 rounds, 62%), delayed; circles generally weed-free and acceptable, helped by mounding. Battery knapsack, low-volume nozzle, pure glyphosate; 5.0 ha/day at RM15/ha = RM75/day. Cost RM85.36/ha vs RM108.04/ha",
     "src": "PA 1/2026",
     "stats": [
@@ -8884,7 +11146,7 @@
     "note": "May 2025–Apr 2026"
    },
    {
-    "k": "Selective spraying FY2025/26 (May 2025–Apr 2026)",
+    "k": "Selective spraying FY2025/26",
     "v": "3,898.00 of 4,566.21 ha (2.56 rounds, 85%); delay in field 2006. Mist blower with Garlon 250 for woody weeds (Clidemia, lantana, wild brinjal, bitter gourd), rotated with pure Ally for Hedyotis and Ageratum. Cost RM90.25/ha (budget RM117.25)",
     "src": "PA 1/2026",
     "stats": [
@@ -8901,13 +11163,13 @@
     ],
     "pts": [
      "Delay in field 2006",
-     "Mist blower with Garlon 250 for woody weeds (Clidemia, lantana, wild brinjal, bitter gourd)",
+     "Garlon 250 by mist blower on woody weeds (Clidemia, lantana, wild brinjal, bitter gourd)",
      "Rotated with pure Ally for Hedyotis and Ageratum"
     ],
     "note": "May 2025–Apr 2026"
    },
    {
-    "k": "Weeding cost FY2025/26 (May 2025–Apr 2026)",
+    "k": "Weeding cost FY2025/26",
     "v": "RM171.55/ha (Table 6 RM175.61) vs RM225.29/ha, 24% below because some rounds were delayed or skipped. Weeding contracted out to 13 workers who also spray Bukit Senorang",
     "src": "PA 1/2026",
     "stats": [
@@ -8930,13 +11192,69 @@
     "src": "Agro 1/2026",
     "pts": [
      "Improved: soft grasses and Nephrolepis about 50% each",
-     "Undesirable: wild bitter gourd, Clidemia hirta, Asystasia, Tetracera indica, Stenochlaena palustris, Dicranopteris linearis",
+     "Undesirable: bitter gourd, Clidemia, Asystasia, Tetracera, Stenochlaena, Dicranopteris",
      "Most vacant points overgrown",
      "Fewer incomplete kills than in Dec 2025"
     ]
    }
   ],
   "pests": [
+   {
+    "k": "Rats May–Sep 2026",
+    "v": "No rat baiting recorded to Sep 2026 (Table 12 blank); some rat damage on fruit bunches seen at the Dec 2026 visit, not very extensive",
+    "src": "PA 2/2026"
+   },
+   {
+    "k": "Barn owls Sep 2026",
+    "v": "Occupancy generally low (25.60%–37.10% by field); P2007 occupied units (35) exceed boxes (33), not verified. Keep accurate occupancy and box-cleaning records; no justification to add boxes",
+    "src": "PA 2/2026",
+    "tbl": {
+     "cols": [
+      "Field",
+      "Boxes (req.)",
+      "Occupied",
+      "%"
+     ],
+     "rows": [
+      [
+       "2005",
+       "35 (48)",
+       "13",
+       "37.10%"
+      ],
+      [
+       "2006",
+       "39 (61)",
+       "10",
+       "25.60%"
+      ],
+      [
+       "2007",
+       "33 (42)",
+       "35",
+       "36.40%"
+      ]
+     ]
+    },
+    "note": "Sep 2026; 2007 occupied exceeds boxes (not verified)"
+   },
+   {
+    "k": "Bagworm May–Sep 2026",
+    "v": "No treatment recorded (Table 14 blank); no significant signs of bagworm at the Dec 2026 visit",
+    "src": "PA 2/2026"
+   },
+   {
+    "k": "Pest & disease cost May–Sep 2026",
+    "v": "RM111.94/ha, 64% over the RM68.22/ha budget; on the high side as Ganoderma mounding is charged to soil conservation",
+    "src": "PA 2/2026",
+    "stats": [
+     {
+      "l": "P&D cost",
+      "v": "RM111.94/ha",
+      "d": "budget RM68.22/ha (64% over)"
+     }
+    ]
+   },
    {
     "k": "Ganoderma census Apr 2026",
     "v": "15,664 infected palms (7.75% of 202,163 standing) plus 22,642 dead; 17.04% if dead palms counted as Ganoderma; considered high. Mounding recommended for the remaining palms",
@@ -8979,7 +11297,7 @@
     ]
    },
    {
-    "k": "Rat control FY2025/26 (May 2025–Apr 2026) (PA)",
+    "k": "Rat control FY2025/26 (PA)",
     "v": "No serious rat attack and no treatment; no serious fresh damage seen in Jun 2026. Census every 3 months, bait above 10%. Cost RM1.23/ha vs RM74.69/ha",
     "src": "PA 1/2026",
     "stats": [
@@ -9013,7 +11331,7 @@
     "note": "Census May–Jun 2025; no cleaning in FY2025/26, planned May 2026"
    },
    {
-    "k": "Bagworm FY2025/26 (May 2025–Apr 2026)",
+    "k": "Bagworm FY2025/26",
     "v": "No new outbreak; old damage only. Cost RM24.97/ha vs RM27.81/ha (treatment in the early months). Stay vigilant; neighbouring estates had severe attacks",
     "src": "PA 1/2026 · Agro 1/2026",
     "stats": [
@@ -9032,7 +11350,45 @@
   ],
   "harvesting": [
    {
-    "k": "Harvesting FY2025/26 (May 2025–Apr 2026)",
+    "k": "Harvesting Sep 2026",
+    "v": "70 harvesters (cutter, carrier, MTG driver), 8 more than last visit, 1 per 22 ha; 5 groups of 12–16. Contractor Purple Lavender on 1,391.30 ha: 69 workers required, 52 actual. 5 mini tractors on 1,522 ha (304 ha each), 57 workers; 28.32 t/day per machine, 3.92 t/day per harvester (may not be accurate as helpers/drivers not counted). Interval about 10–13 days; quality satisfactory, isolated loose fruits; harvesters' paths (50% of interrows) heavily compacted",
+    "src": "PA 2/2026",
+    "stats": [
+     {
+      "l": "Harvesters",
+      "v": "70",
+      "d": "1 per 22 ha"
+     },
+     {
+      "l": "Mini tractor",
+      "v": "28.32 t/day",
+      "d": "5 machines, 304 ha each"
+     },
+     {
+      "l": "Contractor workers",
+      "v": "52",
+      "d": "69 required"
+     }
+    ],
+    "pts": [
+     "Quality satisfactory, isolated loose fruits",
+     "Harvester paths (50% of interrows) heavily compacted by MTG"
+    ]
+   },
+   {
+    "k": "Harvesting cost May–Sep 2026",
+    "v": "RM85.84/t FFB vs RM77.18/t budget (11% higher), acceptable; contract harvesting & collection RM53.22/t vs RM27.50/t",
+    "src": "PA 2/2026",
+    "stats": [
+     {
+      "l": "Harvest & collection",
+      "v": "RM85.84/t",
+      "d": "budget RM77.18/t"
+     }
+    ]
+   },
+   {
+    "k": "Harvesting FY2025/26",
     "v": "Contracted out (Purple Lavender, 55 harvesters on 1,391.30 ha); 62 harvesters, 1 per 25 ha (optimum 1:22, 69 harvesters); 13 pruners can help at peak. Interval 13–16 days; rounds 23.70–24.00 vs budget 24. Keep the interval under 15 days",
     "src": "PA 1/2026",
     "stats": [
@@ -9059,7 +11415,7 @@
     "note": "May 2025–Apr 2026"
    },
    {
-    "k": "Harvesting cost FY2025/26 (May 2025–Apr 2026)",
+    "k": "Harvesting cost FY2025/26",
     "v": "RM84.45/t FFB vs RM87.41/t budget; contract system the main contributor",
     "src": "PA 1/2026",
     "stats": [
@@ -9084,7 +11440,38 @@
   ],
   "yield": [
    {
-    "k": "Estate FFB FY2025/26 (May 2025–Apr 2026)",
+    "k": "Estate FFB May–Sep 2026",
+    "v": "13,180.56 t vs 20,935 t budget to date (37% below) and 21,346.72 t same period last year; 8.65 t/ha vs 13.75 budget and 14.02 last year; annual budget 36,259 t (23.82 t/ha). OER 19.10%; ABW 19.57 kg vs 20.76 kg; 667,343 bunches (last-year bunches printed \"102,8337\")",
+    "src": "PA 2/2026",
+    "stats": [
+     {
+      "l": "FFB",
+      "v": "13,180.56 t",
+      "d": "budget 20,935 t (37% below)"
+     },
+     {
+      "l": "Yield",
+      "v": "8.65 t/ha",
+      "d": "budget 13.75 · 14.02 last year"
+     },
+     {
+      "l": "ABW",
+      "v": "19.57 kg",
+      "d": "20.76 kg last year"
+     },
+     {
+      "l": "OER",
+      "v": "19.10%",
+      "d": "budget 19.50%"
+     }
+    ],
+    "pts": [
+     "PA: weed control, fertiliser timing and soil compaction limit yield",
+     "No direct crop recovery loss noticed"
+    ]
+   },
+   {
+    "k": "Estate FFB FY2025/26",
     "v": "34,259.92 t, 22.51 t/ha vs budget 30,453 t / 20.01 t/ha (+13%); FY2024/25 33,942.99 t, 22.30 t/ha. OER 19.42%, KER 3.35%",
     "src": "PA 1/2026",
     "stats": [
@@ -9124,6 +11511,71 @@
   ],
   "field": [
    {
+    "k": "Palm mounding to Sep 2026",
+    "v": "136,093 palms on 1,361.59 ha, RM979,869.60 at RM7.20/palm (text 6.8.2 says RM7.10); recent P2007 work not to SOP. Soil & water conservation cost RM90.43/ha, 51% of RM176.52/ha budget",
+    "src": "PA 2/2026",
+    "tbl": {
+     "cols": [
+      "Field",
+      "Palms",
+      "Ha",
+      "Cost (RM)"
+     ],
+     "rows": [
+      [
+       "P2005",
+       "52,035",
+       "479.92",
+       "374,652.00"
+      ],
+      [
+       "P2006",
+       "76,687",
+       "617.68",
+       "552,146.40"
+      ],
+      [
+       "P2007",
+       "7,371",
+       "263.99",
+       "53,071.20"
+      ],
+      [
+       "Total",
+       "136,093",
+       "1,361.59",
+       "979,869.60"
+      ]
+     ]
+    },
+    "note": "From start to Sep 2026; Table 16 rate RM7.20, text RM7.10"
+   },
+   {
+    "k": "Roads & compaction (Dec 2026 visit)",
+    "v": "Main roads passable; collection roads grassy and practically non-functional. MTG runs on harvesters' paths on alternate interrows (50% of rows), now heavily compacted, limiting feeder roots and fertiliser and moisture uptake. Roads cost RM7.81/ha (backhoe maintenance, crusher-run patching)",
+    "src": "PA 2/2026",
+    "pts": [
+     "Collection roads grassy, non-functional",
+     "Harvester paths (50% of interrows) heavily compacted",
+     "Roads cost only RM7.81/ha in 5 months"
+    ]
+   },
+   {
+    "k": "Drains May–Sep 2026",
+    "v": "Acceptable except the low-lying Serting River area, to be desilted after the flood; cost RM3.10/ha (20% of RM14.77/ha) as no desilting was done",
+    "src": "PA 2/2026"
+   },
+   {
+    "k": "Boundary May–Sep 2026",
+    "v": "RM11.44/ha (Table 7: RM11.45/ha): bushes cleared and boundary ditch beside the Felda settlement deepened",
+    "src": "PA 2/2026"
+   },
+   {
+    "k": "Area Sep 2026",
+    "v": "1,522.07 ha planted, all mature (94.0% of 1,618.73 ha granted); no change since the last visit; no replanting in the next 2 financial years",
+    "src": "PA 2/2026"
+   },
+   {
     "k": "Palm census Jul 2024",
     "v": "207,351 palms, 136 SPH (previous 142); new census requested. 72% of palms aged 20–25",
     "src": "Agro 1/2026",
@@ -9141,7 +11593,7 @@
     "note": "New census requested; 72% of palms aged 20–25"
    },
    {
-    "k": "De-silting FY2025/26 (May 2025–Apr 2026)",
+    "k": "De-silting FY2025/26",
     "v": "None in FY2024/25 or FY2025/26; annual de-silting advised for low-lying flood-prone and silty areas, especially along the Serting River",
     "src": "PA 1/2026 · Agro 1/2026",
     "pts": [
@@ -9151,7 +11603,7 @@
     ]
    },
    {
-    "k": "Mounding FY2025/26 (May 2025–Apr 2026)",
+    "k": "Mounding FY2025/26",
     "v": "64,543 palms on 598.89 ha at RM7.20 = RM464,709 (RM450/ha, unbudgeted). Agro: 106,857 palms mounded (52.8%), mostly with improper slant-cut trenches despite briefings",
     "src": "PA 1/2026 · Agro 1/2026",
     "stats": [
@@ -9167,7 +11619,7 @@
      }
     ],
     "pts": [
-     "Agro: 106,857 palms mounded (52.8%), mostly with improper slant-cut trenches despite briefings"
+     "Agro: 106,857 palms mounded (52.8%), mostly improper slant-cut trenches"
     ],
     "note": "May 2025–Apr 2026"
    },
@@ -9182,7 +11634,7 @@
     ]
    },
    {
-    "k": "Roads FY2025/26 (May 2025–Apr 2026)",
+    "k": "Roads FY2025/26",
     "v": "No lateriting; backhoe maintenance RM82,850 (RM54.43/ha); grading RM1,352; culverts RM2,701. Prioritise motor-grader grading",
     "src": "PA 1/2026",
     "stats": [
@@ -9206,81 +11658,110 @@
     ],
     "note": "May 2025–Apr 2026"
    }
+  ],
+  "pruning": [
+   {
+    "k": "Pruning May–Sep 2026",
+    "v": "Rounds 1 and 2 100% on all 1,522.07 ha (programme 6,088.28 ha, 4.0 rounds paid a year); quality satisfactory, no hanging dried fronds except on Ganoderma palms; improve frond stacking, fronds found in palm circles. Cost RM105.98/ha, 30% above RM81.66/ha budget; 10 pruners (19 required)",
+    "src": "PA 2/2026",
+    "stats": [
+     {
+      "l": "Rounds 1–2",
+      "v": "100%",
+      "d": "1,522.07 ha"
+     },
+     {
+      "l": "Cost",
+      "v": "RM105.98/ha",
+      "d": "budget RM81.66/ha"
+     }
+    ],
+    "pts": [
+     "Improve frond stacking; fronds found in palm circles"
+    ]
+   }
   ]
  },
- "blockGaps": "No FY2025/26 per-palm programme: the previous Agronomy report (1/2026, visit for 2/2025, Dec 2025) already gives the FY2026/27 programme, identical to the May 2026 report, so fertPrev is omitted everywhere. No sub-block manuring progress (only estate tonnage by month) and no FY2026/27 progress yet. Spraying, pruning, Ganoderma, harvesting rounds and FY yields only by field (2005/2006/2007), not by sub-block. Sub-block yields only for May–Nov 2025 (previous Agro). Rat census Q1 2026 missing for 16 sub-blocks (P05D, E, H, J, K; P06D, E, F, L, M; P07F–K). Leaf samples are Jun 2025. PA and Agro differ on 2006 mounding (12,508 vs 54,843 palms), circle spraying (PA 1.50–1.16 rounds vs Agro 2 rounds at 100%), Apr 2026 Mix B (62% vs 52%) and kieserite programme (161.49 t vs 13.55 t); both kept as printed.",
- "blockMap": "Dashboard has both field-level ids (P2005, P2006, P2007) and sub-block ids (P05A–P05M, P06A–P06P, P07A–P07K). Report field rows (PA tables by field 2005/2006/2007, Agro P2005/P05 etc.) go to P2005/P2006/P2007; report sub-blocks (2005A, P05A, 'P05/A', BLOCK A under 2005) go to P05A etc. 2007 sub-blocks are split in the programme into Sect.1 (normal) and Sect.2 (flood-prone, sub-soil); compost and Q1 rat census list 2007 sub-blocks as section 1 ('2007A (1)'). fertNow is only on sub-blocks (the programme is by sub-block). Field-level PA facts are not copied into sub-blocks.",
+ "blockGaps": "PA 2/2026 (May–Sep 2026) reports by field only (2005/2006/2007): no sub-block manuring, spraying, harvesting, pruning or yield. No FY2026/27 sub-block progress, no new Ganoderma census (latest Apr 2026, PA 1/2026), no new leaf analysis (Jun 2025), no new rat census (Q1 2026; none for P05D,E,H,J,K; P06D,E,F,L,M; P07F–K). PA 2/2026 manuring is estate-level only (no field split); composting only P2005/P2006. No FY2027/28 programme yet (fertNext omitted). fertPrev = FY2025/26 from Agro 1/2025 (17 Jul 2025) Appendix 1a–i; 2007 section areas not printed for FY2025/26 and no per-palm totals printed, so none given. Sub-block yields only May–Nov 2025 (Agro, Dec 2025 visit); no sub-block yhist.",
+ "blockMap": "Dashboard has both field-level ids (P2005, P2006, P2007) and sub-block ids (P05A–P05M, P06A–P06P, P07A–P07K). Report field rows (PA tables by field 2005/2006/2007, Agro P2005/P05 etc.) go to P2005/P2006/P2007; report sub-blocks (2005A, P05A, 'P05/A', BLOCK A under 2005) go to P05A etc. 2007 sub-blocks are split in the programme into Sect.1 (normal) and Sect.2 (flood-prone, sub-soil); compost and Q1 rat census list 2007 sub-blocks as section 1 ('2007A (1)'). fertNow is only on sub-blocks (the programme is by sub-block). Field-level PA facts are not copied into sub-blocks. PA 2/2026 field rows (P2005/P2006/P2007, '2005'…) go to P2005/P2006/P2007; photo captions naming sub-blocks (2006P, 2006B, 2006D, 2006H, 2007A, 2007C, 2005C) go to those sub-blocks. fertNow = FY2026/27 (year 2027) from Agro 1/2026 Appendix 1(a)–(i); fertPrev = FY2025/26 (year 2026) from Agro 1/2025 Appendix 1a–i. Earlier PA 1/2026 progress bars (FY2025/26) kept as text rows.",
  "top": {
   "limits": [
    {
+    "t": "Compacted harvester paths",
+    "s": "Soil compaction",
+    "d": "MTGs run on harvester paths in alternate interrows (50% of rows), now heavily compacted, limiting feeder roots and fertiliser and moisture uptake (Dec 2026 visit); heavy tractor manuring in 2006D.",
+    "src": "PA 2/2026 s.6.2, 6.6"
+   },
+   {
+    "t": "Manuring behind programme",
+    "s": "Late manuring",
+    "d": "616.4 of 868.42 mt due by Sep 2026 applied (71%), FY2026/27; July Mix B 2.5 of 97.71 mt (3%). Palms not vigorous, with small leaf areas.",
+    "src": "PA 2/2026 Table 10",
+    "rep": true
+   },
+   {
     "t": "Ganoderma spreading",
     "s": "Ganoderma",
-    "d": "15,664 infected palms (7.75% of standing) at Apr 2026; 17.04% counting 22,642 dead palms. Agro calls it the main vigour limiter (P07I, P06M, P06P, P06E).",
+    "d": "15,664 infected palms (7.75% of standing) at Apr 2026; 17.04% counting 22,642 dead palms. Agro names it a main vigour limiter, with silty sub-soil (P07I, P06M, P06P, P06E).",
     "src": "PA 1/2026 Table 13 · Agro 1/2026"
    },
    {
-    "t": "Heavy rat damage, census unfinished",
+    "t": "Weeds competing in interrows",
+    "s": "Weed competition",
+    "d": "Selective spraying 1,783.88 of 4,566.21 ha (39%) and circle 66.00 ha (1.45%), May–Sep 2026; flowering broadleaves, Lalang, Stenochlaena, Lantana.",
+    "src": "PA 2/2026 Tables 8, 9",
+    "rep": true
+   },
+   {
+    "t": "Rat damage",
     "s": "Rat damage",
-    "d": "Q1 2026 census: 19–61% damage (P06P 61%, P05B 55%) on only 850.35 of 1,522.07 ha; baiting began Apr 2026. Barn owl occupancy 41%.",
-    "src": "Agro 1/2026 Table 9",
-    "rep": true
-   },
-   {
-    "t": "Long intervals, overripe bunches",
-    "s": "Overripe bunches",
-    "d": "Intervals up to 26 days in Aug–Sep 2025 (peak crop) and Nov–Dec 2025 (rain, P07 floods); overripe bunches 8–15% at the May 2026 visit, leftover bunches in P07J, P05D.",
-    "src": "Agro 1/2026 Table 6",
-    "rep": true
-   },
-   {
-    "t": "Flooding and silty subsoil",
-    "s": "Flooding, silt",
-    "d": "Floods Nov 2025–Feb 2026 delayed manuring in P07A–G and P07K; silty subsoil (P05C, P06M) drains poorly, palms yellowish. No de-silting in FY2024/25 or FY2025/26.",
-    "src": "Agro 1/2026 · PA 1/2026",
-    "rep": true
-   },
-   {
-    "t": "Slant-cut mounding trenches",
-    "s": "Slant-cut trenches",
-    "d": "Slant-cut trenches toward the harvesting path in P06F, P06P, P05B, P05L cause severe root damage and may lose over 30% of EMDEK-spread fertiliser.",
-    "src": "Agro 1/2026",
+    "d": "Q1 2026 census 19–61% damage (P06P 61%, P05B 55%) on 850.35 ha; no baiting recorded May–Sep 2026 though rat-damaged bunches were seen.",
+    "src": "Agro 1/2026 Table 9 · PA 2/2026 s.6.4",
     "rep": true
    }
   ],
   "pa": [
    {
-    "t": "Upkeep 8% over budget",
-    "s": "Upkeep over budget",
-    "d": "RM3,180.87/ha vs RM2,934.31, FY2025/26: palm base mounding RM685,476.58 unbudgeted; composting RM649.90/ha vs RM434.59 (49% over).",
-    "src": "PA 1/2026 Table 6"
+    "t": "Crop 37% below budget",
+    "s": "Crop 37% short",
+    "d": "13,180.56 t FFB vs 20,935 t budget, May–Sep 2026; 8.65 t/ha vs 13.75 budget and 14.02 same period last year.",
+    "src": "PA 2/2026 Table 21"
    },
    {
-    "t": "Ganoderma incidence high",
-    "s": "High Ganoderma",
-    "d": "15,664 infected palms (7.75%), 17.04% with dead palms, Apr 2026; PA calls it high and recommends mounding the remaining palms (field 2007 next FY).",
-    "src": "PA 1/2026 Table 13"
+    "t": "Cost per tonne 61% over budget",
+    "s": "Cost/t over budget",
+    "d": "RM351.74/t vs RM217.80/t budget, May–Sep 2026, mainly from the low crop.",
+    "src": "PA 2/2026 Table 22"
    },
    {
-    "t": "Spraying rounds behind",
-    "s": "Spraying behind",
-    "d": "Circle spraying 1.87 of 3 rounds (62%) in FY2025/26; field 2006 selective only 1.93 rounds (64%), with broadleaf weeds regenerating.",
-    "src": "PA 1/2026 Tables 7, 9",
+    "t": "Weeding far behind, poor quality",
+    "s": "Weeding behind",
+    "d": "Circle spraying 66.00 of 4,566.21 ha (1.45%), selective 39%, May–Sep 2026; kill incomplete, many patches untouched, sprayers to be retrained.",
+    "src": "PA 2/2026 s.6.1",
     "rep": true
    },
    {
-    "t": "Harvesters and supervisors short",
-    "s": "Labour short",
-    "d": "117 workers vs 129 and 62 harvesters vs 69 (1 to 25 ha vs optimum 1 to 22), Apr 2026; only 1 Field Supervisor vs 3 recommended.",
-    "src": "PA 1/2026 Tables 2, 4",
+    "t": "Manuring late, heavy machines",
+    "s": "Late manuring",
+    "d": "71% of the programme due by Sep 2026 applied; heavy tractor and trailer compact paths, use a Badang or 3-wheel EV instead.",
+    "src": "PA 2/2026 s.6.2",
     "rep": true
    },
    {
-    "t": "Tractors costly, surplus vehicles",
-    "s": "Vehicle costs",
-    "d": "8 mini tractors 5% to 138% over budget per hour and farm tractors 39-58% over, from low use and repairs; sell, transfer or write off surplus units.",
-    "src": "PA 1/2026 Table 22",
+    "t": "Wrong mounding method in P2007",
+    "s": "P2007 mounding",
+    "d": "7,371 palms mounded in P2007 to Sep 2026, holes dug too close to the palm base, in the wrong place and direction; correct method demonstrated.",
+    "src": "PA 2/2026 s.6.8",
     "rep": true
    }
   ]
+ },
+ "ytdCurrent": {
+  "year": 2027,
+  "label": "FY2026/27",
+  "period": "May–Sep 2026",
+  "yph": 8.65,
+  "prevSame": 14.02,
+  "src": "PA Report 2/2026 Table 21 (actual to date vs last year actual same period, May–Sep 2025)"
  }
 }

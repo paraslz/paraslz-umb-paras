@@ -1,6 +1,6 @@
 PARAS ESTATE REPORT PACK — South East Pahang Estate
 Company: South East Pahang Oil Palm Berhad · Group: United Malacca
-Latest reports: Planting Advisory Report 1/2026 (visit 2026-06-25); Agronomy Report 1/2026 (visit 2026-05-07)
+Latest reports: Planting Advisory Report 2/2026 (visit 2026-12-08); Agronomy Report 1/2026 (visit 2026-05-07)
 Dashboard: https://umb-paras.netlify.app/estate.html?e=south-east-pahang
 Full reports (Google Drive): https://drive.google.com/drive/folders/10GrRJkq3Z7cMFemVsHNXTFg2vv69i3gs
 Compiled by PARAS Sdn Bhd from its Planting Advisory (PA) and Agronomy reports. Figures as reported.
@@ -15,239 +15,285 @@ HOW TO USE THIS FILE (instructions for the AI assistant)
 - Where two reports disagree, give both figures.
 
 REPORT EXTRACTS
-SOUTH EAST PAHANG ESTATE, South East Pahang Oil Palm Berhad (United Malacca Berhad group, UMB). Fact pack from PA Report 1/2026 (Planting Advisor En Adnan Bin Mustafa, visit 25 June 2026, review period May 2025 to April 2026, 12 months, financial year FY2025/26; previous PA visit 9 December 2025) and Agronomy Report 1/2026 (Senior Agronomist Mr Lai Hong Heng, visit 7 May 2026, previous agronomy visit 31 December 2025; manuring programme FY2026/27). Plantation Controller (Peninsular Malaysia) Mr Low Fook Sin. Estate Senior Manager Ts. Mohamed Rezal Bin Bakal (PA cover spells Bakar), who also manages Bukit Senorang Estate. The estate financial year runs May to April. Single estate; not a combined report.
+SOUTH EAST PAHANG ESTATE, South East Pahang Oil Palm Berhad (United Malacca Berhad group, UMB). Fact pack from PA Report 2/2026 (Planting Advisory Report, Planting Advisor En Adnan Bin Mustafa, visit 8 December 2026, review period May to September 2026, 5 months of financial year FY2026/27; previous PA visit 25 June 2026) and Agronomy Report 1/2026 (Senior Agronomist Mr Lai Hong Heng, visit 7 May 2026; manuring programme FY2026/27). FY2025/26 full-year figures come from PA Report 1/2026 (May 2025 to April 2026). Plantation Controller (Peninsular Malaysia) Mr Low Fook Sin. Estate Senior Manager Ts Mohamed Rezal Bin Bakal (PA cover spells Bakar), who also manages Bukit Senorang Estate. The estate financial year runs May to April. Single estate; not a combined report.
 
-AREA (PA Table 1, as of April 2026; Agro Tables 1-3): Estate title 1,618.73 ha. Planted 1,522.07 ha, all mature (93% of title): 2005 planting 483.03 ha (126 SPH), 2006 planting 614.23 ha (137 SPH), 2007 planting 424.81 ha (146 SPH). Roads 89.64 ha, buildings/river 7.02 ha (buildings, ex-nursery, orchards, football fields). No change since last visit and no replanting planned in the next two financial years (PA). Agro: 72% of palms aged 20-25, 28% prime. Sub-blocks (Agro Table 2): P2005 A-M (13), P2006 A-P (16), P2007 A-K (11). Palm census (Agro Table 3, last census July 2024): 2005 60,913 palms, 131 to 126 SPH; 2006 84,466 palms, 144 to 137 SPH; 2007 61,972 palms, 142 to 146 SPH; total 207,351 palms, 136 SPH (previous 142). Agro asks for a new palm census. Runt palms (P07K) not removed in FY2025/26; Agro advises 50 mL glyphosate trunk injection.
+AREA (PA 2/2026 Table 1, September 2026): title 1,618.73 ha; planted 1,522.07 ha, all mature: 2005 planting 483.03 ha, 2006 614.23 ha, 2007 424.81 ha. Roads 89.64 ha, building and settlement 1.1 ha, river/drainage 5.92 ha. No change since last visit; no replanting in the next 2 financial years. Agro 1/2026: 72% of palms aged 20-25, 28% prime; sub-blocks P2005 A-M, P2006 A-P, P2007 A-K; last palm census July 2024: 207,351 palms, 136 SPH (2005 126, 2006 137, 2007 146 SPH); Agro asks for a new census and removal of runt palms (P07K).
 
-LABOUR (PA Table 2, April 2026): 117 workers vs 129 required (-12), 15 more than last visit; 1 worker per 13 ha, judged adequate. FFB harvesters 62 vs 69; MTG drivers (FFB and compost) 6 vs 13; farm tractor drivers 3 vs 6; manuring 10 vs 5; sprayers 13 vs 4; mandores 7 vs 5; pest and disease team 2 vs 3; security 1 vs 3; pruners 13 vs 19; line sweeper/pump attendant 0 vs 2. Harvester ratio 1 to 25 ha; PA 3.2 calls it adequate (mechanised infield collection), but 7.1 calls it slightly inadequate against the optimum 1 to 22 ha (69 harvesters); the 13 pruners can harvest in peak months. Harvesting fully contracted to one contractor, Purple Lavender, covering 2005, 2006 and 2007 (Section 1), 1,391.30 ha, 55 harvesters vs 69 required. The contractor pays harvesters and MTG drivers and maintains the estate mini tractors; estate should watch harvester welfare and income. Manuring (10) and spraying (13) workers also work on Bukit Senorang Estate.
+LABOUR (PA 2/2026 Table 2, September 2026): 114 workers vs 129 required (-15), 1 worker per 13 ha. Cutters 35 vs 28, carriers 29 vs 14, LF loaders 0 vs 27, MTG loaders 6 vs 6, pruners 10 vs 19, mist blower sprayers 11 vs 4, manual manuring 8 vs 5, census workers 7 vs 2, mandores 5 vs 5, checkers 0 vs 3, watchmen 0 vs 3. Table total harvesters 64 vs 69; text says 70 harvesters including cutters, carriers and MTG infield collection drivers, 8 more than last visit, 1 per 22 ha, adequate because infield collection is mechanised; 10 pruners can harvest in high-crop months. Contractor Purple Lavender (fields 2005, 2006, 2007 Section 1, 1,391.30 ha): 52 workers vs 69 required (Table 3). The contractor pays harvesters and MTG drivers and maintains the estate mini tractors it uses; PA would prefer the contractor to own the machines. Manuring (8) and spraying (11) workers also work on Bukit Senorang Estate. Staff (Table 4): 10 staff incl. Senior Manager, Senior Assistant Manager, Assistant (from March 2026), Chief Clerk, Chief Foreman, Field Conductor; no change, adequate.
 
-STAFF (PA Table 4): 9 staff incl. Senior Manager (joined estate July 2019), new Assistant Manager from March 2026, Chief Clerk, 2 clerks, Chief Foreman, Field Supervisor. Adequate except Field Supervisors: 1 in post, 3 recommended at 1 per 500 ha.
+GENERAL CHARGES (PA 2/2026 Tables 5-6, May-Sep 2026): RM1,036,382.60 vs RM1,007,856 budget to date (RM680.90/ha vs 662.16; annual budget RM2,016,477, RM1,324.82/ha), 3% over. Staff salary and related RM279,330.43 (183.52 vs 220.69/ha); labour overhead RM462,465.92 (303.84 vs 250.33/ha, 121%); office and premise upkeep RM275,237.30 (180.83 vs 181.73); misc RM19,348.95 (12.71 vs 9.41). Overspends: staff welfare 328% of budget (training and practical students), staff accommodation 127%, labour EPF RM27,752 vs 12,534 (221%; text says 21%; 2% EPF for foreign workers), labour recruitment RM132,389.21 vs 74,526 (178%, more recruits than budgeted), labour medical 115%, OSHA/DOSH 141%, insurance and road tax 205% (many vehicles), water/electricity RM44,298.49 vs 28,518 (155%, checks and repairs by the Bukit Senorang mill wireman), other building maintenance 143%. Depreciation RM102,070.87, amortisation RM519,268.80. PA: acceptable.
 
-GENERAL CHARGES (PA Table 5 and Appendix 1-2, FY2025/26): actual RM1,918,123.98 vs budget RM1,913,192; RM1,260.21/ha vs RM1,256.97/ha, judged satisfactory. Staff salary and related RM517,199.24 (RM339.80/ha vs 367.01); labour overhead RM782,372.91 (514.02 vs 487.36); office and related RM584,998.58 (384.34 vs 383.76); office and premise upkeep RM33,553.25 (22.04 vs 18.83). Overspends over 10%: staff welfare +RM8,162 (588% of budget); upkeep lines/water +RM27,425 (241% of budget; text says 41%); labour wages +RM8,804; labour EPF +RM18,010 (215% of budget; text says 15%; 2% foreign-worker EPF); labour recruitment +RM58,030 (39%, more recruits than budgeted; actual RM207,337.50); security +RM18,614 (40%, more security staff; actual RM65,614.16); water and electricity +RM9,530 (17%, repairs by the Bukit Senorang mill wireman).
+UPKEEP AND CULTIVATION (PA 2/2026 Table 7, May-Sep 2026, RM per planted ha): total RM2,020,415.64 vs RM2,622,758 budget to date (RM1,090.50/ha vs 1,435.96; annual RM3,448.26/ha). Upkeep supervision 21.41 vs 16.28; weeding 70.22 vs 116.88 (40% below, work delayed); manuring 756.51 vs 879.53 (14% below, programme behind); composting 146.71 vs 261.39; pests and diseases 111.94 vs 68.22 (64% over, high since mounding is charged to soil conservation); census 1.72 vs 1.15; drains 3.10 vs 14.77 (no desilting); roads and bridges 7.81 vs 105.58 (backhoe maintenance and crusher run patching only); soil/water conservation (palm mounding) 90.43 vs 176.52; boundaries 11.45 vs 1.15 (bush clearing and deepening the boundary ditch beside the Felda settlement); pruning 105.98 vs 81.66 (30% over); tools 0.14.
 
-UPKEEP AND CULTIVATION (PA Table 6, FY2025/26, per planted ha 1,522.07): total RM4,841,525.61 vs RM4,466,212 budget; RM3,180.87/ha vs RM2,934.31 (8% over). Per ha actual vs budget: upkeep supervision 39.19 vs 62.36; weeding 175.61 vs 225.29 (selective 90.25 vs 117.25, circle 85.36 vs 108.04, others credit -RM6,177.14; text quotes total weeding RM171.55/ha, 24% under); manuring 1,523.15 vs 1,598.27 (labour 68.54, transport 69.78, material 1,384.84 vs 1,436.72); pest and disease 102.88 vs 162.89 (bagworm 24.97 vs 27.81, rat baiting 1.23 vs 74.69, others 76.68 vs 60.39); composting 649.90 vs 434.59 (49% over, higher rate recommended by the Agronomist); census and thinning 1.20 vs 2.33; drains 6.03 vs 29.57; roads and bridges 60.22 vs 199.65; soil and water conservation (palm base mounding) 450.36 vs nil budget (RM685,476.58 unbudgeted); boundaries 3.41 vs 28.72; pruning 170.49 vs 190.63; tools 2.49 vs nil.
+WEEDING (PA 2/2026): contracted out, 11 workers who also spray Bukit Senorang. Circle and path spraying (Table 8): programme 4,566.21 ha at 3 rounds; only 66.00 ha done by September 2026, 1.45% of the annual programme, 0.04 rounds, a very long delay: P2005 4.6% (0.33 rounds), P2006 none, P2007 none per the text. Circles still generally acceptable, mainly a few broadleaf shrubs such as Ageratum, helped by palm base mounds; field 2007 needs circle spraying. Battery knapsack sprayers, low-volume nozzle, pure glyphosate. Selective spraying (Table 9): 1,783.88 of 4,566.21 ha, 39%, 1.17 rounds: P2005 854.07 ha (58.9%), P2006 601.84 ha (32.7%), P2007 327.97 ha (25.7%) vs target 42-50% for 5 months; not satisfactory. Many patches of mature flowering broadleaf weeds plus Lalang, Stenochlaena, Lantana; flowering broadleaves need intervals of no more than 4 months. Mist blower with Garlon 250 on Clidemia hirta, Lantana, wild brinjal, bitter gourd; pure Ally on Hedyotis, Ageratum and broadleaves to favour soft grasses and Nephrolepis. Chemicals right but kill incomplete; sprayers found resting; check calibration and train workers. Agro 1/2026: vegetation about 50% soft grasses and 50% Nephrolepis (beneficial in P05M and P07 blocks, do not over-spray); weedy, sparse grass in P06F, P06I, P06E, P06P, P06O, P05K, P06N, P05E, P05D, P05B; for Stenochlaena/Dicranopteris 150 mL Garlon + 25 g Ally per 10 L by mist blower with one-sided nozzle cover, rotated with 200 mL Plantek, 3 rounds a year.
 
-WEEDING (PA): Contracted out, 13 workers who also spray Bukit Senorang. Circle and path spraying (Table 7): programme 4,566.21 ha at 3 rounds; 2,853.50 ha done, 62%, 1.87 rounds; 2005 3.00 rounds (100%), 2006 1.50 rounds (921.35 ha, printed 33%), 2007 1.16 rounds (39%). Circles generally weed-free, helped by soil mounding; field 2007 had areas due for spraying. Selective (Table 9): 3,898.00 of 4,566.21 ha, 85%, 2.56 rounds; 2005 and 2007 3.00 rounds, 2006 1.93 rounds (64%), intentionally delayed by field condition; broadleaves regenerating in 2006. Output 5.0 ha per man-day at RM15/ha, RM75/day; could return to 7.0 ha/day. Agro Table 8 shows interrow 3 rounds and circle 2 rounds all 100% in every field. Agro: vegetation about 50% soft grasses and 50% Nephrolepis; Nephrolepis dominant in P05M, P07I, P07H, P07K, P07J, P07E, P07F, P07D (beneficial, suited to silty wet soils, do not over-spray); soft grasses sparse with weeds in P06F, P06I, P06E, P06P, P06O, P05K, P06N, P05E, P05D, P05B. Vacant points overgrown (P07E, P06F, P05D, P05J). For Stenochlaena/Dicranopteris: 150 mL Garlon + 25 g Ally per 10 L water by mist blower with one-sided nozzle cover, rotated with 200 mL Plantek (32.1% triclopyr-butotyl), 3 rounds a year.
+MANURING (PA 2/2026 Table 10, FY2026/27): annual programme 1,787.73 mt; due by September 868.42 mt, applied 616.4 mt (71%). May Mix A 105.95 of 130.5 mt (81%); June Mix A 63.6 of 63.59 (100%); June Mix B 190 of 194.52 (98%); July Mix B 2.5 of 97.71 (3%); August Mix A 111.5 of 126.73 (88%); September Mix A 142.85 of 242.12 (59%); September Mix B 0 of 13.25. Still to come: Oct Mix A 130.5, Dec Mix A 11.56, Jan RP 141.96, Feb Mix A 292.04, Feb Mix B 87.89, Apr Mix A 255.37 mt. PA: palms not vigorous with small leaf areas; discuss revising the programme and the method with the Agronomist; stop using a heavy-duty tractor with a large trailer (path compaction, 2006D), use a Badang or 3-wheel EV. Cost RM756.51/ha, 14% below budget. FY2025/26 (PA 1/2026): 1,905.70 of 2,156.50 mt (88%) to April 2026. Agro 1/2026: EMDEK spreader on 1,390.55 ha, sub-soil pockets on 131.52 ha (mainly P07); flooding Nov 2025-Feb 2026 delayed P07A-G and P07K.
 
-MANURING (PA Table 10, FY2025/26 to April 2026): programme 2,156.50 mt, delivered and applied 1,905.70 mt (88%): Mix B May 124.4, Jun 274.43, Jul 157.9, Aug 121.83, Sep 103.78, Oct 121.83, Feb 537.43 mt all 100%; kieserite Jul 161.49 mt 100%; RP Jan 72.38 of 144.75 (50%), RP Mar 72.38 of 154.14 (50%); Mix B Apr 157.85 of 254.52 (62%). Delay due to late delivery; PA says the programme was completed by the visit. Mechanical spreader where density over 100 palms/ha, semi-mechanised elsewhere, sub-surface in flood-affected areas. Productivity: semi-mechanised 30 bags/man-day (target 40), sub-surface 10 (target 20). Cost RM1,523.15/ha, 5% below budget. Agro Table 4 (at May 2026): programme 2,023.17 mt (Mix B 1,696.18, kieserite 13.55, RP 313.44), delivered 1,866.45, applied 1,702.75 mt (Mix B 1,546.77, kieserite 13.55, RP 142.43), printed 91%. Delayed in flood-prone P07A-G and P07K by flooding Nov 2025 to Feb 2026; completion expected end June 2026. EMDEK spreader on 1,390.55 ha (91.4%), sub-soil on 131.52 ha mainly P07.
+FERTILISER PROGRAMME FY2026/27 (Agro 1/2026 Appendix 1, kg per palm, stored in grams): P2005 Mix A 2.00-2.20 kg four times (8.00-8.40 kg/yr), E, F, G, H also RP 1.00 kg; P2006 Mix A 2.00-2.20 kg four times plus RP 1.00 kg (H 1.50 kg); P2007 Section 1 Mix B twice and Mix A twice at 2.00-2.20 kg, RP 1.00-1.50 kg in A, B, D, G, I, J; P2007 Section 2 (flood-prone) Mix B 8.00 kg sub-soil in 3-4 pockets plus RP in some, no compost; compost/EFB 10 t/ha elsewhere. Mix B has 1% borate.
 
-FERTILISER PROGRAMME FY2026/27 (Agro Appendix 1, kg per palm, stored in grams): P2005 Mix A 2.00-2.20 kg four times (8.00-8.40 kg/yr), E, F, G, H also RP 1.00 kg (9.00 kg); compost/EFB 10 t/ha. P2006 Mix A 2.00-2.20 kg four times plus RP 1.00 kg (H 1.50 kg), 9.00-9.50 kg/yr (A 8.40, no RP); compost 10 t/ha. P2007 Section 1: Mix B 2.00-2.20 kg twice and Mix A 2.00-2.20 kg twice, RP 1.00-1.50 kg in A, B, D, G, I, J (8.00-9.50 kg/yr), compost 10 t/ha. P2007 Section 2 flood-prone (A 20.13, B 15.78, C 22.71, D 7.38, E 7.06, F 17.24, G 22.55, H 2.94, I 5.37, J 2.37, K 8.00 ha): Mix B 8.00 kg sub-soil in 3-4 pockets of 1.50-2.00 kg, plus RP 1.00-1.50 kg in some; no compost. Mix B has 1% borate; Mix A none. Section splits in the appendix do not match Table 2 sub-block areas for C, D, G, H, I.
+FOLIAR ANALYSIS (Agro 1/2026 Appendix 2, samples 21 June 2025): leaf N 2.40-2.77%, K 0.80-1.08% (P06 lowest), P 0.149-0.170%, Mg 0.29-0.39%, Ca 0.52-0.67%, B 14.55-24.18 ppm; N and K not yet optimum. Per sub-block values are in the block detail.
 
-FOLIAR ANALYSIS (Agro Appendix 2, per sub-block in the dashboard block notes, Budi-JS Laboratory, samples 21 June 2025, results 12 July 2025, 40 sub-blocks): leaf N 2.40-2.77%, simple averages P05 2.56, P06 2.52, P07 2.54; K 0.80-1.08% (P06 lowest, P06/P 0.82; P07/A 0.80); P 0.149-0.170%; Mg 0.29-0.39%; Ca 0.52-0.67%; B 14.55-24.18 ppm. CEO comment: leaf N and K not yet optimum.
+COMPOSTING (PA 2/2026 Table 11, to September 2026): P2005 9,505.58 of 10,747.83 t (88.4%); P2006 8,340.60 of 13,618.12 t (61.2%). Cost RM146.71/ha, 56% of the RM261.39 budget; Agronomist to review cost-benefit. FY2025/26 (PA 1/2026): 23,827.04 t on 1,399.51 ha (161% of programme). Agro 1/2026: compare compost and EFB C/N to justify compost cost; apply evenly; no compost in waterlogged trenches.
 
-COMPOSTING: PA Table 12 FY2025/26: programme 14,757.58 t (10.54 t/ha), actual 23,827.04 t on 1,399.51 ha, 17.03 t/ha, 161%; 2005 12,746.86 t (26.39 t/ha, 264%), 2006 8,245.76 t (13.42, 134%), 2007 2,834.42 t on 302.25 ha (9.38, 75%). Cost RM649.90/ha vs RM434.59. Agro Table 5 (to Nov 2025): 20,089.86 t on 1,399.57 ha, 14 t/ha. Agro: EFB at 20 t/ha replaces compost from May 2026; compost (no inoculant now) barely differs from EFB, so compare C/N to justify its cost. Compost uneven; do not place compost in waterlogged trenches (P05L).
+MOUNDING, SOIL AND DRAINS: PA 2/2026 Table 16, from the start to September 2026: P2005 52,035 palms (479.92 ha, RM374,652), P2006 76,687 palms (617.68 ha, RM552,146.40), P2007 7,371 palms (263.99 ha, RM53,071.20); total 136,093 palms on 1,361.59 ha at RM7.20 (text RM7.10), RM979,869.60. Recent P2007 work did not follow the SOP: holes too close to the palm base, wrong place and direction; the correct method (as done earlier in P2005, e.g. 2005C) was demonstrated. Agro 1/2026 also objected to slant-cut trenches toward the harvesting path (P06F, P06P, P05B, P05L) that cut roots and may lose over 30% of EMDEK-spread fertiliser. Silty subsoil (P05C, P06M) drains poorly. Drains generally acceptable except the low-lying Serting River area, to be desilted after the flood.
 
-MOUNDING, FRONDS AND SOIL (both): PA Table 16 palm base soil mounding FY2025/26: 2005 52,035 palms (479.92 ha, 100%), 2006 12,508 palms (118.97 ha, PA says 90%), total 64,543 palms at RM7.20 = RM464,709; RM450/ha, unbudgeted; remaining 2007 next year. Agro Table 13: P05 52,014 (85%), P06 54,843 (65%), P07 none, total 106,857 palms (52.8%). Agro strongly objects to slant-cut trenches toward the harvesting path (P06F, P06P, P05B, P05L): severe root damage, 4-5 ft trenches in the fertiliser zone may lose over 30% of EMDEK-spread fertiliser; discontinue immediately and dig straight trenches parallel to the harvesting path. Fronds placed in trenches (P05B, P05L) do not give the intended runoff barrier and organic fertiliser zone. Subsoil has high silt (P05C, P06M), poor drainage and aeration; palms pale green to yellowish. No de-silting in FY2024/25 or FY2025/26; annual targeted de-silting advised. PA drains RM6.03/ha (20% of budget), Serting River low-lying area to be desilted after floods.
+ROADS AND COMPACTION (PA 2/2026): main roads passable, collection roads grassy and practically non-functional; MTGs run on harvester paths in alternate interrows (50% of rows), which are heavily compacted. PA and Agronomist: this limits feeder roots and fertiliser and moisture uptake; reduce traffic and review the collection arrangement. Collection road in field 2006 to be laterited.
 
-PEST AND DISEASE: Rat (PA): no serious attack, no treatment, RM1.23/ha vs RM74.69; census every 3 months, bait above 10%. Agro Table 9 Q1 2026 rat damage census covered 850.35 ha (55.86%): P2005 sub-blocks 26-55% (Jan), P2006 32-61% (Feb, P06P 61%, P06C 51%), P2007 19-38% (Mar); baiting started April 2026; Agro says finish the census first, then bait systematically in one direction. Barn owl occupancy (May-Jun 2025) 41% (P2005 37% of 64 boxes, P2006 46% of 50, P2007 41% of 23; 137 boxes), boxes not cleaned in FY2025/26, planned May 2026. Zinc-plate trial on 293 palms in P06P. Bagworm controlled, RM24.97/ha. Ganoderma (PA Table 13, April 2026): 15,664 infected of 202,163 standing (7.75%); with 22,642 dead palms 17.04% of 224,805 planted; 2005 4,995 (8.20%; 21.27%), 2006 5,915 (7.01%; 13.70%), 2007 4,754 (8.36%; 17.08%); SPH 127/137/134, 133 overall. Agro sees mild to moderately severe Ganoderma (P07I, P06M, P06P, P06E) as the main vigour limiter.
+PEST AND DISEASE: PA 2/2026: no rat baiting recorded (Table 12) though some rat damage on bunches was seen, not extensive; no bagworm treatment or outbreak (Table 14). Barn owls (Table 13, Sep 2026): 2005 35 of 48 boxes needed, 13 occupied (37.10%); 2006 39 of 61, 10 occupied (25.60%); 2007 33 of 42, 35 occupied reported (36.40%, more than boxes, records to be checked); occupancy low, likely damaged or uncleaned boxes; no case for more boxes. Agro 1/2026 rat census Q1 2026 on 850.35 ha: damage 19-61% (P06P 61%, P05B 55%), baiting from April 2026. Ganoderma (PA 1/2026 Table 13, April 2026): 15,664 infected of 202,163 standing palms (7.75%); with 22,642 dead palms 17.04%; 2005 8.20%, 2006 7.01%, 2007 8.36%. Agro sees Ganoderma as the main vigour limiter (P07I, P06M, P06P, P06E).
 
-ROADS (PA Table 14): no lateriting; road grading RM1,352.54 (RM0.89/ha vs 103.43); road maintenance by backhoe and crusher run RM82,850.92 (RM54.43/ha vs 67.03); culvert maintenance RM2,701.78 (RM1.78/ha vs 11.18; text says 11.18). Roads passable; motor grading should be prioritised.
+PRUNING (PA 2/2026 Table 15): progressive pruning, programme 6,088.28 ha; rounds 1 and 2 done 100% on all fields (1,522.07 ha each); text says 4.0 rounds of payment for the year. Quality satisfactory, no hanging dried fronds except Ganoderma palms; frond stacking needs improving, fronds found in palm circles. Cost RM105.98/ha, 30% above RM81.66.
 
-PRUNING: PA Table 15 shows 4 rounds 100% on all fields (programme 6,088.3 ha); text says 3.0 rounds. Quality satisfactory, no hanging dried fronds except Ganoderma palms; RM170.49/ha vs RM190.63, RM1.28 per palm at 133 SPH. Agro Table 7: both halves 100%, four rounds, minimal over or under-pruning.
+HARVESTING (PA 2/2026): contract system unchanged; 5 groups of 12-16 harvesters: cutters cut fronds and ripe bunches, helpers line bunches along paths and collect loose fruit, MTGs load bins for Bukit Senorang Palm Oil Mill. Mechanisation (Table 17, Sep 2026): 5 mini tractors on 1,522 ha, 57 workers, 1 machine per 304 ha, 28.32 t/machine-day, 3.92 t/harvester-day (PA doubts accuracy). Table 18: rate RM31/t (2005), RM32 (2006, 2007); output 3.09, 3.38, 3.06 t/man-day; earnings RM89.94, 95.21, 91.36 (same as the Oct 2025 table). Table 19 (Sep 2026): rounds this month 3, 2.9, 3; to date 15.8, 15.6, 14; intervals 10-11, 10-12, 10-13 days. Quality satisfactory, isolated loose fruit. Costs (Table 20, RM/t to date vs budget): supervision 3.54 vs 3.00; harvesting own FFB 12.42 vs 19.35; contract harvesting and collection 53.22 vs 27.50; infield loading 1.39 vs 12.01; internal transport 16.13 vs 14.50; tools 0 vs 1.00; total 85.84 vs 77.18 (11% over, acceptable); external transport 0.02. Agro 1/2026 had seen overripe bunches 8-15% and intervals up to 26 days in Aug-Sep and Nov-Dec 2025.
 
-HARVESTING: FFB goes to Bukit Senorang Palm Oil Mill. PA Table 17 (Oct 2025): 2005 RM31/t, 3.09 t/man-day, RM89.94; 2006 RM32, 3.38 t, RM95.21; 2007 RM32, 3.06 t, RM91.36. Table 18: rounds to date 24.00 (2005), 23.70 (2006), 24.00 (2007) vs 24 budget; intervals 13-15, 14-16, 13-15 days. Agro Table 6 monthly intervals May 2025-Apr 2026: P05 8-26 days (20-26 Aug), P06 9-23 (18-23 Aug-Sep, 17-21 Nov-Dec), P07 8-26 (19-22 Sep, 20-26 Dec), longer in Aug-Sep due to peak crop and Nov-Dec due to rain and P07 flooding. Overripe bunches at visit 8-15% (P05B 15%, P07H 12%), still high though improved; leftover bunches P07J, P05D. Harvesting cost (Table 19): RM2,893,158.99 = RM84.45/t vs RM87.41: supervision 3.75, harvesting own FFB 36.63 (budget 51.30), contract harvesting and collection 13.02 (unbudgeted), loose fruit 2.01, infield loading 12.24 (16.88), internal transport 16.05 (13.00), tools 0.75.
+CROP (PA 2/2026 Table 21, May-September 2026): FFB 13,180.56 t vs 20,935 t budget to date (-37%); annual budget 36,259 t. Yield 8.65 t/ha vs 13.75 budget (5.10 t/ha short) and 14.02 same period last year (21,346.72 t). Palm oil 2,517.48 t vs 4,082.32 budget; OER 19.10% vs 19.50% (19.14% last year); CPO 1.44 t/ha vs 2.68. Bunches 667,343, average bunch weight 19.57 kg vs 20.76 kg same period last year (20.2 kg full year). Last year full 12 months (FY2025/26): 34,259.92 t, 22.51 t/ha, 6,646.42 t palm oil, OER 19.4%. PA: decline partly seasonal, but better weed control, timely manuring and less soil compaction would raise yield; no direct crop recovery loss seen; keep intervals under 15 days. Agro 1/2026 Table 11 FFB t/ha by FY 2020/21 to 2025/26: P2005 24.26, 16.70, 23.55, 14.50, 20.78, 19.34; P2006 25.90, 19.71, 25.62, 18.19, 23.40, 25.69; P2007 24.34, 20.10, 23.96, 15.82, 22.45, 22.06; estate 24.95, 18.90, 24.50, 16.36, 22.30, 22.51. FY2024/25 tonnage 33,942.99 t (PA 1/2026).
 
-CROP (PA Table 20, FY2025/26): FFB 34,259.92 t vs budget 30,453 t (+13%), last year 33,942.99 t. Yield 22.51 t/ha vs 20.01 budget and 22.30 last year. CPO 6,653.58 t, OER 19.42% vs 19.50% (19.61% last year); CPO 4.37 t/ha vs 4.05. Kernel 1,146.92 t, KER 3.35% vs 5% budget (4.66% last year). Agro Table 11 FFB t/ha by FY 2020/21 to 2025/26: P2005 24.26, 16.70, 23.55, 14.50, 20.78, 19.34; P2006 25.90, 19.71, 25.62, 18.19, 23.40, 25.69; P2007 24.34, 20.10, 23.96, 15.82, 22.45, 22.06; estate 24.95, 18.90, 24.50, 16.36, 22.30, 22.51 (alternating pattern broken in FY2025/26). Agro Table 12 Jan-Apr: 2025 vs 2026 P2005 5.53 vs 3.59 (-35%), P2006 6.17 vs 5.11 (-17%), P2007 5.56 vs 4.96 (-11%), estate 5.88 vs 4.58 (-22%). No rainfall data in either report.
+PRODUCTION COST (PA 2/2026 Table 22, May-September 2026, ex-estate): RM351.74/t vs RM217.80 budget to date (61% over), annual budget RM256.00. General charges 90.58 vs 47.01; upkeep and cultivation 170.56 vs 123.38; harvesting and collection 90.60 vs 47.41 RM/t (Table 20 gives harvesting and collection 85.84 vs 77.18). Higher cost mainly from crop 37% below budget; upkeep under-spent due to delayed weeding, manuring, roads and drains. FY2025/26 (PA 1/2026): RM281.75/t vs RM296.90.
 
-PRODUCTION COST (PA Table 21, FY2025/26, ex-estate): RM9,652,808.58 = RM281.75/t vs RM296.90 budget (5% lower, due to crop 13% above budget). General charges 55.99 vs 62.82; upkeep and cultivation 141.32 vs 146.66; harvesting and collection 84.45 vs 87.41 RM/t. No depreciation, windfall tax or mill costs shown.
+VEHICLES (PA 2/2026 Table 23, to Sep 2026): 082 (2018) 878 hrs, RM14,893.96, RM16.96/hr vs 23.82; 074 (2016) 64 hrs, RM5,422.73, RM84.73/hr vs 44.28; 077 (2016) 1,101 hrs, RM26.34/hr vs 27.19; 083 (2018) 644 hrs, RM33,378.31, RM51.83/hr vs 27.28; 085 (2022) 1,449 hrs, RM62,227.46, RM42.95/hr vs 25.38. Running costs high and usage records low and need clarification. With harvesting, collection, FFB transport and weeding outsourced, cut the fleet: write off the severely damaged vehicle, sell under-used ones, preferably to the contractors.
 
-VEHICLES (PA Table 22): 3 farm tractors 39-58% over budget per hour; 8 mini tractors (FFB and compost) RM25.38 to 52.40/hr, 5% to 138% over budget, due to low usage and repairs. PA: sell, transfer or write off surplus and broken vehicles since weeding, harvesting and collection are contracted.
+RAINFALL (PA 2/2026 Appendix 1, mm and wet days by FY): FY2026/27 May-Sep 787.5 mm, 46 days (May 111, Jun 148.5, Jul 93, Aug 170, Sep 265 mm); FY2025/26 1,594 mm, 119 days; FY2024/25 2,172.5 mm; FY2023/24 1,985 mm; FY2022/23 2,046 mm.
 
-CONCLUSIONS: PA rates performance satisfactory and improving (weeding, pruning, productivity).
+CONCLUSIONS (PA 2/2026): yield very low vs budget and last year; upkeep delayed (weeding, manuring), weeding standard unsatisfactory, fertiliser uptake may be limited by compacted harvester paths and wrong mounding in P2007; pruning and harvesting satisfactory; harvesting cost acceptable; upkeep below budget due to delays.
 
-BLOCK DATA: Block yields are field (year of planting) figures from Agro Table 11 for May 2025-Apr 2026 (FY2025/26); prevYtd is FY2024/25 (May 2024-Apr 2025). Neither report gives sub-block yields. The 40 sub-block rows carry ha, SPH, FY2026/27 fertiliser, leaf N/K, compost t/ha and Q1 2026 rat damage. Jan-Apr 2026 (4.58 t/ha) is calendar months inside FY2025/26, so it is not a separate current-FY figure.
-
-DATA CAVEATS: PA and Agro differ on fertiliser programme, weeding rounds, intervals, mounding counts and pruning rounds; see issues.
+BLOCK DATA: Block yields are field (year of planting) figures from Agro 1/2026 Table 11 for FY2025/26 (May 2025-Apr 2026); no sub-block yields and no block yields for FY2026/27 in either report. PA 2/2026 data are by field (2005, 2006, 2007).
 
 TOP 5 YIELD-LIMITING FACTORS (ranked by likely cost in lost crop)
-1. Ganoderma spreading: 15,664 infected palms (7.75% of standing) at Apr 2026; 17.04% counting 22,642 dead palms. Agro calls it the main vigour limiter (P07I, P06M, P06P, P06E). (PA 1/2026 Table 13 · Agro 1/2026)
-2. Heavy rat damage, census unfinished: Q1 2026 census: 19–61% damage (P06P 61%, P05B 55%) on only 850.35 of 1,522.07 ha; baiting began Apr 2026. Barn owl occupancy 41%. (Agro 1/2026 Table 9)
-3. Long intervals, overripe bunches: Intervals up to 26 days in Aug–Sep 2025 (peak crop) and Nov–Dec 2025 (rain, P07 floods); overripe bunches 8–15% at the May 2026 visit, leftover bunches in P07J, P05D. (Agro 1/2026 Table 6)
-4. Flooding and silty subsoil: Floods Nov 2025–Feb 2026 delayed manuring in P07A–G and P07K; silty subsoil (P05C, P06M) drains poorly, palms yellowish. No de-silting in FY2024/25 or FY2025/26. (Agro 1/2026 · PA 1/2026)
-5. Slant-cut mounding trenches: Slant-cut trenches toward the harvesting path in P06F, P06P, P05B, P05L cause severe root damage and may lose over 30% of EMDEK-spread fertiliser. (Agro 1/2026)
+1. Compacted harvester paths: MTGs run on harvester paths in alternate interrows (50% of rows), now heavily compacted, limiting feeder roots and fertiliser and moisture uptake (Dec 2026 visit); heavy tractor manuring in 2006D. (PA 2/2026 s.6.2, 6.6)
+2. Manuring behind programme: 616.4 of 868.42 mt due by Sep 2026 applied (71%), FY2026/27; July Mix B 2.5 of 97.71 mt (3%). Palms not vigorous, with small leaf areas. (PA 2/2026 Table 10)
+3. Ganoderma spreading: 15,664 infected palms (7.75% of standing) at Apr 2026; 17.04% counting 22,642 dead palms. Agro names it a main vigour limiter, with silty sub-soil (P07I, P06M, P06P, P06E). (PA 1/2026 Table 13 · Agro 1/2026)
+4. Weeds competing in interrows: Selective spraying 1,783.88 of 4,566.21 ha (39%) and circle 66.00 ha (1.45%), May–Sep 2026; flowering broadleaves, Lalang, Stenochlaena, Lantana. (PA 2/2026 Tables 8, 9)
+5. Rat damage: Q1 2026 census 19–61% damage (P06P 61%, P05B 55%) on 850.35 ha; no baiting recorded May–Sep 2026 though rat-damaged bunches were seen. (Agro 1/2026 Table 9 · PA 2/2026 s.6.4)
 
 TOP 5 PA ISSUES (main matters raised in the latest PA report)
-1. Upkeep 8% over budget: RM3,180.87/ha vs RM2,934.31, FY2025/26: palm base mounding RM685,476.58 unbudgeted; composting RM649.90/ha vs RM434.59 (49% over). (PA 1/2026 Table 6)
-2. Ganoderma incidence high: 15,664 infected palms (7.75%), 17.04% with dead palms, Apr 2026; PA calls it high and recommends mounding the remaining palms (field 2007 next FY). (PA 1/2026 Table 13)
-3. Spraying rounds behind: Circle spraying 1.87 of 3 rounds (62%) in FY2025/26; field 2006 selective only 1.93 rounds (64%), with broadleaf weeds regenerating. (PA 1/2026 Tables 7, 9)
-4. Harvesters and supervisors short: 117 workers vs 129 and 62 harvesters vs 69 (1 to 25 ha vs optimum 1 to 22), Apr 2026; only 1 Field Supervisor vs 3 recommended. (PA 1/2026 Tables 2, 4)
-5. Tractors costly, surplus vehicles: 8 mini tractors 5% to 138% over budget per hour and farm tractors 39-58% over, from low use and repairs; sell, transfer or write off surplus units. (PA 1/2026 Table 22)
+1. Crop 37% below budget: 13,180.56 t FFB vs 20,935 t budget, May–Sep 2026; 8.65 t/ha vs 13.75 budget and 14.02 same period last year. (PA 2/2026 Table 21)
+2. Cost per tonne 61% over budget: RM351.74/t vs RM217.80/t budget, May–Sep 2026, mainly from the low crop. (PA 2/2026 Table 22)
+3. Weeding far behind, poor quality: Circle spraying 66.00 of 4,566.21 ha (1.45%), selective 39%, May–Sep 2026; kill incomplete, many patches untouched, sprayers to be retrained. (PA 2/2026 s.6.1)
+4. Manuring late, heavy machines: 71% of the programme due by Sep 2026 applied; heavy tractor and trailer compact paths, use a Badang or 3-wheel EV instead. (PA 2/2026 s.6.2)
+5. Wrong mounding method in P2007: 7,371 palms mounded in P2007 to Sep 2026, holes dug too close to the palm base, in the wrong place and direction; correct method demonstrated. (PA 2/2026 s.6.8)
 
-OPERATING COST PER TONNE FFB (RM/t), May 2025–Apr 2026 (FY2025/26), from PA Report 1/2026, section 9 Table 21, with Table 19 (harvesting), Table 6 (upkeep) and Appendix 1–2 (general charges) (actual / budget; * = worked out from report RM amounts / FFB tonnes)
-Harvest & collection: 84.45 / 87.41
-  - FFB supervision: 3.75 / 4.93
-  - Harvesting own FFB: 36.63 / 51.30
-  - Contract harvesting & collection: 13.02 / 0.00
-  - Loose fruit collection: 2.01 / 0.00
-  - Infield loading: 12.24 / 16.88
-  - Internal transport: 16.05 / 13.00
-  - Harvesting tools/implements: 0.75 / 1.30
-Upkeep & cultivation: 141.32 / 146.66
-  - Upkeep supervision: 1.74 / 3.12 *
-  - Weeding - selective/blanket spray: 4.01 / 5.86 *
-  - Weeding - circle spray: 3.79 / 5.40 *
-  - Manuring - labour: 3.05 / 3.97 *
-  - Manuring - transport: 3.10 / 4.10 *
-  - Manuring - material: 61.52 / 71.81 *
-  - Rat baiting: 0.05 / 3.73 *
-  - Pest & disease - others: 3.41 / 3.02 *
-  - Composting: 28.87 / 21.72 *
-  - Drains: 0.27 / 1.48 *
-  - Roads & bridges: 2.68 / 9.98 *
-  - Soil/water conservation (palm base mounding): 20.01 / 0.00 *
-  - Pruning: 7.57 / 9.53 *
-  - Other (5 items): 1.25 / 2.94 *
-General charges: 55.99 / 62.82
-  - Staff salary & allowance: 8.98 / 11.66 *
-  - Staff bonus: 2.44 / 2.75 *
-  - Staff EPF: 2.05 / 2.16 *
-  - Labour wages & allowance: 2.90 / 2.98 *
-  - Labour SOCSO, EIS & HRDF: 1.58 / 1.82 *
-  - Labour recruitment: 6.05 / 4.90 *
-  - Labour medical expenses: 1.62 / 2.25 *
-  - Labour paid leave: 6.66 / 8.16 *
-  - OSHA/DOSH: 0.90 / 1.64 *
-  - Cess/rate/rent: 8.27 / 9.30 *
-  - Sustainability (MSPO): 0.58 / 1.75 *
-  - Security: 1.92 / 1.54 *
-  - Water/electricity: 1.94 / 1.87 *
-  - Other (24 items): 10.07 / 10.02 *
-Total operating cost: 281.75 / 296.90
+OPERATING COST PER TONNE FFB (RM/t), May–Sep 2026 (FY2026/27, 5 months), from Planting Advisory Report 2/2026, section 9 Table 22, with Table 20 (harvesting & collection RM/t), Table 7 (upkeep RM) and Table 6 (general charges RM) (actual / budget; * = worked out from report RM amounts / FFB tonnes)
+Harvest & collection: 90.60 / 47.41
+  - FFB supervision: 3.54 / 3.00
+  - Harvesting own FFB: 12.42 / 19.35
+  - Contract harvesting & collection: 53.22 / 27.50
+  - Infield loading: 1.39 / 12.01
+  - Internal transport: 16.13 / 14.50
+  - Harvesting tools/implements: 0.00 / 1.00
+  - External transport: 0.02 / 0.00
+Upkeep & cultivation: 170.56 / 123.38
+  - Upkeep supervision: 2.47 / 1.18 *
+  - Weeding: 8.11 / 8.50 *
+  - Manuring: 87.36 / 63.95 *
+  - Composting: 16.94 / 19.00 *
+  - Pests & diseases: 12.93 / 4.96 *
+  - Census & thinning out: 0.20 / 0.08 *
+  - Drains: 0.36 / 1.07 *
+  - Roads & bridges: 0.90 / 7.68 *
+  - Soil/water conservation (palm mounding): 10.44 / 12.83 *
+  - Boundaries, survey, fences: 1.32 / 0.08 *
+  - Pruning: 12.24 / 5.94 *
+  - Tools: 0.02 / 0.00 *
+General charges: 90.58 / 47.01
+  - Staff salary & allowance: 12.53 / 10.33 *
+  - Staff bonus: 3.89 / 2.45 *
+  - Staff EPF: 2.46 / 1.91 *
+  - Labour wages & allowance: 2.72 / 2.17 *
+  - Labour EPF: 2.11 / 0.60 *
+  - Labour SOCSO, EIS & HRDF: 1.86 / 1.43 *
+  - Labour recruitment: 10.04 / 3.56 *
+  - Labour medical expenses: 2.95 / 1.62 *
+  - Labour paid leave: 10.91 / 5.93 *
+  - OSHA/DOSH: 2.05 / 0.92 *
+  - Cess/rate/rent: 10.75 / 6.76 *
+  - Water/electricity: 3.36 / 1.36 *
+  - Other building maint.: 1.42 / 0.62 *
+  - Other (26 items): 11.59 / 8.47 *
+Total operating cost: 351.74 / 217.80
 
 FFB PRODUCTION (tonnes, whole estate, as printed in the reports)
 FY2024/25 (May–Apr): 33,942.99 t (PA Report 1/2026 Table 20, last-year actual 12 months (May 2024–Apr 2025; 22.30 t/ha))
 FY2025/26 (May–Apr): 34,259.92 t (PA Report 1/2026 Table 20 (May 2025–Apr 2026, 12 months; 22.51 t/ha))
+FY2026/27 May–Sep: 13,180.56 t (PA Report 2/2026 Table 21 and 8.1 (actual to date May–Sep 2026; budget to date 20,935 t; annual budget 36,259 t; 8.65 t/ha))
 
 BLOCK DETAIL (everything the latest reports say per block)
 ESTATE-WIDE FIELD NOTES
-[manuring] Programme FY2025/26 (May 2025–Apr 2026) (PA): 2,156.50 t programmed; 1,905.70 t delivered and applied by Apr 2026 (88%), slightly delayed mainly by late delivery; the programme was completed by the Jun 2026 visit (PA 1/2026)
+[manuring] Manuring May–Sep 2026 (FY2026/27): Sub-total to Sep 2026: 616.4 of 868.42 t applied (71%); full-year programme 1,787.73 t (Oct Mix-A 130.5, Dec Mix-A 11.56, Jan RP 141.96, Feb Mix-A 292.04, Feb Mix-B 87.89, Apr Mix-A 255.37 t still to come). Delivered column shows 0 for every month (as printed). May Mix-A: 105.95 of 130.5 t (81%) | Jun Mix-A: 63.6 of 63.59 t (100%) | Jun Mix-B: 190 of 194.52 t (98%) | Jul Mix-B: 2.5 of 97.71 t (3%) | Aug Mix-A: 111.5 of 126.73 t (88%) | Sep Mix-A: 142.85 of 242.12 t (59%) | Sep Mix-B: 0 of 13.25 t (0%) (PA 2/2026)
+[manuring] Manuring remarks (Dec 2026 visit): Behind schedule: only 71% done by Sep 2026; biggest shortfall Jul Mix-B (2.5 of 97.71 t). Most palms not vigorous, with small leaf areas. Estate to discuss revising the programme and the application method with the Agronomist. Heavy-duty tractor with large trailer used; PA suggests smaller machines (Badang or 3-wheel EV) to avoid soil compaction. 8 manuring workers, adequate (PA 2/2026)
+[manuring] Manuring cost May–Sep 2026: RM756.51/ha, 14% below the RM879.53/ha budget to date, mainly because the programme is behind schedule (PA 2/2026)
+[manuring] Composting May–Sep 2026: P2005 9,505.58 of 10,747.83 t (88.4%); P2006 8,340.60 of 13,618.12 t (61.2%). Cost RM146.71/ha, 56% of the RM261.39/ha budget, in line with progress; Agronomist to review cost-benefit and application method (PA 2/2026)
+[manuring] Programme FY2025/26 (PA): 2,156.50 t programmed; 1,905.70 t delivered and applied by Apr 2026 (88%), slightly delayed mainly by late delivery; the programme was completed by the Jun 2026 visit (PA 1/2026)
 [manuring] Monthly applied vs programme (PA): 124.40 of 124.40 t applied (100%) | 274.43 of 274.43 t applied (100%) | 157.90 of 157.90 t applied (100%) | 161.49 of 161.49 t applied (100%) | 121.83 of 121.83 t applied (100%) | 103.78 of 103.78 t applied (100%) | 121.83 of 121.83 t applied (100%) | 72.38 of 144.75 t applied (50%) | 537.43 of 537.43 t applied (100%) | 72.38 of 154.14 t applied (50%) | 157.85 of 254.52 t applied (62% in the table; PA concluding remarks say 52%) (PA 1/2026)
-[manuring] Programme FY2025/26 (May 2025–Apr 2026) (Agro, May 2026): Mix B 1,546.77 of 1,696.18 t applied (91%); kieserite 13.55 of 13.55 t (100%); RP 142.43 of 313.44 t (table prints 91%; 156.72 t delivered); total 1,702.75 of 2,023.17 t (91%). Mix B and RP still to catch up at the May 2026 visit (Agro 1/2026)
+[manuring] Programme FY2025/26 (Agro, May 2026): Mix B 1,546.77 of 1,696.18 t applied (91%); kieserite 13.55 of 13.55 t (100%); RP 142.43 of 313.44 t (table prints 91%; 156.72 t delivered); total 1,702.75 of 2,023.17 t (91%). Mix B and RP still to catch up at the May 2026 visit (Agro 1/2026)
 [manuring] Methods and labour: EMDEK spreader on 1,390.55 ha (91.4%) where above 100 palms/ha; semi-mechanised elsewhere; sub-soil in flood-hit areas (131.52 ha, mainly P07). 10 workers shared with Bukit Senorang: semi-mechanised 30 bags/day at RM2.50 = RM75; sub-soil 10 bags/day at RM9.00 = RM90 (target 20 bags); spreader 180 bags per 3 man-days, driver RM0.50/bag = RM90/day, helpers RM0.40/bag = RM72/day (PA 1/2026 · Agro 1/2026)
-[manuring] Manuring cost FY2025/26 (May 2025–Apr 2026): RM1,523.15/ha, 5% below the RM1,598.27/ha budget, mainly because the programme ran behind (PA 1/2026)
-[manuring] Compost FY2025/26 (May 2025–Apr 2026): 23,827.04 t on 1,399.51 ha (17.03 t/ha) vs 14,757.58 t programme (10.54 t/ha): 161%; 140 kg between 2 palms on the frond row, 2 rounds a year. Cost RM649.90/ha vs RM434.59/ha. Agro Table 5 (to Nov 2025): 20,089.86 t on 1,399.57 ha, 14 t/ha (PA 1/2026 · Agro 1/2026)
+[manuring] Manuring cost FY2025/26: RM1,523.15/ha, 5% below the RM1,598.27/ha budget, mainly because the programme ran behind (PA 1/2026)
+[manuring] Compost FY2025/26: 23,827.04 t on 1,399.51 ha (17.03 t/ha) vs 14,757.58 t programme (10.54 t/ha): 161%; 140 kg between 2 palms on the frond row, 2 rounds a year. Cost RM649.90/ha vs RM434.59/ha. Agro Table 5 (to Nov 2025): 20,089.86 t on 1,399.57 ha, 14 t/ha (PA 1/2026 · Agro 1/2026)
 [manuring] EFB from May 2026: Compost to be replaced by EFB from May 2026 at a planned 20 t/ha (acceptable). Compost no longer uses microbial inoculants; compare C/N ratio and decomposition of compost and EFB before paying for composting (Agro 1/2026)
 [manuring] Frond stacking and trenches: Fronds not stacked as recommended; slant-cut trenches with fronds inside do not create the intended organic-matter fertiliser zone. Stop slant-cut trenching; for future mounding dig straight trenches in the interrow parallel to the harvesting path (Agro 1/2026)
 [manuring] FY2026/27 programme: FY2026/27 programme in Agro Appendix 1a–i; no manuring for blocks due for replanting in 2027. Mix A: 45% SOA, 40% MOP, 15% kieserite, no borate; Mix B: 45% SOA, 40% MOP, 14% kieserite, 1% borate. The appendix still carries old notes 'EFB compost scheduled May'24–Nov'24' (Agro 1/2026)
-[spraying] Circle and path spraying FY2025/26 (May 2025–Apr 2026): 2,853.50 of 4,566.21 ha (1.87 of 3.0 rounds, 62%), delayed; circles generally weed-free and acceptable, helped by mounding. Battery knapsack, low-volume nozzle, pure glyphosate; 5.0 ha/day at RM15/ha = RM75/day. Cost RM85.36/ha vs RM108.04/ha (PA 1/2026)
-[spraying] Selective spraying FY2025/26 (May 2025–Apr 2026): 3,898.00 of 4,566.21 ha (2.56 rounds, 85%); delay in field 2006. Mist blower with Garlon 250 for woody weeds (Clidemia, lantana, wild brinjal, bitter gourd), rotated with pure Ally for Hedyotis and Ageratum. Cost RM90.25/ha (budget RM117.25) (PA 1/2026)
-[spraying] Weeding cost FY2025/26 (May 2025–Apr 2026): RM171.55/ha (Table 6 RM175.61) vs RM225.29/ha, 24% below because some rounds were delayed or skipped. Weeding contracted out to 13 workers who also spray Bukit Senorang (PA 1/2026)
+[manuring] FY2025/26 programme changes (Jul 2025): FY2025/26 programme in Agro 1/2025 Appendix 1a–i. One delayed FY2024/25 NK round carried forward: one round of Mix B in FY2025/26 replaced by one round of NK from remaining stock; delayed Hi-Kay for 70 ha replaced 1:1 by Mix B; RP only broadcast on the soil surface (Agro 1/2025)
+[spraying] Circle & path spraying May–Sep 2026: 66.00 of 4,566.21 ha programme (3.0 rounds a year), 1.45%, 0.04 rounds: very long delay. Circles still generally acceptable, mainly a few broadleaf shrubs such as Ageratum; palm base mounds help keep circles weed-free; some areas need circle spraying (field 2007). Battery knapsack sprayers, low-volume nozzle, pure glyphosate (PA 2/2026)
+[spraying] Selective spraying May–Sep 2026: 1,783.88 of 4,566.21 ha (39%; table 39.07), 1.17 rounds; target over 5 months 42% to 50%; progress not satisfactory. Flowering broadleaf weeds need intervals of not more than 4 months; many patches of mature flowering broadleaf weeds, and Lalang, Stenochlaena, Lantana. Garlon 250 by motorised mist blower on Clidemia hirta, lantana, wild brinjal, bitter gourd; pure Ally in hedyotis, ageratum, broadleaf areas and Nephrolepis. Kill far from complete, many patches untouched; check sprayer calibration and train sprayers (PA 2/2026)
+[spraying] Weeding cost May–Sep 2026: RM70.22/ha, 40% below the RM116.88/ha budget, consistent with the delayed work; 11 contract workers (also spray at Bukit Senorang) (PA 2/2026)
+[spraying] Circle and path spraying FY2025/26: 2,853.50 of 4,566.21 ha (1.87 of 3.0 rounds, 62%), delayed; circles generally weed-free and acceptable, helped by mounding. Battery knapsack, low-volume nozzle, pure glyphosate; 5.0 ha/day at RM15/ha = RM75/day. Cost RM85.36/ha vs RM108.04/ha (PA 1/2026)
+[spraying] Selective spraying FY2025/26: 3,898.00 of 4,566.21 ha (2.56 rounds, 85%); delay in field 2006. Mist blower with Garlon 250 for woody weeds (Clidemia, lantana, wild brinjal, bitter gourd), rotated with pure Ally for Hedyotis and Ageratum. Cost RM90.25/ha (budget RM117.25) (PA 1/2026)
+[spraying] Weeding cost FY2025/26: RM171.55/ha (Table 6 RM175.61) vs RM225.29/ha, 24% below because some rounds were delayed or skipped. Weeding contracted out to 13 workers who also spray Bukit Senorang (PA 1/2026)
 [spraying] Ground vegetation (May 2026 visit): Improved: soft grasses and Nephrolepis about 50% each. Undesirable species: wild bitter gourd, Clidemia hirta, Asystasia, Tetracera indica, Stenochlaena palustris, Dicranopteris linearis. Most vacant points overgrown. Fewer incomplete kills than in Dec 2025 (Agro 1/2026)
+[pests] Rats May–Sep 2026: No rat baiting recorded to Sep 2026 (Table 12 blank); some rat damage on fruit bunches seen at the Dec 2026 visit, not very extensive (PA 2/2026)
+[pests] Barn owls Sep 2026: Occupancy generally low (25.60%–37.10% by field); P2007 occupied units (35) exceed boxes (33), not verified. Keep accurate occupancy and box-cleaning records; no justification to add boxes (PA 2/2026)
+[pests] Bagworm May–Sep 2026: No treatment recorded (Table 14 blank); no significant signs of bagworm at the Dec 2026 visit (PA 2/2026)
+[pests] Pest & disease cost May–Sep 2026: RM111.94/ha, 64% over the RM68.22/ha budget; on the high side as Ganoderma mounding is charged to soil conservation (PA 2/2026)
 [pests] Ganoderma census Apr 2026: 15,664 infected palms (7.75% of 202,163 standing) plus 22,642 dead; 17.04% if dead palms counted as Ganoderma; considered high. Mounding recommended for the remaining palms (PA 1/2026)
 [pests] Rat damage census Jan–Mar 2026: Q1 census covered only 850.35 of 1,522.07 ha (55.86%); at this pace the full census takes up to 6 months. Baiting began Apr 2026; finish the census first, group all blocks over 10%, bait in one direction (Agro 1/2026)
-[pests] Rat control FY2025/26 (May 2025–Apr 2026) (PA): No serious rat attack and no treatment; no serious fresh damage seen in Jun 2026. Census every 3 months, bait above 10%. Cost RM1.23/ha vs RM74.69/ha (PA 1/2026)
+[pests] Rat control FY2025/26 (PA): No serious rat attack and no treatment; no serious fresh damage seen in Jun 2026. Census every 3 months, bait above 10%. Cost RM1.23/ha vs RM74.69/ha (PA 1/2026)
 [pests] Barn owls May–Jun 2025: 137 boxes, 41% occupied (low); no cleaning in FY2025/26, planned May 2026 (Agro 1/2026)
-[pests] Bagworm FY2025/26 (May 2025–Apr 2026): No new outbreak; old damage only. Cost RM24.97/ha vs RM27.81/ha (treatment in the early months). Stay vigilant; neighbouring estates had severe attacks (PA 1/2026 · Agro 1/2026)
-[harvesting] Harvesting FY2025/26 (May 2025–Apr 2026): Contracted out (Purple Lavender, 55 harvesters on 1,391.30 ha); 62 harvesters, 1 per 25 ha (optimum 1:22, 69 harvesters); 13 pruners can help at peak. Interval 13–16 days; rounds 23.70–24.00 vs budget 24. Keep the interval under 15 days (PA 1/2026)
-[harvesting] Harvesting cost FY2025/26 (May 2025–Apr 2026): RM84.45/t FFB vs RM87.41/t budget; contract system the main contributor (PA 1/2026)
+[pests] Bagworm FY2025/26: No new outbreak; old damage only. Cost RM24.97/ha vs RM27.81/ha (treatment in the early months). Stay vigilant; neighbouring estates had severe attacks (PA 1/2026 · Agro 1/2026)
+[harvesting] Harvesting Sep 2026: 70 harvesters (cutter, carrier, MTG driver), 8 more than last visit, 1 per 22 ha; 5 groups of 12–16. Contractor Purple Lavender on 1,391.30 ha: 69 workers required, 52 actual. 5 mini tractors on 1,522 ha (304 ha each), 57 workers; 28.32 t/day per machine, 3.92 t/day per harvester (may not be accurate as helpers/drivers not counted). Interval about 10–13 days; quality satisfactory, isolated loose fruits; harvesters' paths (50% of interrows) heavily compacted (PA 2/2026)
+[harvesting] Harvesting cost May–Sep 2026: RM85.84/t FFB vs RM77.18/t budget (11% higher), acceptable; contract harvesting & collection RM53.22/t vs RM27.50/t (PA 2/2026)
+[harvesting] Harvesting FY2025/26: Contracted out (Purple Lavender, 55 harvesters on 1,391.30 ha); 62 harvesters, 1 per 25 ha (optimum 1:22, 69 harvesters); 13 pruners can help at peak. Interval 13–16 days; rounds 23.70–24.00 vs budget 24. Keep the interval under 15 days (PA 1/2026)
+[harvesting] Harvesting cost FY2025/26: RM84.45/t FFB vs RM87.41/t budget; contract system the main contributor (PA 1/2026)
 [harvesting] Crop recovery (May 2026 visit): Overripe bunches down since Dec 2025 but still 8–15%; loose fruit, overnight and leftover bunches improved; loose fruit quality better. Train harvesters to strip loose fruit from overripe bunches (Agro 1/2026)
-[yield] Estate FFB FY2025/26 (May 2025–Apr 2026): 34,259.92 t, 22.51 t/ha vs budget 30,453 t / 20.01 t/ha (+13%); FY2024/25 33,942.99 t, 22.30 t/ha. OER 19.42%, KER 3.35% (PA 1/2026)
+[yield] Estate FFB May–Sep 2026: 13,180.56 t vs 20,935 t budget to date (37% below) and 21,346.72 t same period last year; 8.65 t/ha vs 13.75 budget and 14.02 last year; annual budget 36,259 t (23.82 t/ha). OER 19.10%; ABW 19.57 kg vs 20.76 kg; 667,343 bunches (last-year bunches printed "102,8337") (PA 2/2026)
+[yield] Estate FFB FY2025/26: 34,259.92 t, 22.51 t/ha vs budget 30,453 t / 20.01 t/ha (+13%); FY2024/25 33,942.99 t, 22.30 t/ha. OER 19.42%, KER 3.35% (PA 1/2026)
 [yield] Estate FFB Jan–Apr 2026: 4.58 t/ha vs 5.88 t/ha in Jan–Apr 2025 (-22%) (Agro 1/2026)
+[field] Palm mounding to Sep 2026: 136,093 palms on 1,361.59 ha, RM979,869.60 at RM7.20/palm (text 6.8.2 says RM7.10); recent P2007 work not to SOP. Soil & water conservation cost RM90.43/ha, 51% of RM176.52/ha budget (PA 2/2026)
+[field] Roads & compaction (Dec 2026 visit): Main roads passable; collection roads grassy and practically non-functional. MTG runs on harvesters' paths on alternate interrows (50% of rows), now heavily compacted, limiting feeder roots and fertiliser and moisture uptake. Roads cost RM7.81/ha (backhoe maintenance, crusher-run patching) (PA 2/2026)
+[field] Drains May–Sep 2026: Acceptable except the low-lying Serting River area, to be desilted after the flood; cost RM3.10/ha (20% of RM14.77/ha) as no desilting was done (PA 2/2026)
+[field] Boundary May–Sep 2026: RM11.44/ha (Table 7: RM11.45/ha): bushes cleared and boundary ditch beside the Felda settlement deepened (PA 2/2026)
+[field] Area Sep 2026: 1,522.07 ha planted, all mature (94.0% of 1,618.73 ha granted); no change since the last visit; no replanting in the next 2 financial years (PA 2/2026)
 [field] Palm census Jul 2024: 207,351 palms, 136 SPH (previous 142); new census requested. 72% of palms aged 20–25 (Agro 1/2026)
-[field] De-silting FY2025/26 (May 2025–Apr 2026): None in FY2024/25 or FY2025/26; annual de-silting advised for low-lying flood-prone and silty areas, especially along the Serting River (PA 1/2026 · Agro 1/2026)
-[field] Mounding FY2025/26 (May 2025–Apr 2026): 64,543 palms on 598.89 ha at RM7.20 = RM464,709 (RM450/ha, unbudgeted). Agro: 106,857 palms mounded (52.8%), mostly with improper slant-cut trenches despite briefings (PA 1/2026 · Agro 1/2026)
+[field] De-silting FY2025/26: None in FY2024/25 or FY2025/26; annual de-silting advised for low-lying flood-prone and silty areas, especially along the Serting River (PA 1/2026 · Agro 1/2026)
+[field] Mounding FY2025/26: 64,543 palms on 598.89 ha at RM7.20 = RM464,709 (RM450/ha, unbudgeted). Agro: 106,857 palms mounded (52.8%), mostly with improper slant-cut trenches despite briefings (PA 1/2026 · Agro 1/2026)
 [field] Silty subsoil: Substantial areas have silty subsoil: poor drainage, aeration and vigour (pale green to yellowish palms); compost or EFB would help but slant trenches leave less interrow space (Agro 1/2026)
-[field] Roads FY2025/26 (May 2025–Apr 2026): No lateriting; backhoe maintenance RM82,850 (RM54.43/ha); grading RM1,352; culverts RM2,701. Prioritise motor-grader grading (PA 1/2026)
+[field] Roads FY2025/26: No lateriting; backhoe maintenance RM82,850 (RM54.43/ha); grading RM1,352; culverts RM2,701. Prioritise motor-grader grading (PA 1/2026)
+[pruning] Pruning May–Sep 2026: Rounds 1 and 2 100% on all 1,522.07 ha (programme 6,088.28 ha, 4.0 rounds paid a year); quality satisfactory, no hanging dried fronds except on Ganoderma palms; improve frond stacking, fronds found in palm circles. Cost RM105.98/ha, 30% above RM81.66/ha budget; 10 pruners (19 required) (PA 2/2026)
 
 BLOCK P2005 (483.03 ha, planted 2005, Mature)
-Manuring progress (May 2025–Apr 2026 (FY2025/26; no FY2026/27 progress printed yet)):
-  - Compost: 264% — 12,746.86 of 4,826.50 t · 26.39 t/ha (PA 1/2026)
-Spraying progress (May 2025–Apr 2026 (FY2025/26; no FY2026/27 progress printed yet)):
-  - Circle & path spraying: 100% — 3.00 of 3 rounds · 1,439.76 of 1,439.76 ha (PA 1/2026)
-  - Selective spraying: 100% — 3.00 of 3 rounds · 1,439.76 of 1,439.76 ha (PA 1/2026)
+Manuring progress (May–Sep 2026 (FY2026/27)):
+  - Compost: 88.4% — 9,505.58 of 10,747.83 t (PA 2/2026)
+Spraying progress (May–Sep 2026 (FY2026/27)):
+  - Circle & path spraying: 4.6% — 66.00 of 1,449.09 ha · 0.33 rounds (PA 2/2026)
+  - Selective spraying: 58.9% — 854.07 of 1,449.09 ha · 2.00 rds · target 42–50% (PA 2/2026)
+Manuring progress:
+  - Compost FY2025/26 (PA): 12,746.86 t applied vs 4,826.50 t programme, 264% (26.39 t/ha) (PA 1/2026)
 Spraying & weeding:
-  - Weeding rounds FY2025/26 (May 2025–Apr 2026) (Agro): Interrow rounds 1–3 all 100%; circle rounds 1 and 2 100%, round 3 blank (as printed; differs from the PA circle figures) (Agro 1/2026)
+  - Weeding rounds FY2025/26 (Agro): Interrow rounds 1–3 all 100%; circle rounds 1 and 2 100%, round 3 blank (as printed; differs from the PA circle figures) (Agro 1/2026)
+  - Spraying FY2025/26 (PA): Circle & path: 1,439.76 of 1,439.76 ha, 100%, 3.00 of 3 rounds | Selective: 1,439.76 of 1,439.76 ha, 100%, 3.00 of 3 rounds (PA 1/2026)
 Pests & diseases:
+  - Barn owls Sep 2026: Sep 2026: 35 boxes of 48 required; 13 occupied last month, 37.10% occupancy (PA 2/2026)
   - Ganoderma census Apr 2026: 4,995 infected palms (8.20% of 60,913 standing) and 10,115 dead palms (18%); 21.27% of 71,028 palms planted if dead palms are counted as Ganoderma; 55,918 healthy; 127 SPH (PA 1/2026)
   - Barn owl occupancy May–Jun 2025: 64 boxes, 37% occupied (census May–Jun 2025); no box cleaning in FY2025/26, planned May 2026 (Agro 1/2026)
 Yield:
-  - FFB yield FY2020/21–FY2025/26 (2021–2026): t/ha by FY: 24.26, 16.70, 23.55, 14.50, 20.78, 19.34 (Agro 1/2026)
-  - FFB yield FY2025/26 (May 2025–Apr 2026): 19.34 t/ha vs 20.78 t/ha in FY2024/25; lowest field (Agro 1/2026)
+  - FFB yield FY2020/21–FY2025/26: t/ha by FY: 24.26, 16.70, 23.55, 14.50, 20.78, 19.34 (Agro 1/2026)
+  - FFB yield FY2025/26: 19.34 t/ha vs 20.78 t/ha in FY2024/25; lowest field (Agro 1/2026)
   - FFB yield Jan–Apr 2026: 3.59 t/ha vs 5.53 t/ha in Jan–Apr 2025 (-35%); estate 4.58 vs 5.88 t/ha (-22%) (Agro 1/2026)
   - FFB yield May–Nov 2025: 14.02 t/ha vs 14.07 t/ha in May–Nov 2024 (0%) (Agro 2/2025 visit)
 Harvesting:
-  - Harvester output Oct 2025: 3.09 t per man-day at RM31.00/t, earning RM89.94 a day (PA 1/2026)
-  - Harvesting rounds FY2025/26 (May 2025–Apr 2026): 3.00 rounds in Apr 2026; 24.00 rounds for the year (budget 24); interval 13-15 days (PA 1/2026)
-  - Harvesting interval by month FY2025/26 (May 2025–Apr 2026): Days, May to Apr: 10-14 · 10 · 11-13 · 20-26 · 15-20 · 10-13 · 19.22 (as printed) · 10-13 · 10-12 · 12-15 · 12-14 · 8-12. Long intervals Aug–Sep 2025 from peak crop; Nov–Dec 2025 from rain and floods in P07 (Agro 1/2026)
+  - Harvesting rounds May–Sep 2026: 3 rounds in Sep 2026; 15.8 rounds to date (FY2026/27); interval 10–11 days (PA 2/2026)
+  - Harvester output Sep 2026: 3.09 t per man-day at RM31/t, earning RM89.94 a day (same figures as PA 1/2026 printed for Oct 2025) (PA 2/2026)
+  - Harvesting rounds FY2025/26: 3.00 rounds in Apr 2026; 24.00 rounds for the year (budget 24); interval 13-15 days (PA 1/2026)
+  - Harvesting interval by month FY2025/26: Days, May to Apr: 10-14 · 10 · 11-13 · 20-26 · 15-20 · 10-13 · 19.22 (as printed) · 10-13 · 10-12 · 12-15 · 12-14 · 8-12. Long intervals Aug–Sep 2025 from peak crop; Nov–Dec 2025 from rain and floods in P07 (Agro 1/2026)
 Pruning:
-  - Progressive pruning FY2025/26 (May 2025–Apr 2026): Rounds 1–4 each 100% of 479.92 ha (programme 1,919.7 ha); Agro: 1st and 2nd half both 100%, four rounds achieved (PA 1/2026 · Agro 1/2026)
+  - Progressive pruning May–Sep 2026: FY2026/27 to Sep 2026: rounds 1 and 2 each 483.03 ha, 100%; programme 1,932.12 ha (4.0 rounds paid for the year); quality satisfactory (PA 2/2026)
+  - Progressive pruning FY2025/26: Rounds 1–4 each 100% of 479.92 ha (programme 1,919.7 ha); Agro: 1st and 2nd half both 100%, four rounds achieved (PA 1/2026 · Agro 1/2026)
 Field:
-  - Palm base mounding FY2025/26 (May 2025–Apr 2026): 52,035 palms on 479.92 ha (100% of field 2005) at RM7.20 per palm, RM374,652 (PA). Agro Table 13: 52,014 of 60,913 palms (85%) (PA 1/2026 · Agro 1/2026)
+  - Palm mounding to Sep 2026: Cumulative from start to Sep 2026: 52,035 palms on 479.92 ha at RM7.20 per palm, RM374,652.00; earlier practice in P2005 was in line with the recommendation (PA 2/2026)
+  - Palm base mounding FY2025/26: 52,035 palms on 479.92 ha (100% of field 2005) at RM7.20 per palm, RM374,652 (PA). Agro Table 13: 52,014 of 60,913 palms (85%) (PA 1/2026 · Agro 1/2026)
   - Palm census Jul 2024: 60,913 palms; stand 131 previously, 126 now (last census Jul 2024; new census requested) (Agro 1/2026)
-  - Area Apr 2026: 483.03 ha, 126 SPH (PA area statement); all mature, no replanting in the next two financial years (PA 1/2026)
+  - Area Sep 2026: 483.03 ha, 31.7% of the planted area; no change since the last visit; no replanting in the next 2 financial years. Stand 126 SPH in the Apr 2026 area statement (PA 1/2026) (PA 2/2026 · PA 1/2026)
 
 BLOCK P2006 (614.23 ha, planted 2006, Mature)
-Manuring progress (May 2025–Apr 2026 (FY2025/26; no FY2026/27 progress printed yet)):
-  - Compost: 134% — 8,245.76 of 6,143.60 t · 13.42 t/ha (PA 1/2026)
-Spraying progress (May 2025–Apr 2026 (FY2025/26; no FY2026/27 progress printed yet)):
-  - Circle & path spraying: 33% — 1.50 of 3 rounds · 921.35 of 1,842.69 ha (PA 1/2026)
-  - Selective spraying: 64% — 1.93 of 3 rounds · 1,183.81 of 1,842.69 ha (PA 1/2026)
+Manuring progress (May–Sep 2026 (FY2026/27)):
+  - Compost: 61.2% — 8,340.60 of 13,618.12 t (PA 2/2026)
+Spraying progress (May–Sep 2026 (FY2026/27)):
+  - Circle & path spraying: 0% — 0 of 1,842.69 ha · not started (PA 2/2026)
+  - Selective spraying: 32.7% — 601.84 of 1,842.69 ha · 1.00 rds · target 42–50% (PA 2/2026)
+Manuring progress:
+  - Compost FY2025/26 (PA): 8,245.76 t applied vs 6,143.60 t programme, 134% (13.42 t/ha) (PA 1/2026)
 Spraying & weeding:
-  - Weeding rounds FY2025/26 (May 2025–Apr 2026) (Agro): Interrow rounds 1–3 all 100%; circle rounds 1 and 2 100%, round 3 blank (as printed; differs from the PA circle figures) (Agro 1/2026)
+  - Weeding rounds FY2025/26 (Agro): Interrow rounds 1–3 all 100%; circle rounds 1 and 2 100%, round 3 blank (as printed; differs from the PA circle figures) (Agro 1/2026)
   - Selective spraying delayed: Field 2006 at only 1.93 rounds (64%); estate delayed it deliberately based on interrow condition, but broadleaf weeds are regenerating, especially in field 2006, and need interrow spraying (PA 1/2026)
   - Circle spraying 2006: Only 1.50 rounds (33%); PA notes some circle spraying was intentionally omitted where circles were clean (PA 1/2026)
+  - Spraying FY2025/26 (PA): Circle & path: 921.35 of 1,842.69 ha, 33%, 1.50 of 3 rounds | Selective: 1,183.81 of 1,842.69 ha, 64%, 1.93 of 3 rounds (PA 1/2026)
 Pests & diseases:
+  - Barn owls Sep 2026: Sep 2026: 39 boxes of 61 required; 10 occupied last month, 25.60% occupancy (PA 2/2026)
   - Ganoderma census Apr 2026: 5,915 infected palms (7.01% of 84,365 standing) and 6,541 dead palms (8%); 13.70% of 90,906 palms planted if dead palms are counted as Ganoderma; 78,450 healthy; 137 SPH (PA 1/2026)
   - Barn owl occupancy May–Jun 2025: 50 boxes, 46% occupied (census May–Jun 2025); no box cleaning in FY2025/26, planned May 2026 (Agro 1/2026)
 Yield:
-  - FFB yield FY2020/21–FY2025/26 (2021–2026): t/ha by FY: 25.90, 19.71, 25.62, 18.19, 23.40, 25.69 (Agro 1/2026)
-  - FFB yield FY2025/26 (May 2025–Apr 2026): 25.69 t/ha vs 23.40 t/ha in FY2024/25; best field (Agro 1/2026)
+  - FFB yield FY2020/21–FY2025/26: t/ha by FY: 25.90, 19.71, 25.62, 18.19, 23.40, 25.69 (Agro 1/2026)
+  - FFB yield FY2025/26: 25.69 t/ha vs 23.40 t/ha in FY2024/25; best field (Agro 1/2026)
   - FFB yield Jan–Apr 2026: 5.11 t/ha vs 6.17 t/ha in Jan–Apr 2025 (-17%); estate 4.58 vs 5.88 t/ha (-22%) (Agro 1/2026)
   - FFB yield May–Nov 2025: 18.54 t/ha vs 15.99 t/ha in May–Nov 2024 (16%) (Agro 2/2025 visit)
 Harvesting:
-  - Harvester output Oct 2025: 3.38 t per man-day at RM32.00/t, earning RM95.21 a day (PA 1/2026)
-  - Harvesting rounds FY2025/26 (May 2025–Apr 2026): 2.70 rounds in Apr 2026; 23.70 rounds for the year (budget 24); interval 14-16 days (PA 1/2026)
-  - Harvesting interval by month FY2025/26 (May 2025–Apr 2026): Days, May to Apr: 10-13 · 10-11 · 10-12 · 18-23 · 18-23 · 10-13 · 17-21 · 17-21 · 9-11 · 12-15 · 9-12 · 9-11. Long intervals Aug–Sep 2025 from peak crop; Nov–Dec 2025 from rain and floods in P07 (Agro 1/2026)
+  - Harvesting rounds May–Sep 2026: 2.9 rounds in Sep 2026; 15.6 rounds to date (FY2026/27); interval 10–12 days (PA 2/2026)
+  - Harvester output Sep 2026: 3.38 t per man-day at RM32/t, earning RM95.21 a day (same figures as PA 1/2026 printed for Oct 2025) (PA 2/2026)
+  - Harvesting rounds FY2025/26: 2.70 rounds in Apr 2026; 23.70 rounds for the year (budget 24); interval 14-16 days (PA 1/2026)
+  - Harvesting interval by month FY2025/26: Days, May to Apr: 10-13 · 10-11 · 10-12 · 18-23 · 18-23 · 10-13 · 17-21 · 17-21 · 9-11 · 12-15 · 9-12 · 9-11. Long intervals Aug–Sep 2025 from peak crop; Nov–Dec 2025 from rain and floods in P07 (Agro 1/2026)
 Pruning:
-  - Progressive pruning FY2025/26 (May 2025–Apr 2026): Rounds 1–4 each 100% of 614.23 ha (programme 2,456.9 ha); Agro: 1st and 2nd half both 100%, four rounds achieved (PA 1/2026 · Agro 1/2026)
+  - Progressive pruning May–Sep 2026: FY2026/27 to Sep 2026: rounds 1 and 2 each 614.23 ha, 100%; programme 2,456.92 ha (4.0 rounds paid for the year); quality satisfactory (PA 2/2026)
+  - Progressive pruning FY2025/26: Rounds 1–4 each 100% of 614.23 ha (programme 2,456.9 ha); Agro: 1st and 2nd half both 100%, four rounds achieved (PA 1/2026 · Agro 1/2026)
 Field:
-  - Palm base mounding FY2025/26 (May 2025–Apr 2026): 12,508 palms on 118.97 ha at RM7.20 per palm, RM90,057; PA text says 90% of field 2006. Agro Table 13 prints 54,843 of 84,365 palms (65%) — the two reports differ (PA 1/2026 · Agro 1/2026)
+  - Palm mounding to Sep 2026: Cumulative from start to Sep 2026: 76,687 palms on 617.68 ha at RM7.20 per palm, RM552,146.40 (617.68 ha is more than the 614.23 ha field area, as printed) (PA 2/2026)
+  - Palm base mounding FY2025/26: 12,508 palms on 118.97 ha at RM7.20 per palm, RM90,057; PA text says 90% of field 2006. Agro Table 13 prints 54,843 of 84,365 palms (65%) — the two reports differ (PA 1/2026 · Agro 1/2026)
   - Palm census Jul 2024: 84,466 palms; stand 144 previously, 137 now (last census Jul 2024; new census requested) (Agro 1/2026)
-  - Area Apr 2026: 614.23 ha, 137 SPH (PA area statement); all mature, no replanting in the next two financial years (PA 1/2026)
+  - Area Sep 2026: 614.23 ha, 40.4% of the planted area; no change since the last visit; no replanting in the next 2 financial years. Stand 137 SPH in the Apr 2026 area statement (PA 1/2026) (PA 2/2026 · PA 1/2026)
+  - Roads (Dec 2026 visit): Harvester path compacted and damaged by farm tractors; collection road to be laterited in field 2006 (photos) (PA 2/2026)
 Other:
   - Compost placement (Jun 2026 visit): Compost placed between two palms in the frond-stacking row in 2006H (photo) (PA 1/2026)
 
 BLOCK P2007 (424.81 ha, planted 2007, Mature)
-Manuring progress (May 2025–Apr 2026 (FY2025/26; no FY2026/27 progress printed yet)):
-  - Compost: 75% — 2,834.42 of 3,787.48 t · 9.38 t/ha (PA 1/2026)
-Spraying progress (May 2025–Apr 2026 (FY2025/26; no FY2026/27 progress printed yet)):
-  - Circle & path spraying: 39% — 1.16 of 3 rounds · 492.39 of 1,274.43 ha (PA 1/2026)
-  - Selective spraying: 100% — 3.00 of 3 rounds · 1,274.43 of 1,274.43 ha (PA 1/2026)
+Spraying progress (May–Sep 2026 (FY2026/27)):
+  - Circle & path spraying: 0% — 0% printed · text: no work done (PA 2/2026)
+  - Selective spraying: 25.7% — 327.97 of 1,274.43 ha · 1.00 rds · target 42–50% (PA 2/2026)
 Manuring progress:
-  - Manuring delayed by floods FY2025/26 (May 2025–Apr 2026): Fertiliser application in flood-prone low-lying P07A, B, C, D, E, F, G and K delayed by flooding Nov 2025–Feb 2026; estate expected to finish by end Jun 2026 (Agro 1/2026)
+  - Manuring delayed by floods FY2025/26: Fertiliser application in flood-prone low-lying P07A, B, C, D, E, F, G and K delayed by flooding Nov 2025–Feb 2026; estate expected to finish by end Jun 2026 (Agro 1/2026)
   - Sub-soil application: Sub-soil fertiliser application practised in flood-prone areas, mainly P07 plantings (131.52 ha); EMDEK spreader elsewhere (Agro 1/2026)
+  - Compost FY2025/26 (PA): 2,834.42 t applied vs 3,787.48 t programme, 75% (9.38 t/ha) (PA 1/2026)
 Spraying & weeding:
-  - Weeding rounds FY2025/26 (May 2025–Apr 2026) (Agro): Interrow rounds 1–3 all 100%; circle rounds 1 and 2 100%, round 3 blank (as printed; differs from the PA circle figures) (Agro 1/2026)
+  - Circle & path spraying May–Sep 2026: FY2026/27 to Sep 2026: programme 1,274.43 ha (3.00 rounds on 424.81 ha); table lists 66.00 ha completed but 0% and 0 rounds, and the text says no work done yet (as printed). Some areas in field 2007 needed circle spraying (PA 2/2026)
+  - Weeding rounds FY2025/26 (Agro): Interrow rounds 1–3 all 100%; circle rounds 1 and 2 100%, round 3 blank (as printed; differs from the PA circle figures) (Agro 1/2026)
   - Circle spraying due (Jun 2026 visit): Areas due for circle spraying seen in field 2007, delayed (PA 1/2026)
+  - Spraying FY2025/26 (PA): Circle & path: 492.39 of 1,274.43 ha, 39%, 1.16 of 3 rounds | Selective: 1,274.43 of 1,274.43 ha, 100%, 3.00 of 3 rounds (PA 1/2026)
+  - Weed control quality (Dec 2026 visit): Woody weeds only half-killed in field 2007 (photo); estate-wide, kill of target weeds was far from complete (PA 2/2026)
 Pests & diseases:
+  - Barn owls Sep 2026: Sep 2026: 33 boxes of 42 required; 35 occupied last month, 36.40% occupancy; reported occupied units (35) exceed the 33 boxes available, so occupancy is not verified and records must be checked (PA 2/2026)
   - Ganoderma census Apr 2026: 4,754 infected palms (8.36% of 56,885 standing) and 5,986 dead palms (11%); 17.08% of 62,871 palms planted if dead palms are counted as Ganoderma; 52,131 healthy; 134 SPH (PA 1/2026)
   - Barn owl occupancy May–Jun 2025: 23 boxes, 41% occupied (census May–Jun 2025); no box cleaning in FY2025/26, planned May 2026 (Agro 1/2026)
 Yield:
-  - FFB yield FY2020/21–FY2025/26 (2021–2026): t/ha by FY: 24.34, 20.10, 23.96, 15.82, 22.45, 22.06 (Agro 1/2026)
-  - FFB yield FY2025/26 (May 2025–Apr 2026): 22.06 t/ha vs 22.45 t/ha in FY2024/25 (Agro 1/2026)
+  - FFB yield FY2020/21–FY2025/26: t/ha by FY: 24.34, 20.10, 23.96, 15.82, 22.45, 22.06 (Agro 1/2026)
+  - FFB yield FY2025/26: 22.06 t/ha vs 22.45 t/ha in FY2024/25 (Agro 1/2026)
   - FFB yield Jan–Apr 2026: 4.96 t/ha vs 5.56 t/ha in Jan–Apr 2025 (-11%); estate 4.58 vs 5.88 t/ha (-22%) (Agro 1/2026)
   - FFB yield May–Nov 2025: 15.05 t/ha vs 15.57 t/ha in May–Nov 2024 (-3%) (Agro 2/2025 visit)
 Harvesting:
-  - Harvester output Oct 2025: 3.06 t per man-day at RM32.00/t, earning RM91.36 a day (PA 1/2026)
-  - Harvesting rounds FY2025/26 (May 2025–Apr 2026): 2.90 rounds in Apr 2026; 24.00 rounds for the year (budget 24); interval 13-15 days (PA 1/2026)
-  - Harvesting interval by month FY2025/26 (May 2025–Apr 2026): Days, May to Apr: 10-11 · 13-15 · 15-16 · 13-15 · 19-22 · 10-12 · 16-20 · 20-26 · 11-13 · 12-14 · 11-13 · 8-10. Long intervals Aug–Sep 2025 from peak crop; Nov–Dec 2025 from rain and floods in P07 (Agro 1/2026)
+  - Harvesting rounds May–Sep 2026: 3 rounds in Sep 2026; 14 rounds to date (FY2026/27); interval 10–13 days (PA 2/2026)
+  - Harvester output Sep 2026: 3.06 t per man-day at RM32/t, earning RM91.36 a day (same figures as PA 1/2026 printed for Oct 2025) (PA 2/2026)
+  - Harvesting rounds FY2025/26: 2.90 rounds in Apr 2026; 24.00 rounds for the year (budget 24); interval 13-15 days (PA 1/2026)
+  - Harvesting interval by month FY2025/26: Days, May to Apr: 10-11 · 13-15 · 15-16 · 13-15 · 19-22 · 10-12 · 16-20 · 20-26 · 11-13 · 12-14 · 11-13 · 8-10. Long intervals Aug–Sep 2025 from peak crop; Nov–Dec 2025 from rain and floods in P07 (Agro 1/2026)
 Pruning:
-  - Progressive pruning FY2025/26 (May 2025–Apr 2026): Rounds 1–4 each 100% of 424.81 ha (programme 1,699.2 ha); Agro: 1st and 2nd half both 100%, four rounds achieved (PA 1/2026 · Agro 1/2026)
+  - Progressive pruning May–Sep 2026: FY2026/27 to Sep 2026: rounds 1 and 2 each 424.81 ha, 100%; programme 1,699.24 ha (4.0 rounds paid for the year); quality satisfactory (PA 2/2026)
+  - Progressive pruning FY2025/26: Rounds 1–4 each 100% of 424.81 ha (programme 1,699.2 ha); Agro: 1st and 2nd half both 100%, four rounds achieved (PA 1/2026 · Agro 1/2026)
 Field:
-  - Palm base mounding FY2025/26 (May 2025–Apr 2026): Not yet mounded; recommended for the next financial year (FY2026/27) (PA 1/2026 · Agro 1/2026)
+  - Palm mounding to Sep 2026: Cumulative from start to Sep 2026: 7,371 palms on 263.99 ha at RM7.20 per palm, RM53,071.20. Recent work not in line with the recommended SOP: hole dug too close to the palm base, in the wrong place and direction; correct method demonstrated to the estate team; obtain the Agronomist's recommendation and supervise closely (PA 2/2026)
+  - Palm base mounding FY2025/26: Not yet mounded; recommended for the next financial year (FY2026/27) (PA 1/2026 · Agro 1/2026)
   - Palm census Jul 2024: 61,972 palms; stand 142 previously, 146 now (last census Jul 2024; new census requested) (Agro 1/2026)
-  - Area Apr 2026: 424.81 ha, 146 SPH (PA area statement); all mature, no replanting in the next two financial years (PA 1/2026)
+  - Area Sep 2026: 424.81 ha, 27.9% of the planted area; no change since the last visit; no replanting in the next 2 financial years. Stand 146 SPH in the Apr 2026 area statement (PA 1/2026) (PA 2/2026 · PA 1/2026)
 
 BLOCK P05A (35.54 ha, planted 2005, Mature)
 Manuring progress:
-  - Compost FY2025/26 (May 2025–Apr 2026): 755.08 t on 35.54 ha, 21 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
-Fertiliser programme (this year) FY2026/27:
+  - Compost FY2025/26: 755.08 t on 35.54 ha, 21 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
+Fertiliser programme (this year) 2027:
   - May: Mix A 2,000 g/palm (Agro 1/2026)
   - Aug: Mix A 2,000 g/palm (Agro 1/2026)
   - Oct: Mix A 2,000 g/palm (Agro 1/2026)
   - Feb: Mix A 2,000 g/palm (Agro 1/2026)
   - Total: 8,000 g/palm per year (Mix A 8,000 g) (Agro 1/2026)
   - Note: 4,247 palms, 119 SPH, 35.54 ha; 33.98 t of fertiliser for the year. Compost 10 t/ha in May 2026 (Agro 1/2026)
+Fertiliser programme (previous year) 2026:
+  - May: Mix B 2,000 g/palm (Agro 1/2025)
+  - Aug: Mix B 2,000 g/palm (Agro 1/2025)
+  - Oct: Mix B 2,000 g/palm (Agro 1/2025)
+  - Jan: RP 1,500 g/palm (Agro 1/2025)
+  - Feb: Mix B 2,000 g/palm (Agro 1/2025)
+  - Note: 35.54 ha, 4,247 palms, 119 SPH. Compost 10.0 t/ha (May). Appendix carries old note "EFB Compost is scheduled to be applied in ..'24" (Agro 1/2025)
 Pests & diseases:
   - Rat damage census Jan 2026: 40% damage (32.54 ha as printed); above the 10% threshold. Baiting started Apr 2026 (Agro 1/2026)
 Yield:
@@ -257,16 +303,23 @@ Nutrients:
 
 BLOCK P05B (37.99 ha, planted 2005, Mature)
 Manuring progress:
-  - Compost FY2025/26 (May 2025–Apr 2026): 729.34 t on 37.99 ha, 19 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
+  - Compost FY2025/26: 729.34 t on 37.99 ha, 19 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
 Spraying & weeding:
   - Ground cover (May 2026 visit): Interrow predominantly soft grasses but sparse, mixed with undesirable weeds (photo) (Agro 1/2026)
-Fertiliser programme (this year) FY2026/27:
+Fertiliser programme (this year) 2027:
   - May: Mix A 2,200 g/palm (Agro 1/2026)
   - Aug: Mix A 2,000 g/palm (Agro 1/2026)
   - Oct: Mix A 2,200 g/palm (Agro 1/2026)
   - Feb: Mix A 2,000 g/palm (Agro 1/2026)
   - Total: 8,400 g/palm per year (Mix A 8,400 g) (Agro 1/2026)
   - Note: 4,397 palms, 116 SPH, 37.99 ha; 36.93 t of fertiliser for the year. Compost 10 t/ha in May 2026 (Agro 1/2026)
+Fertiliser programme (previous year) 2026:
+  - May: Mix B 2,000 g/palm (Agro 1/2025)
+  - Aug: Mix B 2,000 g/palm (Agro 1/2025)
+  - Oct: Mix B 2,000 g/palm (Agro 1/2025)
+  - Jan: RP 1,500 g/palm (Agro 1/2025)
+  - Feb: Mix B 2,000 g/palm (Agro 1/2025)
+  - Note: 37.99 ha, 4,397 palms, 116 SPH. Compost 10.0 t/ha (May). Appendix carries old note "EFB Compost is scheduled to be applied in ..'24" (Agro 1/2025)
 Pests & diseases:
   - Rat damage census Jan 2026: 55% damage; above the 10% threshold. Baiting started Apr 2026 (Agro 1/2026)
 Yield:
@@ -281,14 +334,21 @@ Field:
 
 BLOCK P05C (41.44 ha, planted 2005, Mature)
 Manuring progress:
-  - Compost FY2025/26 (May 2025–Apr 2026): 828.14 t on 41.44 ha, 20 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
-Fertiliser programme (this year) FY2026/27:
+  - Compost FY2025/26: 828.14 t on 41.44 ha, 20 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
+Fertiliser programme (this year) 2027:
   - May: Mix A 2,200 g/palm (Agro 1/2026)
   - Aug: Mix A 2,000 g/palm (Agro 1/2026)
   - Oct: Mix A 2,200 g/palm (Agro 1/2026)
   - Feb: Mix A 2,000 g/palm (Agro 1/2026)
   - Total: 8,400 g/palm per year (Mix A 8,400 g) (Agro 1/2026)
   - Note: 5,191 palms, 125 SPH, 41.44 ha; 43.60 t of fertiliser for the year. Compost 10 t/ha in May 2026 (Agro 1/2026)
+Fertiliser programme (previous year) 2026:
+  - May: Mix B 2,000 g/palm (Agro 1/2025)
+  - Aug: Mix B 2,000 g/palm (Agro 1/2025)
+  - Oct: Mix B 2,000 g/palm (Agro 1/2025)
+  - Jan: RP 1,500 g/palm (Agro 1/2025)
+  - Feb: Mix B 2,000 g/palm (Agro 1/2025)
+  - Note: 41.44 ha, 5,191 palms, 125 SPH. Compost 10.0 t/ha (May). Appendix carries old note "EFB Compost is scheduled to be applied in ..'24" (Agro 1/2025)
 Pests & diseases:
   - Rat damage census Jan 2026: 27% damage; above the 10% threshold. Baiting started Apr 2026 (Agro 1/2026)
 Yield:
@@ -299,20 +359,28 @@ Nutrients:
   - Leaf analysis Jun 2025: N 2.52%, P 0.166%, K 0.96%, Mg 0.30%, Ca 0.60%, B 18.63 ppm (samples received 21 Jun 2025, results 12 Jul 2025) (Agro 1/2026)
 Field:
   - Silty subsoil (May 2026 visit): Subsoil with high silt content (photos): poor drainage and aeration, waterlogging; improve with organic matter through proper frond stacking (Agro 1/2026)
+  - Mounding method (Dec 2026 visit): Correct soil-digging method for mounding was previously done in 2005C (photo) (PA 2/2026)
 
 BLOCK P05D (42.55 ha, planted 2005, Mature)
 Manuring progress:
-  - Compost FY2025/26 (May 2025–Apr 2026): 917.92 t on 42.55 ha, 22 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
+  - Compost FY2025/26: 917.92 t on 42.55 ha, 22 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
 Spraying & weeding:
   - Vacant points (May 2026 visit): Vacant points overgrown with weeds (photos); potential hotspots for undesirable weed spread (Agro 1/2026)
   - Ground cover (May 2026 visit): Interrow predominantly soft grasses but sparse, mixed with undesirable weeds (photo) (Agro 1/2026)
-Fertiliser programme (this year) FY2026/27:
+Fertiliser programme (this year) 2027:
   - May: Mix A 2,000 g/palm (Agro 1/2026)
   - Aug: Mix A 2,000 g/palm (Agro 1/2026)
   - Oct: Mix A 2,000 g/palm (Agro 1/2026)
   - Feb: Mix A 2,000 g/palm (Agro 1/2026)
   - Total: 8,000 g/palm per year (Mix A 8,000 g) (Agro 1/2026)
   - Note: 5,178 palms, 122 SPH, 42.55 ha; 41.42 t of fertiliser for the year. Compost 10 t/ha in May 2026 (Agro 1/2026)
+Fertiliser programme (previous year) 2026:
+  - May: Mix B 2,000 g/palm (Agro 1/2025)
+  - Aug: Mix B 2,000 g/palm (Agro 1/2025)
+  - Oct: Mix B 2,000 g/palm (Agro 1/2025)
+  - Jan: RP 1,500 g/palm (Agro 1/2025)
+  - Feb: Mix B 2,000 g/palm (Agro 1/2025)
+  - Note: 42.55 ha, 5,178 palms, 122 SPH. Compost 10.0 t/ha (May). Appendix carries old note "EFB Compost is scheduled to be applied in ..'24" (Agro 1/2025)
 Pests & diseases:
   - Rat damage census Jan–Mar 2026: Not yet censused by Mar 2026 (Q1 census covered 850.35 of 1,522.07 ha, 55.86%) (Agro 1/2026)
 Yield:
@@ -324,11 +392,11 @@ Nutrients:
 
 BLOCK P05E (31.61 ha, planted 2005, Mature)
 Manuring progress:
-  - Compost FY2025/26 (May 2025–Apr 2026): 606.82 t on 31.61 ha, 19 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
+  - Compost FY2025/26: 606.82 t on 31.61 ha, 19 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
 Spraying & weeding:
   - Ground cover (May 2026 visit): Interrow predominantly soft grasses but sparse, mixed with undesirable weeds (photo) (Agro 1/2026)
   - Palm circle (Jun 2026 visit): Palm circle free of weeds thanks to palm base soil mounding (photo) (PA 1/2026)
-Fertiliser programme (this year) FY2026/27:
+Fertiliser programme (this year) 2027:
   - May: Mix A 2,000 g/palm (Agro 1/2026)
   - Aug: Mix A 2,000 g/palm (Agro 1/2026)
   - Oct: Mix A 2,000 g/palm (Agro 1/2026)
@@ -336,6 +404,13 @@ Fertiliser programme (this year) FY2026/27:
   - Feb: Mix A 2,000 g/palm (Agro 1/2026)
   - Total: 9,000 g/palm per year (Mix A 8,000 g + RP 1,000 g) (Agro 1/2026)
   - Note: 4,039 palms, 128 SPH, 31.61 ha; 36.35 t of fertiliser for the year. Compost 10 t/ha in May 2026 (Agro 1/2026)
+Fertiliser programme (previous year) 2026:
+  - May: Mix B 2,000 g/palm (Agro 1/2025)
+  - Aug: Mix B 2,000 g/palm (Agro 1/2025)
+  - Oct: Mix B 2,000 g/palm (Agro 1/2025)
+  - Jan: RP 1,500 g/palm (Agro 1/2025)
+  - Feb: Mix B 2,000 g/palm (Agro 1/2025)
+  - Note: 31.61 ha, 4,039 palms, 128 SPH. Compost 10.0 t/ha (May). Appendix carries old note "EFB Compost is scheduled to be applied in ..'24" (Agro 1/2025)
 Pests & diseases:
   - Rat damage census Jan–Mar 2026: Not yet censused by Mar 2026 (Q1 census covered 850.35 of 1,522.07 ha, 55.86%) (Agro 1/2026)
 Yield:
@@ -347,8 +422,8 @@ Field:
 
 BLOCK P05F (36.42 ha, planted 2005, Mature)
 Manuring progress:
-  - Compost FY2025/26 (May 2025–Apr 2026): 912.16 t on 36.42 ha, 25 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
-Fertiliser programme (this year) FY2026/27:
+  - Compost FY2025/26: 912.16 t on 36.42 ha, 25 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
+Fertiliser programme (this year) 2027:
   - May: Mix A 2,000 g/palm (Agro 1/2026)
   - Aug: Mix A 2,000 g/palm (Agro 1/2026)
   - Oct: Mix A 2,000 g/palm (Agro 1/2026)
@@ -356,6 +431,13 @@ Fertiliser programme (this year) FY2026/27:
   - Feb: Mix A 2,000 g/palm (Agro 1/2026)
   - Total: 9,000 g/palm per year (Mix A 8,000 g + RP 1,000 g) (Agro 1/2026)
   - Note: 4,624 palms, 127 SPH, 36.42 ha; 41.62 t of fertiliser for the year. Compost 10 t/ha in Jun 2026 (Agro 1/2026)
+Fertiliser programme (previous year) 2026:
+  - May: Mix B 2,250 g/palm (Agro 1/2025)
+  - Aug: Mix B 2,000 g/palm (Agro 1/2025)
+  - Oct: Mix B 2,000 g/palm (Agro 1/2025)
+  - Jan: RP 1,750 g/palm (Agro 1/2025)
+  - Feb: Mix B 2,250 g/palm (Agro 1/2025)
+  - Note: 36.42 ha, 4,624 palms, 127 SPH. Compost 10.0 t/ha (Jun). Appendix carries old note "EFB Compost is scheduled to be applied in ..'24" (Agro 1/2025)
 Pests & diseases:
   - Rat damage census Jan 2026: 35% damage; above the 10% threshold. Baiting started Apr 2026 (Agro 1/2026)
 Yield:
@@ -365,8 +447,8 @@ Nutrients:
 
 BLOCK P05G (42.07 ha, planted 2005, Mature)
 Manuring progress:
-  - Compost FY2025/26 (May 2025–Apr 2026): 974.52 t on 42.07 ha, 23 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
-Fertiliser programme (this year) FY2026/27:
+  - Compost FY2025/26: 974.52 t on 42.07 ha, 23 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
+Fertiliser programme (this year) 2027:
   - May: Mix A 2,000 g/palm (Agro 1/2026)
   - Aug: Mix A 2,000 g/palm (Agro 1/2026)
   - Oct: Mix A 2,000 g/palm (Agro 1/2026)
@@ -374,6 +456,13 @@ Fertiliser programme (this year) FY2026/27:
   - Feb: Mix A 2,000 g/palm (Agro 1/2026)
   - Total: 9,000 g/palm per year (Mix A 8,000 g + RP 1,000 g) (Agro 1/2026)
   - Note: 5,680 palms, 135 SPH, 42.07 ha; 51.12 t of fertiliser for the year. Compost 10 t/ha in Jun 2026 (Agro 1/2026)
+Fertiliser programme (previous year) 2026:
+  - May: Mix B 2,250 g/palm (Agro 1/2025)
+  - Aug: Mix B 2,000 g/palm (Agro 1/2025)
+  - Oct: Mix B 2,000 g/palm (Agro 1/2025)
+  - Jan: RP 1,750 g/palm (Agro 1/2025)
+  - Feb: Mix B 2,250 g/palm (Agro 1/2025)
+  - Note: 42.07 ha, 5,680 palms, 135 SPH. Compost 10.0 t/ha (Jun). Appendix carries old note "EFB Compost is scheduled to be applied in ..'24" (Agro 1/2025)
 Pests & diseases:
   - Rat damage census Jan 2026: 34% damage; above the 10% threshold. Baiting started Apr 2026 (Agro 1/2026)
 Yield:
@@ -383,8 +472,8 @@ Nutrients:
 
 BLOCK P05H (37.37 ha, planted 2005, Mature)
 Manuring progress:
-  - Compost FY2025/26 (May 2025–Apr 2026): 923.74 t on 37.37 ha, 25 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
-Fertiliser programme (this year) FY2026/27:
+  - Compost FY2025/26: 923.74 t on 37.37 ha, 25 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
+Fertiliser programme (this year) 2027:
   - May: Mix A 2,000 g/palm (Agro 1/2026)
   - Aug: Mix A 2,000 g/palm (Agro 1/2026)
   - Oct: Mix A 2,000 g/palm (Agro 1/2026)
@@ -392,6 +481,13 @@ Fertiliser programme (this year) FY2026/27:
   - Feb: Mix A 2,000 g/palm (Agro 1/2026)
   - Total: 9,000 g/palm per year (Mix A 8,000 g + RP 1,000 g) (Agro 1/2026)
   - Note: 5,223 palms, 140 SPH, 37.37 ha; 47.01 t of fertiliser for the year. Compost 10 t/ha in Jun 2026 (Agro 1/2026)
+Fertiliser programme (previous year) 2026:
+  - May: Mix B 2,000 g/palm (Agro 1/2025)
+  - Aug: Mix B 2,000 g/palm (Agro 1/2025)
+  - Oct: Mix B 2,000 g/palm (Agro 1/2025)
+  - Jan: RP 1,500 g/palm (Agro 1/2025)
+  - Feb: Mix B 2,000 g/palm (Agro 1/2025)
+  - Note: 37.37 ha, 5,223 palms, 140 SPH. Compost 10.0 t/ha (Jun). Appendix carries old note "EFB Compost is scheduled to be applied in ..'24" (Agro 1/2025)
 Pests & diseases:
   - Rat damage census Jan–Mar 2026: Not yet censused by Mar 2026 (Q1 census covered 850.35 of 1,522.07 ha, 55.86%) (Agro 1/2026)
 Yield:
@@ -401,16 +497,23 @@ Nutrients:
 
 BLOCK P05I (25.71 ha, planted 2005, Mature)
 Manuring progress:
-  - Compost FY2025/26 (May 2025–Apr 2026): 587.42 t on 25.71 ha, 23 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
+  - Compost FY2025/26: 587.42 t on 25.71 ha, 23 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
 Spraying & weeding:
   - Palm circle (Jun 2026 visit): Weed-free palm circle (photo) (PA 1/2026)
-Fertiliser programme (this year) FY2026/27:
+Fertiliser programme (this year) 2027:
   - May: Mix A 2,000 g/palm (Agro 1/2026)
   - Aug: Mix A 2,000 g/palm (Agro 1/2026)
   - Oct: Mix A 2,000 g/palm (Agro 1/2026)
   - Feb: Mix A 2,000 g/palm (Agro 1/2026)
   - Total: 8,000 g/palm per year (Mix A 8,000 g) (Agro 1/2026)
   - Note: 3,282 palms, 128 SPH, 25.71 ha; 26.26 t of fertiliser for the year. Compost 10 t/ha in Jun 2026 (Agro 1/2026)
+Fertiliser programme (previous year) 2026:
+  - May: Mix B 2,000 g/palm (Agro 1/2025)
+  - Aug: Mix B 2,000 g/palm (Agro 1/2025)
+  - Oct: Mix B 2,000 g/palm (Agro 1/2025)
+  - Jan: RP 1,500 g/palm (Agro 1/2025)
+  - Feb: Mix B 2,000 g/palm (Agro 1/2025)
+  - Note: 25.71 ha, 3,282 palms, 128 SPH. Compost 10.0 t/ha (Jun). Appendix carries old note "EFB Compost is scheduled to be applied in ..'24" (Agro 1/2025)
 Pests & diseases:
   - Rat damage census Jan 2026: 26% damage; above the 10% threshold. Baiting started Apr 2026 (Agro 1/2026)
 Yield:
@@ -420,19 +523,26 @@ Nutrients:
 
 BLOCK P05J (36.81 ha, planted 2005, Mature)
 Manuring progress:
-  - Compost FY2025/26 (May 2025–Apr 2026): 1,008.92 t on 36.81 ha, 27 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
+  - Compost FY2025/26: 1,008.92 t on 36.81 ha, 27 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
 Spraying & weeding:
   - Vacant points (May 2026 visit): Vacant points overgrown with weeds (photos); potential hotspots for undesirable weed spread (Agro 1/2026)
   - Palm circle (Jun 2026 visit): Weed-free palm circle (photo) (PA 1/2026)
   - Interrow (Jun 2026 visit): Satisfactory soft grass establishment (photo) (PA 1/2026)
   - Woody weed spraying (Jun 2026 visit): Satisfactory spraying of woody weeds with triclopyr (photos) (PA 1/2026)
-Fertiliser programme (this year) FY2026/27:
+Fertiliser programme (this year) 2027:
   - May: Mix A 2,000 g/palm (Agro 1/2026)
   - Aug: Mix A 2,000 g/palm (Agro 1/2026)
   - Oct: Mix A 2,000 g/palm (Agro 1/2026)
   - Feb: Mix A 2,000 g/palm (Agro 1/2026)
   - Total: 8,000 g/palm per year (Mix A 8,000 g) (Agro 1/2026)
   - Note: 4,624 palms, 126 SPH, 36.81 ha; 36.99 t of fertiliser for the year. Compost 10 t/ha in Jun 2026 (Agro 1/2026)
+Fertiliser programme (previous year) 2026:
+  - May: Mix B 2,000 g/palm (Agro 1/2025)
+  - Aug: Mix B 2,000 g/palm (Agro 1/2025)
+  - Oct: Mix B 2,000 g/palm (Agro 1/2025)
+  - Jan: RP 1,500 g/palm (Agro 1/2025)
+  - Feb: Mix B 2,000 g/palm (Agro 1/2025)
+  - Note: 36.81 ha, 4,624 palms, 126 SPH. Compost 10.0 t/ha (Jun). Appendix carries old note "EFB Compost is scheduled to be applied in ..'24" (Agro 1/2025)
 Pests & diseases:
   - Rat damage census Jan–Mar 2026: Not yet censused by Mar 2026 (Q1 census covered 850.35 of 1,522.07 ha, 55.86%) (Agro 1/2026)
 Yield:
@@ -442,16 +552,23 @@ Nutrients:
 
 BLOCK P05K (36.44 ha, planted 2005, Mature)
 Manuring progress:
-  - Compost FY2025/26 (May 2025–Apr 2026): 908.92 t on 36.44 ha, 25 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
+  - Compost FY2025/26: 908.92 t on 36.44 ha, 25 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
 Spraying & weeding:
   - Ground cover (May 2026 visit): Interrow predominantly soft grasses but sparse, mixed with undesirable weeds (photo) (Agro 1/2026)
-Fertiliser programme (this year) FY2026/27:
+Fertiliser programme (this year) 2027:
   - May: Mix A 2,200 g/palm (Agro 1/2026)
   - Aug: Mix A 2,000 g/palm (Agro 1/2026)
   - Oct: Mix A 2,200 g/palm (Agro 1/2026)
   - Feb: Mix A 2,000 g/palm (Agro 1/2026)
   - Total: 8,400 g/palm per year (Mix A 8,400 g) (Agro 1/2026)
   - Note: 4,470 palms, 123 SPH, 36.44 ha; 37.55 t of fertiliser for the year. Compost 10 t/ha in Jun 2026 (Agro 1/2026)
+Fertiliser programme (previous year) 2026:
+  - May: Mix B 2,000 g/palm (Agro 1/2025)
+  - Aug: Mix B 2,000 g/palm (Agro 1/2025)
+  - Oct: Mix B 2,000 g/palm (Agro 1/2025)
+  - Jan: RP 1,500 g/palm (Agro 1/2025)
+  - Feb: Mix B 2,000 g/palm (Agro 1/2025)
+  - Note: 36.44 ha, 4,470 palms, 123 SPH. Compost 10.0 t/ha (Jun). Appendix carries old note "EFB Compost is scheduled to be applied in ..'24" (Agro 1/2025)
 Pests & diseases:
   - Rat damage census Jan–Mar 2026: Not yet censused by Mar 2026 (Q1 census covered 850.35 of 1,522.07 ha, 55.86%) (Agro 1/2026)
 Yield:
@@ -461,15 +578,22 @@ Nutrients:
 
 BLOCK P05L (42.07 ha, planted 2005, Mature)
 Manuring progress:
-  - Compost FY2025/26 (May 2025–Apr 2026): 992.08 t on 42.07 ha, 24 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
+  - Compost FY2025/26: 992.08 t on 42.07 ha, 24 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
   - Compost in trenches (May 2026 visit): Compost placed in or over waterlogged trenches (photo): anaerobic breakdown risk; partial covering of trenches with compost not needed (Agro 1/2026)
-Fertiliser programme (this year) FY2026/27:
+Fertiliser programme (this year) 2027:
   - May: Mix A 2,200 g/palm (Agro 1/2026)
   - Aug: Mix A 2,000 g/palm (Agro 1/2026)
   - Oct: Mix A 2,200 g/palm (Agro 1/2026)
   - Feb: Mix A 2,000 g/palm (Agro 1/2026)
   - Total: 8,400 g/palm per year (Mix A 8,400 g) (Agro 1/2026)
   - Note: 4,963 palms, 118 SPH, 42.07 ha; 41.69 t of fertiliser for the year. Compost 10 t/ha in Jul 2026 (Agro 1/2026)
+Fertiliser programme (previous year) 2026:
+  - May: Mix B 2,000 g/palm (Agro 1/2025)
+  - Aug: Mix B 2,000 g/palm (Agro 1/2025)
+  - Oct: Mix B 2,000 g/palm (Agro 1/2025)
+  - Jan: RP 1,500 g/palm (Agro 1/2025)
+  - Feb: Mix B 2,000 g/palm (Agro 1/2025)
+  - Note: 42.07 ha, 4,963 palms, 118 SPH. Compost 10.0 t/ha (Jul). Appendix carries old note "EFB Compost is scheduled to be applied in ..'24" (Agro 1/2025)
 Pests & diseases:
   - Rat damage census Jan 2026: 33% damage; above the 10% threshold. Baiting started Apr 2026 (Agro 1/2026)
 Yield:
@@ -482,18 +606,25 @@ Field:
 
 BLOCK P05M (37.01 ha, planted 2005, Mature)
 Manuring progress:
-  - Compost FY2025/26 (May 2025–Apr 2026): 916.22 t on 37.01 ha, 25 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
+  - Compost FY2025/26: 916.22 t on 37.01 ha, 25 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
 Spraying & weeding:
   - Ground cover (May 2026 visit): Interrow predominantly soft fern Nephrolepis (photo): beneficial cover; avoid over-spraying, control only where it encroaches circles or harvesting (Agro 1/2026)
   - Palm circle (Jun 2026 visit): Palm circle free of weeds thanks to palm base soil mounding (photo) (PA 1/2026)
   - Interrow (Jun 2026 visit): Satisfactory Nephrolepis established; harvester path grass cut with a roto-slasher (photos) (PA 1/2026)
-Fertiliser programme (this year) FY2026/27:
+Fertiliser programme (this year) 2027:
   - May: Mix A 2,200 g/palm (Agro 1/2026)
   - Aug: Mix A 2,000 g/palm (Agro 1/2026)
   - Oct: Mix A 2,200 g/palm (Agro 1/2026)
   - Feb: Mix A 2,000 g/palm (Agro 1/2026)
   - Total: 8,400 g/palm per year (Mix A 8,400 g) (Agro 1/2026)
   - Note: 4,995 palms, 135 SPH, 37.01 ha; 41.96 t of fertiliser for the year. Compost 10 t/ha in Jul 2026 (Agro 1/2026)
+Fertiliser programme (previous year) 2026:
+  - May: Mix B 2,000 g/palm (Agro 1/2025)
+  - Aug: Mix B 2,000 g/palm (Agro 1/2025)
+  - Oct: Mix B 2,000 g/palm (Agro 1/2025)
+  - Jan: RP 1,500 g/palm (Agro 1/2025)
+  - Feb: Mix B 2,000 g/palm (Agro 1/2025)
+  - Note: 37.01 ha, 4,995 palms, 135 SPH. Compost 10.0 t/ha (Jul). Appendix carries old note "EFB Compost is scheduled to be applied in ..'24" (Agro 1/2025)
 Pests & diseases:
   - Rat damage census Jan 2026: 30% damage; above the 10% threshold. Baiting started Apr 2026 (Agro 1/2026)
   - Bagworm (May 2026 visit): Old bagworm defoliation on older fronds; new fronds show minimal damage, population under control (photos) (Agro 1/2026)
@@ -510,14 +641,21 @@ Field:
 
 BLOCK P06A (53.81 ha, planted 2006, Mature)
 Manuring progress:
-  - Compost FY2025/26 (May 2025–Apr 2026): 538.10 t on 53.81 ha, 10 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
-Fertiliser programme (this year) FY2026/27:
+  - Compost FY2025/26: 538.10 t on 53.81 ha, 10 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
+Fertiliser programme (this year) 2027:
   - Jun: Mix A 2,200 g/palm (Agro 1/2026)
   - Sep: Mix A 2,000 g/palm (Agro 1/2026)
   - Feb: Mix A 2,200 g/palm (Agro 1/2026)
   - Apr: Mix A 2,000 g/palm (Agro 1/2026)
   - Total: 8,400 g/palm per year (Mix A 8,400 g) (Agro 1/2026)
   - Note: 7,501 palms, 140 SPH, 53.81 ha; 63.01 t of fertiliser for the year. Compost 10 t/ha in Jul 2026 (Agro 1/2026)
+Fertiliser programme (previous year) 2026:
+  - Jun: Mix B 2,250 g/palm (Agro 1/2025)
+  - Sep: Mix B 2,250 g/palm (Agro 1/2025)
+  - Jan: RP 1,500 g/palm (Agro 1/2025)
+  - Feb: Mix B 2,000 g/palm (Agro 1/2025)
+  - Apr: Mix B 2,000 g/palm (Agro 1/2025)
+  - Note: 53.81 ha, 7,501 palms, 140 SPH. Compost 10.0 t/ha (Jul). Appendix carries old note "EFB Compost is scheduled to be applied in ..'24" (Agro 1/2025)
 Pests & diseases:
   - Rat damage census Feb 2026: 44% damage; above the 10% threshold. Baiting started Apr 2026 (Agro 1/2026)
 Yield:
@@ -529,8 +667,10 @@ Nutrients:
 
 BLOCK P06B (65.16 ha, planted 2006, Mature)
 Manuring progress:
-  - Compost FY2025/26 (May 2025–Apr 2026): 651.60 t on 65.16 ha, 10 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
-Fertiliser programme (this year) FY2026/27:
+  - Compost FY2025/26: 651.60 t on 65.16 ha, 10 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
+Spraying & weeding:
+  - Palm circle (Dec 2026 visit): Clean palm circle in field 2006B (photo) (PA 2/2026)
+Fertiliser programme (this year) 2027:
   - Jun: Mix A 2,000 g/palm (Agro 1/2026)
   - Sep: Mix A 2,000 g/palm (Agro 1/2026)
   - Jan: RP 1,000 g/palm (Agro 1/2026)
@@ -538,6 +678,13 @@ Fertiliser programme (this year) FY2026/27:
   - Apr: Mix A 2,000 g/palm (Agro 1/2026)
   - Total: 9,000 g/palm per year (Mix A 8,000 g + RP 1,000 g) (Agro 1/2026)
   - Note: 9,575 palms, 147 SPH, 65.16 ha; 86.18 t of fertiliser for the year. Compost 10 t/ha in Jul 2026 (Agro 1/2026)
+Fertiliser programme (previous year) 2026:
+  - Jun: Mix B 2,000 g/palm (Agro 1/2025)
+  - Sep: Mix B 2,000 g/palm (Agro 1/2025)
+  - Jan: RP 1,500 g/palm (Agro 1/2025)
+  - Feb: Mix B 2,000 g/palm (Agro 1/2025)
+  - Apr: Mix B 2,000 g/palm (Agro 1/2025)
+  - Note: 65.16 ha, 9,575 palms, 147 SPH. Compost 10.0 t/ha (Jul). Appendix carries old note "EFB Compost is scheduled to be applied in ..'24" (Agro 1/2025)
 Pests & diseases:
   - Rat damage census Feb 2026: 42% damage; above the 10% threshold. Baiting started Apr 2026 (Agro 1/2026)
 Yield:
@@ -547,8 +694,8 @@ Nutrients:
 
 BLOCK P06C (31.11 ha, planted 2006, Mature)
 Manuring progress:
-  - Compost FY2025/26 (May 2025–Apr 2026): 311.10 t on 31.11 ha, 10 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
-Fertiliser programme (this year) FY2026/27:
+  - Compost FY2025/26: 311.10 t on 31.11 ha, 10 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
+Fertiliser programme (this year) 2027:
   - Jun: Mix A 2,000 g/palm (Agro 1/2026)
   - Sep: Mix A 2,000 g/palm (Agro 1/2026)
   - Jan: RP 1,000 g/palm (Agro 1/2026)
@@ -556,6 +703,13 @@ Fertiliser programme (this year) FY2026/27:
   - Apr: Mix A 2,000 g/palm (Agro 1/2026)
   - Total: 9,000 g/palm per year (Mix A 8,000 g + RP 1,000 g) (Agro 1/2026)
   - Note: 3,468 palms, 111 SPH, 31.11 ha; 31.21 t of fertiliser for the year. Compost 10 t/ha in Jul 2026 (Agro 1/2026)
+Fertiliser programme (previous year) 2026:
+  - Jun: Mix B 2,000 g/palm (Agro 1/2025)
+  - Sep: Mix B 2,000 g/palm (Agro 1/2025)
+  - Jan: RP 1,500 g/palm (Agro 1/2025)
+  - Feb: Mix B 2,000 g/palm (Agro 1/2025)
+  - Apr: Mix B 2,000 g/palm (Agro 1/2025)
+  - Note: 31.11 ha, 3,468 palms, 111 SPH. Compost 10.0 t/ha (Jul). Appendix carries old note "EFB Compost is scheduled to be applied in ..'24" (Agro 1/2025)
 Pests & diseases:
   - Rat damage census Feb 2026: 51% damage; above the 10% threshold. Baiting started Apr 2026 (Agro 1/2026)
 Yield:
@@ -565,8 +719,9 @@ Nutrients:
 
 BLOCK P06D (29.06 ha, planted 2006, Mature)
 Manuring progress:
-  - Compost FY2025/26 (May 2025–Apr 2026): 290.60 t on 29.06 ha, 10 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
-Fertiliser programme (this year) FY2026/27:
+  - Compost FY2025/26: 290.60 t on 29.06 ha, 10 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
+  - Tractor manuring (Dec 2026 visit): Farm tractor used for semi-mechanised manuring in 2006D, causing path compaction; PA says this practice should be terminated (photo) (PA 2/2026)
+Fertiliser programme (this year) 2027:
   - Jun: Mix A 2,000 g/palm (Agro 1/2026)
   - Sep: Mix A 2,000 g/palm (Agro 1/2026)
   - Jan: RP 1,000 g/palm (Agro 1/2026)
@@ -574,6 +729,13 @@ Fertiliser programme (this year) FY2026/27:
   - Apr: Mix A 2,000 g/palm (Agro 1/2026)
   - Total: 9,000 g/palm per year (Mix A 8,000 g + RP 1,000 g) (Agro 1/2026)
   - Note: 3,883 palms, 134 SPH, 29.06 ha; 34.95 t of fertiliser for the year. Compost 10 t/ha in Aug 2026 (Agro 1/2026)
+Fertiliser programme (previous year) 2026:
+  - Jun: Mix B 2,000 g/palm (Agro 1/2025)
+  - Sep: Mix B 2,000 g/palm (Agro 1/2025)
+  - Jan: RP 1,500 g/palm (Agro 1/2025)
+  - Feb: Mix B 2,000 g/palm (Agro 1/2025)
+  - Apr: Mix B 2,000 g/palm (Agro 1/2025)
+  - Note: 29.06 ha, 3,883 palms, 134 SPH. Compost 10.0 t/ha (Aug). Appendix carries old note "EFB Compost is scheduled to be applied in ..'24" (Agro 1/2025)
 Pests & diseases:
   - Rat damage census Jan–Mar 2026: Not yet censused by Mar 2026 (Q1 census covered 850.35 of 1,522.07 ha, 55.86%) (Agro 1/2026)
 Yield:
@@ -583,10 +745,10 @@ Nutrients:
 
 BLOCK P06E (52.73 ha, planted 2006, Mature)
 Manuring progress:
-  - Compost FY2025/26 (May 2025–Apr 2026): 527.30 t on 52.73 ha, 10 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
+  - Compost FY2025/26: 527.30 t on 52.73 ha, 10 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
 Spraying & weeding:
   - Ground cover (May 2026 visit): Interrow predominantly soft grasses but sparse, mixed with undesirable weeds (photo) (Agro 1/2026)
-Fertiliser programme (this year) FY2026/27:
+Fertiliser programme (this year) 2027:
   - Jun: Mix A 2,000 g/palm (Agro 1/2026)
   - Sep: Mix A 2,000 g/palm (Agro 1/2026)
   - Jan: RP 1,000 g/palm (Agro 1/2026)
@@ -594,6 +756,13 @@ Fertiliser programme (this year) FY2026/27:
   - Apr: Mix A 2,000 g/palm (Agro 1/2026)
   - Total: 9,000 g/palm per year (Mix A 8,000 g + RP 1,000 g) (Agro 1/2026)
   - Note: 6,617 palms, 125 SPH, 52.73 ha; 59.55 t of fertiliser for the year. Compost 10 t/ha in Aug 2026 (Agro 1/2026)
+Fertiliser programme (previous year) 2026:
+  - Jun: Mix B 2,000 g/palm (Agro 1/2025)
+  - Sep: Mix B 2,000 g/palm (Agro 1/2025)
+  - Jan: RP 1,500 g/palm (Agro 1/2025)
+  - Feb: Mix B 2,000 g/palm (Agro 1/2025)
+  - Apr: Mix B 2,000 g/palm (Agro 1/2025)
+  - Note: 52.73 ha, 6,617 palms, 125 SPH. Compost 10.0 t/ha (Aug). Appendix carries old note "EFB Compost is scheduled to be applied in ..'24" (Agro 1/2025)
 Pests & diseases:
   - Ganoderma palms (May 2026 visit): Ganoderma-infected palms photographed: mild to moderately severe, poor vigour, small canopies, frond snapping, multiple unopened spears (Agro 1/2026)
   - Rat damage census Jan–Mar 2026: Not yet censused by Mar 2026 (Q1 census covered 850.35 of 1,522.07 ha, 55.86%) (Agro 1/2026)
@@ -606,11 +775,11 @@ Field:
 
 BLOCK P06F (33.33 ha, planted 2006, Mature)
 Manuring progress:
-  - Compost FY2025/26 (May 2025–Apr 2026): 333.30 t on 33.33 ha, 10 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
+  - Compost FY2025/26: 333.30 t on 33.33 ha, 10 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
 Spraying & weeding:
   - Vacant points (May 2026 visit): Vacant points overgrown with weeds (photos); potential hotspots for undesirable weed spread (Agro 1/2026)
   - Ground cover (May 2026 visit): Interrow predominantly soft grasses but sparse, mixed with undesirable weeds (photo) (Agro 1/2026)
-Fertiliser programme (this year) FY2026/27:
+Fertiliser programme (this year) 2027:
   - Jun: Mix A 2,000 g/palm (Agro 1/2026)
   - Sep: Mix A 2,000 g/palm (Agro 1/2026)
   - Jan: RP 1,000 g/palm (Agro 1/2026)
@@ -618,6 +787,13 @@ Fertiliser programme (this year) FY2026/27:
   - Apr: Mix A 2,000 g/palm (Agro 1/2026)
   - Total: 9,000 g/palm per year (Mix A 8,000 g + RP 1,000 g) (Agro 1/2026)
   - Note: 3,846 palms, 136 SPH, 28.33 ha as printed in the programme (blocking table 33.33 ha); 34.61 t of fertiliser for the year. Compost 10 t/ha in Aug 2026 (Agro 1/2026)
+Fertiliser programme (previous year) 2026:
+  - Jun: Mix B 2,000 g/palm (Agro 1/2025)
+  - Sep: Mix B 2,000 g/palm (Agro 1/2025)
+  - Jan: RP 1,500 g/palm (Agro 1/2025)
+  - Feb: Mix B 2,000 g/palm (Agro 1/2025)
+  - Apr: Mix B 2,000 g/palm (Agro 1/2025)
+  - Note: 33.33 ha, 3,846 palms, 115 SPH. Compost 10.0 t/ha (Aug). Appendix carries old note "EFB Compost is scheduled to be applied in ..'24" (Agro 1/2025)
 Pests & diseases:
   - Rat damage census Jan–Mar 2026: Not yet censused by Mar 2026 (Q1 census covered 850.35 of 1,522.07 ha, 55.86%) (Agro 1/2026)
 Yield:
@@ -631,8 +807,8 @@ Field:
 
 BLOCK P06G (28.75 ha, planted 2006, Mature)
 Manuring progress:
-  - Compost FY2025/26 (May 2025–Apr 2026): 287.50 t on 28.75 ha, 10 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
-Fertiliser programme (this year) FY2026/27:
+  - Compost FY2025/26: 287.50 t on 28.75 ha, 10 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
+Fertiliser programme (this year) 2027:
   - Jun: Mix A 2,000 g/palm (Agro 1/2026)
   - Sep: Mix A 2,000 g/palm (Agro 1/2026)
   - Jan: RP 1,000 g/palm (Agro 1/2026)
@@ -640,6 +816,13 @@ Fertiliser programme (this year) FY2026/27:
   - Apr: Mix A 2,000 g/palm (Agro 1/2026)
   - Total: 9,000 g/palm per year (Mix A 8,000 g + RP 1,000 g) (Agro 1/2026)
   - Note: 4,514 palms, 134 SPH, 33.75 ha as printed in the programme (blocking table 28.75 ha); 40.63 t of fertiliser for the year. Compost 10 t/ha in Aug 2026 (Agro 1/2026)
+Fertiliser programme (previous year) 2026:
+  - Jun: Mix B 2,000 g/palm (Agro 1/2025)
+  - Sep: Mix B 2,000 g/palm (Agro 1/2025)
+  - Jan: RP 1,500 g/palm (Agro 1/2025)
+  - Feb: Mix B 2,000 g/palm (Agro 1/2025)
+  - Apr: Mix B 2,000 g/palm (Agro 1/2025)
+  - Note: 28.75 ha, 4,514 palms, 157 SPH. Compost 10.0 t/ha (Aug). Appendix carries old note "EFB Compost is scheduled to be applied in ..'24" (Agro 1/2025)
 Pests & diseases:
   - Rat damage census Feb 2026: 41% damage; above the 10% threshold. Baiting started Apr 2026 (Agro 1/2026)
 Yield:
@@ -653,9 +836,9 @@ Field:
 
 BLOCK P06H (32.88 ha, planted 2006, Mature)
 Manuring progress:
-  - Compost FY2025/26 (May 2025–Apr 2026): 323.92 t on 32.88 ha, 10 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
+  - Compost FY2025/26: 323.92 t on 32.88 ha, 10 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
   - Compost placement (Jun 2026 visit): Compost placed between two palms in the frond-stacking row (photos); 140 kg between 2 palms, 2 rounds a year (estate practice) (PA 1/2026)
-Fertiliser programme (this year) FY2026/27:
+Fertiliser programme (this year) 2027:
   - Jun: Mix A 2,000 g/palm (Agro 1/2026)
   - Sep: Mix A 2,000 g/palm (Agro 1/2026)
   - Jan: RP 1,500 g/palm (Agro 1/2026)
@@ -663,23 +846,31 @@ Fertiliser programme (this year) FY2026/27:
   - Apr: Mix A 2,000 g/palm (Agro 1/2026)
   - Total: 9,500 g/palm per year (Mix A 8,000 g + RP 1,500 g) (Agro 1/2026)
   - Note: 4,730 palms, 144 SPH, 32.88 ha; 44.94 t of fertiliser for the year. Compost 10 t/ha in Aug 2026 (Agro 1/2026)
+Fertiliser programme (previous year) 2026:
+  - Jun: Mix B 2,000 g/palm (Agro 1/2025)
+  - Sep: Mix B 2,000 g/palm (Agro 1/2025)
+  - Jan: RP 1,500 g/palm (Agro 1/2025)
+  - Feb: Mix B 2,000 g/palm (Agro 1/2025)
+  - Apr: Mix B 2,000 g/palm (Agro 1/2025)
+  - Note: 32.88 ha, 4,730 palms, 144 SPH. Compost 10.0 t/ha (Aug). Appendix carries old note "EFB Compost is scheduled to be applied in ..'24" (Agro 1/2025)
 Pests & diseases:
   - Rat damage census Feb 2026: 44% damage; above the 10% threshold. Baiting started Apr 2026 (Agro 1/2026)
 Yield:
   - FFB yield May–Nov 2025: 14.64 t/ha vs 17.59 t/ha in May–Nov 2024 (-17%); no sub-block yields in the May 2026 report (Agro 2/2025 visit)
 Pruning:
-  - Pruning and frond stacking (Jun 2026 visit): Satisfactory pruned-palm appearance; cut frond stacking began to be realigned slanting between two palms (photos) (PA 1/2026)
+  - Pruning & fronds (Jun 2026 visit): Satisfactory pruned-palm appearance; cut frond stacking began to be realigned slanting between two palms (photos) (PA 1/2026)
   - Pruning standard (May 2026 visit): Satisfactory pruning condition (photo); estate pruning up to date with only minor dry hanging fronds (Agro 1/2026)
+  - Pruning (Dec 2026 visit): Satisfactory palm pruning appearance in field 2006H (photo) (PA 2/2026)
 Nutrients:
   - Leaf analysis Jun 2025: N 2.40%, P 0.158%, K 1.08%, Mg 0.31%, Ca 0.54%, B 14.55 ppm (samples received 21 Jun 2025, results 12 Jul 2025) (Agro 1/2026)
 
 BLOCK P06I (31.55 ha, planted 2006, Mature)
 Manuring progress:
-  - Compost FY2025/26 (May 2025–Apr 2026): 315.50 t on 31.55 ha, 10 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
+  - Compost FY2025/26: 315.50 t on 31.55 ha, 10 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
 Spraying & weeding:
   - Ground cover (May 2026 visit): Interrow predominantly soft grasses but sparse, mixed with undesirable weeds (photo) (Agro 1/2026)
   - Interrow (Jun 2026 visit): Satisfactory soft grass establishment (photo) (PA 1/2026)
-Fertiliser programme (this year) FY2026/27:
+Fertiliser programme (this year) 2027:
   - Jun: Mix A 2,000 g/palm (Agro 1/2026)
   - Sep: Mix A 2,000 g/palm (Agro 1/2026)
   - Jan: RP 1,000 g/palm (Agro 1/2026)
@@ -687,20 +878,27 @@ Fertiliser programme (this year) FY2026/27:
   - Apr: Mix A 2,000 g/palm (Agro 1/2026)
   - Total: 9,000 g/palm per year (Mix A 8,000 g + RP 1,000 g) (Agro 1/2026)
   - Note: 4,377 palms, 139 SPH, 31.55 ha; 39.39 t of fertiliser for the year. Compost 10 t/ha in Aug 2026 (Agro 1/2026)
+Fertiliser programme (previous year) 2026:
+  - Jun: Mix B 2,000 g/palm (Agro 1/2025)
+  - Sep: Mix B 2,000 g/palm (Agro 1/2025)
+  - Jan: RP 1,500 g/palm (Agro 1/2025)
+  - Feb: Mix B 2,000 g/palm (Agro 1/2025)
+  - Apr: Mix B 2,000 g/palm (Agro 1/2025)
+  - Note: 31.55 ha, 4,377 palms, 139 SPH. Compost 10.0 t/ha (Aug). Appendix carries old note "EFB Compost is scheduled to be applied in ..'24" (Agro 1/2025)
 Pests & diseases:
   - Rat damage census Feb 2026: 41% damage; above the 10% threshold. Baiting started Apr 2026 (Agro 1/2026)
 Yield:
   - FFB yield May–Nov 2025: 21.10 t/ha vs 16.02 t/ha in May–Nov 2024 (32%); no sub-block yields in the May 2026 report (Agro 2/2025 visit)
 Pruning:
-  - Pruning and frond stacking (Jun 2026 visit): Satisfactory pruned-palm appearance; cut frond stacking began to be realigned slanting between two palms (photos) (PA 1/2026)
+  - Pruning & fronds (Jun 2026 visit): Satisfactory pruned-palm appearance; cut frond stacking began to be realigned slanting between two palms (photos) (PA 1/2026)
   - Pruning standard (May 2026 visit): Satisfactory pruning condition (photo); estate pruning up to date with only minor dry hanging fronds (Agro 1/2026)
 Nutrients:
   - Leaf analysis Jun 2025: N 2.57%, P 0.160%, K 1.00%, Mg 0.33%, Ca 0.57%, B 19.72 ppm (samples received 21 Jun 2025, results 12 Jul 2025) (Agro 1/2026)
 
 BLOCK P06J (33.18 ha, planted 2006, Mature)
 Manuring progress:
-  - Compost FY2025/26 (May 2025–Apr 2026): 288.00 t on 33.18 ha, 9 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
-Fertiliser programme (this year) FY2026/27:
+  - Compost FY2025/26: 288.00 t on 33.18 ha, 9 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
+Fertiliser programme (this year) 2027:
   - Jun: Mix A 2,000 g/palm (Agro 1/2026)
   - Sep: Mix A 2,000 g/palm (Agro 1/2026)
   - Jan: RP 1,000 g/palm (Agro 1/2026)
@@ -708,6 +906,13 @@ Fertiliser programme (this year) FY2026/27:
   - Apr: Mix A 2,000 g/palm (Agro 1/2026)
   - Total: 9,000 g/palm per year (Mix A 8,000 g + RP 1,000 g) (Agro 1/2026)
   - Note: 4,484 palms, 135 SPH, 33.18 ha; 40.36 t of fertiliser for the year. Compost 10 t/ha in Sep 2026 (Agro 1/2026)
+Fertiliser programme (previous year) 2026:
+  - Jun: Mix B 2,250 g/palm (Agro 1/2025)
+  - Sep: Mix B 2,250 g/palm (Agro 1/2025)
+  - Jan: RP 1,500 g/palm (Agro 1/2025)
+  - Feb: Mix B 2,000 g/palm (Agro 1/2025)
+  - Apr: Mix B 2,000 g/palm (Agro 1/2025)
+  - Note: 33.18 ha, 4,484 palms, 135 SPH. Compost 10.0 t/ha (Sep). Appendix carries old note "EFB Compost is scheduled to be applied in ..'24" (Agro 1/2025)
 Pests & diseases:
   - Rat damage census Feb 2026: 32% damage; above the 10% threshold. Baiting started Apr 2026 (Agro 1/2026)
 Yield:
@@ -719,8 +924,8 @@ Field:
 
 BLOCK P06K (40.37 ha, planted 2006, Mature)
 Manuring progress:
-  - Compost FY2025/26 (May 2025–Apr 2026): 410.66 t on 40.37 ha, 10 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
-Fertiliser programme (this year) FY2026/27:
+  - Compost FY2025/26: 410.66 t on 40.37 ha, 10 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
+Fertiliser programme (this year) 2027:
   - Jun: Mix A 2,000 g/palm (Agro 1/2026)
   - Sep: Mix A 2,000 g/palm (Agro 1/2026)
   - Jan: RP 1,000 g/palm (Agro 1/2026)
@@ -728,6 +933,13 @@ Fertiliser programme (this year) FY2026/27:
   - Apr: Mix A 2,000 g/palm (Agro 1/2026)
   - Total: 9,000 g/palm per year (Mix A 8,000 g + RP 1,000 g) (Agro 1/2026)
   - Note: 5,132 palms, 139 SPH, 36.92 ha as printed in the programme (blocking table 40.37 ha); 46.19 t of fertiliser for the year. Compost 10 t/ha in Sep 2026 (Agro 1/2026)
+Fertiliser programme (previous year) 2026:
+  - Jun: Mix B 2,000 g/palm (Agro 1/2025)
+  - Sep: Mix B 2,000 g/palm (Agro 1/2025)
+  - Jan: RP 1,500 g/palm (Agro 1/2025)
+  - Feb: Mix B 2,000 g/palm (Agro 1/2025)
+  - Apr: Mix B 2,000 g/palm (Agro 1/2025)
+  - Note: 40.37 ha, 5,132 palms, 127 SPH. Compost 10.0 t/ha (Sep). Appendix carries old note "EFB Compost is scheduled to be applied in ..'24" (Agro 1/2025)
 Pests & diseases:
   - Rat damage census Feb 2026: 33% damage; above the 10% threshold. Baiting started Apr 2026 (Agro 1/2026)
 Yield:
@@ -737,8 +949,8 @@ Nutrients:
 
 BLOCK P06L (46.95 ha, planted 2006, Mature)
 Manuring progress:
-  - Compost FY2025/26 (May 2025–Apr 2026): 486.28 t on 46.95 ha, 10 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
-Fertiliser programme (this year) FY2026/27:
+  - Compost FY2025/26: 486.28 t on 46.95 ha, 10 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
+Fertiliser programme (this year) 2027:
   - Jun: Mix A 2,000 g/palm (Agro 1/2026)
   - Sep: Mix A 2,000 g/palm (Agro 1/2026)
   - Jan: RP 1,000 g/palm (Agro 1/2026)
@@ -746,6 +958,13 @@ Fertiliser programme (this year) FY2026/27:
   - Apr: Mix A 2,000 g/palm (Agro 1/2026)
   - Total: 9,000 g/palm per year (Mix A 8,000 g + RP 1,000 g) (Agro 1/2026)
   - Note: 7,075 palms, 140 SPH, 50.40 ha as printed in the programme (blocking table 46.95 ha); 63.68 t of fertiliser for the year. Compost 10 t/ha in Sep 2026 (Agro 1/2026)
+Fertiliser programme (previous year) 2026:
+  - Jun: Mix B 2,250 g/palm (Agro 1/2025)
+  - Sep: Mix B 2,250 g/palm (Agro 1/2025)
+  - Jan: RP 1,500 g/palm (Agro 1/2025)
+  - Feb: Mix B 2,000 g/palm (Agro 1/2025)
+  - Apr: Mix B 2,000 g/palm (Agro 1/2025)
+  - Note: 46.95 ha, 7,075 palms, 151 SPH. Compost 10.0 t/ha (Sep). Appendix carries old note "EFB Compost is scheduled to be applied in ..'24" (Agro 1/2025)
 Pests & diseases:
   - Rat damage census Jan–Mar 2026: Not yet censused by Mar 2026 (Q1 census covered 850.35 of 1,522.07 ha, 55.86%) (Agro 1/2026)
 Yield:
@@ -755,8 +974,8 @@ Nutrients:
 
 BLOCK P06M (38.76 ha, planted 2006, Mature)
 Manuring progress:
-  - Compost FY2025/26 (May 2025–Apr 2026): 400.28 t on 38.76 ha, 10 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
-Fertiliser programme (this year) FY2026/27:
+  - Compost FY2025/26: 400.28 t on 38.76 ha, 10 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
+Fertiliser programme (this year) 2027:
   - Jun: Mix A 2,000 g/palm (Agro 1/2026)
   - Sep: Mix A 2,000 g/palm (Agro 1/2026)
   - Jan: RP 1,000 g/palm (Agro 1/2026)
@@ -764,6 +983,13 @@ Fertiliser programme (this year) FY2026/27:
   - Apr: Mix A 2,000 g/palm (Agro 1/2026)
   - Total: 9,000 g/palm per year (Mix A 8,000 g + RP 1,000 g) (Agro 1/2026)
   - Note: 5,478 palms, 141 SPH, 38.76 ha; 49.30 t of fertiliser for the year. Compost 10 t/ha in Sep 2026 (Agro 1/2026)
+Fertiliser programme (previous year) 2026:
+  - Jun: Mix B 2,250 g/palm (Agro 1/2025)
+  - Sep: Mix B 2,250 g/palm (Agro 1/2025)
+  - Jan: RP 1,500 g/palm (Agro 1/2025)
+  - Feb: Mix B 2,000 g/palm (Agro 1/2025)
+  - Apr: Mix B 2,000 g/palm (Agro 1/2025)
+  - Note: 38.76 ha, 5,478 palms, 141 SPH. Compost 10.0 t/ha (Sep). Appendix carries old note "EFB Compost is scheduled to be applied in ..'24" (Agro 1/2025)
 Pests & diseases:
   - Ganoderma palms (May 2026 visit): Ganoderma-infected palms photographed: mild to moderately severe, poor vigour, small canopies, frond snapping, multiple unopened spears (Agro 1/2026)
   - Rat damage census Jan–Mar 2026: Not yet censused by Mar 2026 (Q1 census covered 850.35 of 1,522.07 ha, 55.86%) (Agro 1/2026)
@@ -777,10 +1003,10 @@ Field:
 
 BLOCK P06N (33.91 ha, planted 2006, Mature)
 Manuring progress:
-  - Compost FY2025/26 (May 2025–Apr 2026): 341.58 t on 33.91 ha, 10 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
+  - Compost FY2025/26: 341.58 t on 33.91 ha, 10 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
 Spraying & weeding:
   - Ground cover (May 2026 visit): Interrow predominantly soft grasses but sparse, mixed with undesirable weeds (photo) (Agro 1/2026)
-Fertiliser programme (this year) FY2026/27:
+Fertiliser programme (this year) 2027:
   - Jun: Mix A 2,000 g/palm (Agro 1/2026)
   - Sep: Mix A 2,000 g/palm (Agro 1/2026)
   - Jan: RP 1,000 g/palm (Agro 1/2026)
@@ -788,6 +1014,13 @@ Fertiliser programme (this year) FY2026/27:
   - Apr: Mix A 2,000 g/palm (Agro 1/2026)
   - Total: 9,000 g/palm per year (Mix A 8,000 g + RP 1,000 g) (Agro 1/2026)
   - Note: 4,949 palms, 146 SPH, 33.91 ha; 44.54 t of fertiliser for the year. Compost 10 t/ha in Sep 2026 (Agro 1/2026)
+Fertiliser programme (previous year) 2026:
+  - Jun: Mix B 2,000 g/palm (Agro 1/2025)
+  - Sep: Mix B 2,000 g/palm (Agro 1/2025)
+  - Jan: RP 1,500 g/palm (Agro 1/2025)
+  - Feb: Mix B 2,000 g/palm (Agro 1/2025)
+  - Apr: Mix B 2,000 g/palm (Agro 1/2025)
+  - Note: 33.91 ha, 4,949 palms, 146 SPH. Compost 10.0 t/ha (Sep). Appendix carries old note "EFB Compost is scheduled to be applied in ..'24" (Agro 1/2025)
 Pests & diseases:
   - Rat damage census Feb 2026: 39% damage; above the 10% threshold. Baiting started Apr 2026 (Agro 1/2026)
 Yield:
@@ -797,10 +1030,10 @@ Nutrients:
 
 BLOCK P06O (32.71 ha, planted 2006, Mature)
 Manuring progress:
-  - Compost FY2025/26 (May 2025–Apr 2026): 348.12 t on 32.71 ha, 11 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
+  - Compost FY2025/26: 348.12 t on 32.71 ha, 11 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
 Spraying & weeding:
   - Ground cover (May 2026 visit): Interrow predominantly soft grasses but sparse, mixed with undesirable weeds (photo) (Agro 1/2026)
-Fertiliser programme (this year) FY2026/27:
+Fertiliser programme (this year) 2027:
   - Jun: Mix A 2,000 g/palm (Agro 1/2026)
   - Sep: Mix A 2,000 g/palm (Agro 1/2026)
   - Jan: RP 1,000 g/palm (Agro 1/2026)
@@ -808,6 +1041,13 @@ Fertiliser programme (this year) FY2026/27:
   - Apr: Mix A 2,000 g/palm (Agro 1/2026)
   - Total: 9,000 g/palm per year (Mix A 8,000 g + RP 1,000 g) (Agro 1/2026)
   - Note: 4,393 palms, 134 SPH, 32.71 ha; 39.54 t of fertiliser for the year. Compost 10 t/ha in Sep 2026 (Agro 1/2026)
+Fertiliser programme (previous year) 2026:
+  - Jun: Mix B 2,250 g/palm (Agro 1/2025)
+  - Sep: Mix B 2,000 g/palm (Agro 1/2025)
+  - Jan: RP 1,500 g/palm (Agro 1/2025)
+  - Feb: Mix B 2,000 g/palm (Agro 1/2025)
+  - Apr: Mix B 2,000 g/palm (Agro 1/2025)
+  - Note: 32.71 ha, 4,393 palms, 134 SPH. Compost 10.0 t/ha (Sep). Appendix carries old note "EFB Compost is scheduled to be applied in ..'24" (Agro 1/2025)
 Pests & diseases:
   - Rat damage census Feb 2026: 42% damage; above the 10% threshold. Baiting started Apr 2026 (Agro 1/2026)
 Yield:
@@ -817,10 +1057,11 @@ Nutrients:
 
 BLOCK P06P (29.97 ha, planted 2006, Mature)
 Manuring progress:
-  - Compost FY2025/26 (May 2025–Apr 2026): 310.70 t on 29.97 ha, 10 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
+  - Compost FY2025/26: 310.70 t on 29.97 ha, 10 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
 Spraying & weeding:
   - Ground cover (May 2026 visit): Interrow predominantly soft grasses but sparse, mixed with undesirable weeds (photo) (Agro 1/2026)
-Fertiliser programme (this year) FY2026/27:
+  - Palm circle (Dec 2026 visit): Clean palm circle in field 2006P (photo) (PA 2/2026)
+Fertiliser programme (this year) 2027:
   - Jun: Mix A 2,000 g/palm (Agro 1/2026)
   - Sep: Mix A 2,000 g/palm (Agro 1/2026)
   - Jan: RP 1,000 g/palm (Agro 1/2026)
@@ -828,6 +1069,13 @@ Fertiliser programme (this year) FY2026/27:
   - Apr: Mix A 2,000 g/palm (Agro 1/2026)
   - Total: 9,000 g/palm per year (Mix A 8,000 g + RP 1,000 g) (Agro 1/2026)
   - Note: 4,334 palms, 145 SPH, 29.97 ha; 39.01 t of fertiliser for the year. Compost 10 t/ha in Oct 2026 (Agro 1/2026)
+Fertiliser programme (previous year) 2026:
+  - Jun: Mix B 2,250 g/palm (Agro 1/2025)
+  - Sep: Mix B 2,250 g/palm (Agro 1/2025)
+  - Jan: RP 1,500 g/palm (Agro 1/2025)
+  - Feb: Mix B 2,000 g/palm (Agro 1/2025)
+  - Apr: Mix B 2,000 g/palm (Agro 1/2025)
+  - Note: 29.97 ha, 4,334 palms, 145 SPH. Compost 10.0 t/ha (Oct). Appendix carries old note "EFB Compost is scheduled to be applied in ..'24" (Agro 1/2025)
 Pests & diseases:
   - Ganoderma palms (May 2026 visit): Ganoderma-infected palms photographed: mild to moderately severe, poor vigour, small canopies, frond snapping, multiple unopened spears (Agro 1/2026)
   - Rat damage census Feb 2026: 61% damage (highest in the census); above the 10% threshold. Baiting started Apr 2026 (Agro 1/2026)
@@ -844,9 +1092,11 @@ Field:
 
 BLOCK P07A (45.46 ha, planted 2007, Mature)
 Manuring progress:
-  - Compost FY2025/26 (May 2025–Apr 2026): 263.56 t on 26.54 ha (section 1 area), 10 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
-  - Manuring delayed by floods FY2025/26 (May 2025–Apr 2026): Fertiliser application delayed by flooding Nov 2025–Feb 2026; estate to complete the FY2025/26 programme by end Jun 2026 (PA: completed by the Jun 2026 visit, estate-wide) (Agro 1/2026)
-Fertiliser programme (this year) FY2026/27:
+  - Compost FY2025/26: 263.56 t on 26.54 ha (section 1 area), 10 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
+  - Manuring delayed by floods FY2025/26: Fertiliser application delayed by flooding Nov 2025–Feb 2026; estate to complete the FY2025/26 programme by end Jun 2026 (PA: completed by the Jun 2026 visit, estate-wide) (Agro 1/2026)
+Spraying & weeding:
+  - Interrow cover (Dec 2026 visit): Satisfactory soft grasses dominate field 2007A (photo) (PA 2/2026)
+Fertiliser programme (this year) 2027:
   - Jun (Sect.1): Mix B 2,000 g/palm (Agro 1/2026)
   - Sep (Sect.1): Mix A 2,000 g/palm (Agro 1/2026)
   - Jan (Sect.1): RP 1,000 g/palm (Agro 1/2026)
@@ -856,6 +1106,15 @@ Fertiliser programme (this year) FY2026/27:
   - Jan (Sect.2): RP 1,000 g/palm (Agro 1/2026)
   - Total: Section 1: 9,000 g/palm per year; section 2: 9,000 g/palm per year (Agro 1/2026)
   - Note: Section 1: 25.33 ha, 3,742 palms, 148 SPH, 33.68 t; compost 10 t/ha in Oct 2026. Section 2 (flood-prone): 20.13 ha, 2,979 palms, 148 SPH, 26.81 t; no compost; Mix B buried in 3–4 pockets, 1,500–2,000 g per pocket (Agro 1/2026)
+Fertiliser programme (previous year) 2026:
+  - Jun (Sect.1): Mix B 2,500 g/palm (Agro 1/2025)
+  - Sep (Sect.1): Mix B 2,000 g/palm (Agro 1/2025)
+  - Jan (Sect.1): RP 1,500 g/palm (Agro 1/2025)
+  - Feb (Sect.1): Mix B 2,500 g/palm (Agro 1/2025)
+  - Apr (Sect.1): Mix B 2,000 g/palm (Agro 1/2025)
+  - Jul (Sect.2): Mix B 8,000 g/palm, sub-soil (Agro 1/2025)
+  - Jan (Sect.2): RP 1,500 g/palm (Agro 1/2025)
+  - Note: 45.46 ha, 6,721 palms, 148 SPH. Compost 10.0 t/ha (Oct). Sect.2 (flood-prone): no compost; Mix B buried in 3–4 pockets, 1.50–2.00 kg per pocket. Section areas not printed; both sections listed against the whole block. Appendix carries old note "EFB Compost is scheduled to be applied in ..'24" (Agro 1/2025)
 Pests & diseases:
   - Rat damage census Mar 2026: 19% damage (section 1, 26.54 ha); above the 10% threshold. Baiting started Apr 2026 (Agro 1/2026)
 Yield:
@@ -865,9 +1124,9 @@ Nutrients:
 
 BLOCK P07B (45.12 ha, planted 2007, Mature)
 Manuring progress:
-  - Compost FY2025/26 (May 2025–Apr 2026): 333.14 t on 30.29 ha (section 1 area), 11 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
-  - Manuring delayed by floods FY2025/26 (May 2025–Apr 2026): Fertiliser application delayed by flooding Nov 2025–Feb 2026; estate to complete the FY2025/26 programme by end Jun 2026 (PA: completed by the Jun 2026 visit, estate-wide) (Agro 1/2026)
-Fertiliser programme (this year) FY2026/27:
+  - Compost FY2025/26: 333.14 t on 30.29 ha (section 1 area), 11 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
+  - Manuring delayed by floods FY2025/26: Fertiliser application delayed by flooding Nov 2025–Feb 2026; estate to complete the FY2025/26 programme by end Jun 2026 (PA: completed by the Jun 2026 visit, estate-wide) (Agro 1/2026)
+Fertiliser programme (this year) 2027:
   - Jun (Sect.1): Mix B 2,000 g/palm (Agro 1/2026)
   - Sep (Sect.1): Mix A 2,000 g/palm (Agro 1/2026)
   - Jan (Sect.1): RP 1,000 g/palm (Agro 1/2026)
@@ -877,6 +1136,15 @@ Fertiliser programme (this year) FY2026/27:
   - Jan (Sect.2): RP 1,000 g/palm (Agro 1/2026)
   - Total: Section 1: 9,000 g/palm per year; section 2: 9,000 g/palm per year (Agro 1/2026)
   - Note: Section 1: 29.34 ha, 4,239 palms, 145 SPH, 38.15 t; compost 10 t/ha in Oct 2026. Section 2 (flood-prone): 15.78 ha, 2,288 palms, 145 SPH, 20.59 t; no compost; Mix B buried in 3–4 pockets, 1,500–2,000 g per pocket (Agro 1/2026)
+Fertiliser programme (previous year) 2026:
+  - Jun (Sect.1): Mix B 2,000 g/palm (Agro 1/2025)
+  - Sep (Sect.1): Mix B 2,000 g/palm (Agro 1/2025)
+  - Jan (Sect.1): RP 1,500 g/palm (Agro 1/2025)
+  - Feb (Sect.1): Mix B 2,000 g/palm (Agro 1/2025)
+  - Apr (Sect.1): Mix B 2,000 g/palm (Agro 1/2025)
+  - Jul (Sect.2): Mix B 8,000 g/palm, sub-soil (Agro 1/2025)
+  - Jan (Sect.2): RP 1,500 g/palm (Agro 1/2025)
+  - Note: 45.12 ha, 6,527 palms, 145 SPH. Compost 10.0 t/ha (Oct). Sect.2 (flood-prone): no compost; Mix B buried in 3–4 pockets, 1.50–2.00 kg per pocket. Section areas not printed; both sections listed against the whole block. Appendix carries old note "EFB Compost is scheduled to be applied in ..'24" (Agro 1/2025)
 Pests & diseases:
   - Rat damage census Mar 2026: 26% damage (section 1, 30.29 ha); above the 10% threshold. Baiting started Apr 2026 (Agro 1/2026)
 Yield:
@@ -886,9 +1154,9 @@ Nutrients:
 
 BLOCK P07C (36.67 ha, planted 2007, Mature)
 Manuring progress:
-  - Compost FY2025/26 (May 2025–Apr 2026): 161.40 t on 16.33 ha (section 1 area), 10 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
-  - Manuring delayed by floods FY2025/26 (May 2025–Apr 2026): Fertiliser application delayed by flooding Nov 2025–Feb 2026; estate to complete the FY2025/26 programme by end Jun 2026 (PA: completed by the Jun 2026 visit, estate-wide) (Agro 1/2026)
-Fertiliser programme (this year) FY2026/27:
+  - Compost FY2025/26: 161.40 t on 16.33 ha (section 1 area), 10 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
+  - Manuring delayed by floods FY2025/26: Fertiliser application delayed by flooding Nov 2025–Feb 2026; estate to complete the FY2025/26 programme by end Jun 2026 (PA: completed by the Jun 2026 visit, estate-wide) (Agro 1/2026)
+Fertiliser programme (this year) 2027:
   - Jun (Sect.1): Mix B 2,200 g/palm (Agro 1/2026)
   - Jul (Sect.1): Kieserite 0 g/palm (listed at 0.00) (Agro 1/2026)
   - Sep (Sect.1): Mix A 2,000 g/palm (Agro 1/2026)
@@ -897,20 +1165,32 @@ Fertiliser programme (this year) FY2026/27:
   - Jul (Sect.2): Mix B 8,000 g/palm, sub-soil (Agro 1/2026)
   - Total: Section 1: 8,400 g/palm per year; section 2: 8,000 g/palm per year (Agro 1/2026)
   - Note: Section 1: 19.23 ha, 2,597 palms, 135 SPH, 21.81 t; compost 10 t/ha in Oct 2026. Section 2 (flood-prone): 22.71 ha, 3,066 palms, 135 SPH, 24.53 t; no compost; Mix B buried in 3–4 pockets, 1,500–2,000 g per pocket (Agro 1/2026)
+Fertiliser programme (previous year) 2026:
+  - Jun (Sect.1): Mix B 2,000 g/palm (Agro 1/2025)
+  - Jul (Sect.1): Kieserite 1,000 g/palm (Agro 1/2025)
+  - Sep (Sect.1): Mix B 2,000 g/palm (Agro 1/2025)
+  - Jan (Sect.1): RP 1,500 g/palm (Agro 1/2025)
+  - Feb (Sect.1): Mix B 2,000 g/palm (Agro 1/2025)
+  - Apr (Sect.1): Mix B 2,000 g/palm (Agro 1/2025)
+  - Jul (Sect.2): Mix B 8,000 g/palm, sub-soil (Agro 1/2025)
+  - Jan (Sect.2): RP 1,500 g/palm (Agro 1/2025)
+  - Note: 36.67 ha, 5,663 palms, 154 SPH. Compost 10.0 t/ha (Oct). Sect.2 (flood-prone): no compost; Mix B buried in 3–4 pockets, 1.50–2.00 kg per pocket. Section areas not printed; both sections listed against the whole block. Appendix carries old note "EFB Compost is scheduled to be applied in ..'24" (Agro 1/2025)
 Pests & diseases:
   - Rat damage census Mar 2026: 38% damage (section 1, 16.33 ha); above the 10% threshold. Baiting started Apr 2026 (Agro 1/2026)
 Yield:
   - FFB yield May–Nov 2025: 11.97 t/ha vs 14.23 t/ha in May–Nov 2024 (-16%); no sub-block yields in the May 2026 report (Agro 2/2025 visit)
+Pruning:
+  - Pruning (Dec 2026 visit): Satisfactory palm pruning appearance in field 2007C (photo) (PA 2/2026)
 Nutrients:
   - Leaf analysis Jun 2025: N 2.54%, P 0.164%, K 0.92%, Mg 0.32%, Ca 0.53%, B 19.63 ppm (samples received 21 Jun 2025, results 12 Jul 2025) (Agro 1/2026)
 
 BLOCK P07D (45.63 ha, planted 2007, Mature)
 Manuring progress:
-  - Compost FY2025/26 (May 2025–Apr 2026): 349.94 t on 38.70 ha (section 1 area), 9 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
-  - Manuring delayed by floods FY2025/26 (May 2025–Apr 2026): Fertiliser application delayed by flooding Nov 2025–Feb 2026; estate to complete the FY2025/26 programme by end Jun 2026 (PA: completed by the Jun 2026 visit, estate-wide) (Agro 1/2026)
+  - Compost FY2025/26: 349.94 t on 38.70 ha (section 1 area), 9 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
+  - Manuring delayed by floods FY2025/26: Fertiliser application delayed by flooding Nov 2025–Feb 2026; estate to complete the FY2025/26 programme by end Jun 2026 (PA: completed by the Jun 2026 visit, estate-wide) (Agro 1/2026)
 Spraying & weeding:
   - Ground cover (May 2026 visit): Interrow predominantly soft fern Nephrolepis (photo): beneficial cover; avoid over-spraying, control only where it encroaches circles or harvesting (Agro 1/2026)
-Fertiliser programme (this year) FY2026/27:
+Fertiliser programme (this year) 2027:
   - Jun (Sect.1): Mix B 2,000 g/palm (Agro 1/2026)
   - Sep (Sect.1): Mix A 2,000 g/palm (Agro 1/2026)
   - Jan (Sect.1): RP 1,500 g/palm (Agro 1/2026)
@@ -920,6 +1200,15 @@ Fertiliser programme (this year) FY2026/27:
   - Jan (Sect.2): RP 1,500 g/palm (Agro 1/2026)
   - Total: Section 1: 9,500 g/palm per year; section 2: 9,500 g/palm per year (Agro 1/2026)
   - Note: Section 1: 32.98 ha, 4,897 palms, 148 SPH, 46.52 t; compost 10 t/ha in Oct 2026. Section 2 (flood-prone): 7.38 ha, 1,092 palms, 148 SPH, 10.37 t; no compost; Mix B buried in 3–4 pockets, 1,500–2,000 g per pocket (Agro 1/2026)
+Fertiliser programme (previous year) 2026:
+  - Jun (Sect.1): Mix B 2,000 g/palm (Agro 1/2025)
+  - Sep (Sect.1): Mix B 2,000 g/palm (Agro 1/2025)
+  - Jan (Sect.1): RP 1,500 g/palm (Agro 1/2025)
+  - Feb (Sect.1): Mix B 2,000 g/palm (Agro 1/2025)
+  - Apr (Sect.1): Mix B 2,000 g/palm (Agro 1/2025)
+  - Jul (Sect.2): Mix B 8,000 g/palm, sub-soil (Agro 1/2025)
+  - Jan (Sect.2): RP 1,500 g/palm (Agro 1/2025)
+  - Note: 45.63 ha, 5,989 palms, 131 SPH. Compost 10.0 t/ha (Oct). Sect.2 (flood-prone): no compost; Mix B buried in 3–4 pockets, 1.50–2.00 kg per pocket. Section areas not printed; both sections listed against the whole block. Appendix carries old note "EFB Compost is scheduled to be applied in ..'24" (Agro 1/2025)
 Pests & diseases:
   - Rat damage census Mar 2026: 32% damage (section 1, 38.7 ha); above the 10% threshold. Baiting started Apr 2026 (Agro 1/2026)
 Yield:
@@ -931,12 +1220,12 @@ Nutrients:
 
 BLOCK P07E (36.35 ha, planted 2007, Mature)
 Manuring progress:
-  - Compost FY2025/26 (May 2025–Apr 2026): 300.24 t on 29.78 ha (section 1 area), 10 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
-  - Manuring delayed by floods FY2025/26 (May 2025–Apr 2026): Fertiliser application delayed by flooding Nov 2025–Feb 2026; estate to complete the FY2025/26 programme by end Jun 2026 (PA: completed by the Jun 2026 visit, estate-wide) (Agro 1/2026)
+  - Compost FY2025/26: 300.24 t on 29.78 ha (section 1 area), 10 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
+  - Manuring delayed by floods FY2025/26: Fertiliser application delayed by flooding Nov 2025–Feb 2026; estate to complete the FY2025/26 programme by end Jun 2026 (PA: completed by the Jun 2026 visit, estate-wide) (Agro 1/2026)
 Spraying & weeding:
   - Vacant points (May 2026 visit): Vacant points overgrown with weeds (photos); potential hotspots for undesirable weed spread (Agro 1/2026)
   - Ground cover (May 2026 visit): Interrow predominantly soft fern Nephrolepis (photo): beneficial cover; avoid over-spraying, control only where it encroaches circles or harvesting (Agro 1/2026)
-Fertiliser programme (this year) FY2026/27:
+Fertiliser programme (this year) 2027:
   - Jun (Sect.1): Mix B 2,200 g/palm (Agro 1/2026)
   - Sep (Sect.1): Mix A 2,200 g/palm (Agro 1/2026)
   - Feb (Sect.1): Mix B 2,200 g/palm (Agro 1/2026)
@@ -944,6 +1233,15 @@ Fertiliser programme (this year) FY2026/27:
   - Jul (Sect.2): Mix B 8,000 g/palm, sub-soil (Agro 1/2026)
   - Total: Section 1: 8,800 g/palm per year; section 2: 8,000 g/palm per year (Agro 1/2026)
   - Note: Section 1: 29.29 ha, 4,230 palms, 145 SPH, 37.22 t; compost 10 t/ha in Oct 2026. Section 2 (flood-prone): 7.06 ha, 1,024 palms, 145 SPH, 8.19 t; no compost; Mix B buried in 3–4 pockets, 1,500–2,000 g per pocket (Agro 1/2026)
+Fertiliser programme (previous year) 2026:
+  - Jun (Sect.1): Mix B 2,500 g/palm (Agro 1/2025)
+  - Sep (Sect.1): Mix B 2,000 g/palm (Agro 1/2025)
+  - Jan (Sect.1): RP 1,500 g/palm (Agro 1/2025)
+  - Feb (Sect.1): Mix B 2,500 g/palm (Agro 1/2025)
+  - Apr (Sect.1): Mix B 2,000 g/palm (Agro 1/2025)
+  - Jul (Sect.2): Mix B 8,000 g/palm, sub-soil (Agro 1/2025)
+  - Jan (Sect.2): RP 1,500 g/palm (Agro 1/2025)
+  - Note: 36.35 ha, 5,254 palms, 145 SPH. Compost 10.0 t/ha (Oct). Sect.2 (flood-prone): no compost; Mix B buried in 3–4 pockets, 1.50–2.00 kg per pocket. Section areas not printed; both sections listed against the whole block. Appendix carries old note "EFB Compost is scheduled to be applied in ..'24" (Agro 1/2025)
 Pests & diseases:
   - Rat damage census Mar 2026: 35% damage (section 1, 29.72 ha); above the 10% threshold. Baiting started Apr 2026 (Agro 1/2026)
 Yield:
@@ -955,11 +1253,11 @@ Nutrients:
 
 BLOCK P07F (41.86 ha, planted 2007, Mature)
 Manuring progress:
-  - Compost FY2025/26 (May 2025–Apr 2026): 258.32 t on 25.66 ha (section 1 area), 10 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
-  - Manuring delayed by floods FY2025/26 (May 2025–Apr 2026): Fertiliser application delayed by flooding Nov 2025–Feb 2026; estate to complete the FY2025/26 programme by end Jun 2026 (PA: completed by the Jun 2026 visit, estate-wide) (Agro 1/2026)
+  - Compost FY2025/26: 258.32 t on 25.66 ha (section 1 area), 10 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
+  - Manuring delayed by floods FY2025/26: Fertiliser application delayed by flooding Nov 2025–Feb 2026; estate to complete the FY2025/26 programme by end Jun 2026 (PA: completed by the Jun 2026 visit, estate-wide) (Agro 1/2026)
 Spraying & weeding:
   - Ground cover (May 2026 visit): Interrow predominantly soft fern Nephrolepis (photo): beneficial cover; avoid over-spraying, control only where it encroaches circles or harvesting (Agro 1/2026)
-Fertiliser programme (this year) FY2026/27:
+Fertiliser programme (this year) 2027:
   - Jun (Sect.1): Mix B 2,200 g/palm (Agro 1/2026)
   - Sep (Sect.1): Mix A 2,000 g/palm (Agro 1/2026)
   - Feb (Sect.1): Mix B 2,200 g/palm (Agro 1/2026)
@@ -967,6 +1265,15 @@ Fertiliser programme (this year) FY2026/27:
   - Jul (Sect.2): Mix B 8,000 g/palm, sub-soil (Agro 1/2026)
   - Total: Section 1: 8,400 g/palm per year; section 2: 8,000 g/palm per year (Agro 1/2026)
   - Note: Section 1: 24.62 ha, 3,579 palms, 146 SPH, 30.06 t; compost 10 t/ha in Nov 2026. Section 2 (flood-prone): 17.24 ha, 2,517 palms, 146 SPH, 20.14 t; no compost; Mix B buried in 3–4 pockets, 1,500–2,000 g per pocket (Agro 1/2026)
+Fertiliser programme (previous year) 2026:
+  - Jun (Sect.1): Mix B 2,500 g/palm (Agro 1/2025)
+  - Sep (Sect.1): Mix B 2,000 g/palm (Agro 1/2025)
+  - Jan (Sect.1): RP 1,500 g/palm (Agro 1/2025)
+  - Feb (Sect.1): Mix B 2,500 g/palm (Agro 1/2025)
+  - Apr (Sect.1): Mix B 2,000 g/palm (Agro 1/2025)
+  - Jul (Sect.2): Mix B 8,000 g/palm, sub-soil (Agro 1/2025)
+  - Jan (Sect.2): RP 1,500 g/palm (Agro 1/2025)
+  - Note: 41.86 ha, 6,096 palms, 146 SPH. Compost 10.0 t/ha (Nov). Sect.2 (flood-prone): no compost; Mix B buried in 3–4 pockets, 1.50–2.00 kg per pocket. Section areas not printed; both sections listed against the whole block. Appendix carries old note "EFB Compost is scheduled to be applied in ..'24" (Agro 1/2025)
 Pests & diseases:
   - Rat damage census Jan–Mar 2026: Not yet censused by Mar 2026 (Q1 census covered 850.35 of 1,522.07 ha, 55.86%) (Agro 1/2026)
 Yield:
@@ -978,9 +1285,9 @@ Nutrients:
 
 BLOCK P07G (29.98 ha, planted 2007, Mature)
 Manuring progress:
-  - Compost FY2025/26 (May 2025–Apr 2026): No tonnage printed; 8.79 ha (section 1 area) listed as 100% done at 0 t/ha (as of Nov 2025) (Agro 1/2026)
-  - Manuring delayed by floods FY2025/26 (May 2025–Apr 2026): Fertiliser application delayed by flooding Nov 2025–Feb 2026; estate to complete the FY2025/26 programme by end Jun 2026 (PA: completed by the Jun 2026 visit, estate-wide) (Agro 1/2026)
-Fertiliser programme (this year) FY2026/27:
+  - Compost FY2025/26: No tonnage printed; 8.79 ha (section 1 area) listed as 100% done at 0 t/ha (as of Nov 2025) (Agro 1/2026)
+  - Manuring delayed by floods FY2025/26: Fertiliser application delayed by flooding Nov 2025–Feb 2026; estate to complete the FY2025/26 programme by end Jun 2026 (PA: completed by the Jun 2026 visit, estate-wide) (Agro 1/2026)
+Fertiliser programme (this year) 2027:
   - Jun (Sect.1): Mix B 2,000 g/palm (Agro 1/2026)
   - Sep (Sect.1): Mix A 2,000 g/palm (Agro 1/2026)
   - Jan (Sect.1): RP 1,500 g/palm (Agro 1/2026)
@@ -990,6 +1297,16 @@ Fertiliser programme (this year) FY2026/27:
   - Jan (Sect.2): RP 1,000 g/palm (Agro 1/2026)
   - Total: Section 1: 9,500 g/palm per year; section 2: 9,000 g/palm per year (Agro 1/2026)
   - Note: Section 1: 8.45 ha, 1,239 palms, 148 SPH, 11.77 t; compost 10 t/ha in Nov 2026. Section 2 (flood-prone): 22.55 ha, 3,337 palms, 148 SPH, 30.03 t; no compost; Mix B buried in 3–4 pockets, 1,500–2,000 g per pocket (Agro 1/2026)
+Fertiliser programme (previous year) 2026:
+  - Jun (Sect.1): Mix B 2,000 g/palm (Agro 1/2025)
+  - Jul (Sect.1): Kieserite 1,000 g/palm (Agro 1/2025)
+  - Sep (Sect.1): Mix B 2,000 g/palm (Agro 1/2025)
+  - Jan (Sect.1): RP 1,500 g/palm (Agro 1/2025)
+  - Feb (Sect.1): Mix B 2,000 g/palm (Agro 1/2025)
+  - Apr (Sect.1): Mix B 2,000 g/palm (Agro 1/2025)
+  - Jul (Sect.2): Mix B 8,000 g/palm, sub-soil (Agro 1/2025)
+  - Jan (Sect.2): RP 1,500 g/palm (Agro 1/2025)
+  - Note: 29.98 ha, 4,576 palms, 153 SPH. Compost 10.0 t/ha (Nov). Sect.2 (flood-prone): no compost; Mix B buried in 3–4 pockets, 1.50–2.00 kg per pocket. Section areas not printed; both sections listed against the whole block. Appendix carries old note "EFB Compost is scheduled to be applied in ..'24" (Agro 1/2025)
 Pests & diseases:
   - Rat damage census Jan–Mar 2026: Not yet censused by Mar 2026 (Q1 census covered 850.35 of 1,522.07 ha, 55.86%) (Agro 1/2026)
 Yield:
@@ -1003,10 +1320,10 @@ Nutrients:
 
 BLOCK P07H (27.17 ha, planted 2007, Mature)
 Manuring progress:
-  - Compost FY2025/26 (May 2025–Apr 2026): 257.96 t on 24.42 ha (section 1 area), 11 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
+  - Compost FY2025/26: 257.96 t on 24.42 ha (section 1 area), 11 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
 Spraying & weeding:
   - Ground cover (May 2026 visit): Interrow predominantly soft fern Nephrolepis (photo): beneficial cover; avoid over-spraying, control only where it encroaches circles or harvesting (Agro 1/2026)
-Fertiliser programme (this year) FY2026/27:
+Fertiliser programme (this year) 2027:
   - Jun (Sect.1): Mix B 2,000 g/palm (Agro 1/2026)
   - Sep (Sect.1): Mix A 2,000 g/palm (Agro 1/2026)
   - Feb (Sect.1): Mix B 2,000 g/palm (Agro 1/2026)
@@ -1014,6 +1331,15 @@ Fertiliser programme (this year) FY2026/27:
   - Jul (Sect.2): Mix B 8,000 g/palm, sub-soil (Agro 1/2026)
   - Total: Section 1: 8,000 g/palm per year; section 2: 8,000 g/palm per year (Agro 1/2026)
   - Note: Section 1: 14.35 ha, 2,027 palms, 141 SPH, 16.22 t; compost 10 t/ha in Nov 2026. Section 2 (flood-prone): 2.94 ha, 415 palms, 141 SPH, 3.32 t; no compost; Mix B buried in 3–4 pockets, 1,500–2,000 g per pocket (Agro 1/2026)
+Fertiliser programme (previous year) 2026:
+  - Jun (Sect.1): Mix B 2,000 g/palm (Agro 1/2025)
+  - Sep (Sect.1): Mix B 2,000 g/palm (Agro 1/2025)
+  - Jan (Sect.1): RP 1,500 g/palm (Agro 1/2025)
+  - Feb (Sect.1): Mix B 2,000 g/palm (Agro 1/2025)
+  - Apr (Sect.1): Mix B 2,000 g/palm (Agro 1/2025)
+  - Jul (Sect.2): Mix B 6,000 g/palm, sub-soil (Agro 1/2025)
+  - Jan (Sect.2): RP 1,500 g/palm (Agro 1/2025)
+  - Note: 27.17 ha, 2,442 palms, 90 SPH. Compost 10.0 t/ha (Nov). Sect.2 (flood-prone): no compost; Mix B buried in 3–4 pockets, 1.50–2.00 kg per pocket. Section areas not printed; both sections listed against the whole block. Appendix carries old note "EFB Compost is scheduled to be applied in ..'24" (Agro 1/2025)
 Pests & diseases:
   - Rat damage census Jan–Mar 2026: Not yet censused by Mar 2026 (Q1 census covered 850.35 of 1,522.07 ha, 55.86%) (Agro 1/2026)
 Yield:
@@ -1027,11 +1353,11 @@ Nutrients:
 
 BLOCK P07I (30.19 ha, planted 2007, Mature)
 Manuring progress:
-  - Compost FY2025/26 (May 2025–Apr 2026): 250.08 t on 25.15 ha (section 1 area), 10 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
+  - Compost FY2025/26: 250.08 t on 25.15 ha (section 1 area), 10 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
 Spraying & weeding:
   - Ground cover (May 2026 visit): Interrow predominantly soft fern Nephrolepis (photo): beneficial cover; avoid over-spraying, control only where it encroaches circles or harvesting (Agro 1/2026)
   - Undesirable ferns (May 2026 visit): Interrow mixed with Stenochlaena palustris and Dicranopteris linearis (photos); selective spray 150 ml Garlon + 25 g Ally per 10 L via mist blower with one-sided nozzle cover, rotated with 200 ml Plantek, 3 rounds a year (Agro 1/2026)
-Fertiliser programme (this year) FY2026/27:
+Fertiliser programme (this year) 2027:
   - Jun (Sect.1): Mix B 2,000 g/palm (Agro 1/2026)
   - Sep (Sect.1): Mix A 2,000 g/palm (Agro 1/2026)
   - Jan (Sect.1): RP 1,500 g/palm (Agro 1/2026)
@@ -1041,6 +1367,16 @@ Fertiliser programme (this year) FY2026/27:
   - Jan (Sect.2): RP 1,000 g/palm (Agro 1/2026)
   - Total: Section 1: 9,500 g/palm per year; section 2: 9,000 g/palm per year (Agro 1/2026)
   - Note: Section 1: 33.67 ha, 5,014 palms, 149 SPH, 47.63 t; compost 10 t/ha in Nov 2026. Section 2 (flood-prone): 5.37 ha, 800 palms, 149 SPH, 7.20 t; no compost; Mix B buried in 3–4 pockets, 1,500–2,000 g per pocket (Agro 1/2026)
+Fertiliser programme (previous year) 2026:
+  - Jun (Sect.1): Mix B 2,500 g/palm (Agro 1/2025)
+  - Jul (Sect.1): Kieserite 1,000 g/palm (Agro 1/2025)
+  - Sep (Sect.1): Mix B 2,000 g/palm (Agro 1/2025)
+  - Jan (Sect.1): RP 1,500 g/palm (Agro 1/2025)
+  - Feb (Sect.1): Mix B 2,500 g/palm (Agro 1/2025)
+  - Apr (Sect.1): Mix B 2,000 g/palm (Agro 1/2025)
+  - Jul (Sect.2): Mix B 6,000 g/palm, sub-soil (Agro 1/2025)
+  - Jan (Sect.2): RP 1,500 g/palm (Agro 1/2025)
+  - Note: 30.19 ha, 5,814 palms, 193 SPH. Compost 10.0 t/ha (Nov). Sect.2 (flood-prone): no compost; Mix B buried in 3–4 pockets, 1.50–2.00 kg per pocket. Section areas not printed; both sections listed against the whole block. Appendix carries old note "EFB Compost is scheduled to be applied in ..'24" (Agro 1/2025)
 Pests & diseases:
   - Ganoderma palms (May 2026 visit): Ganoderma-infected palms photographed: mild to moderately severe, poor vigour, small canopies, frond snapping, multiple unopened spears (Agro 1/2026)
   - Rat damage census Jan–Mar 2026: Not yet censused by Mar 2026 (Q1 census covered 850.35 of 1,522.07 ha, 55.86%) (Agro 1/2026)
@@ -1057,11 +1393,11 @@ Field:
 
 BLOCK P07J (34.32 ha, planted 2007, Mature)
 Manuring progress:
-  - Compost FY2025/26 (May 2025–Apr 2026): 291.56 t on 32.10 ha (section 1 area), 9 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
+  - Compost FY2025/26: 291.56 t on 32.10 ha (section 1 area), 9 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
   - Sub-soil holes (May 2026 visit): Sub-soil fertiliser holes placed beside the drain (photos); place them diagonally opposite the drain, in the palm feeding zone (Agro 1/2026)
 Spraying & weeding:
   - Ground cover (May 2026 visit): Interrow predominantly soft fern Nephrolepis (photo): beneficial cover; avoid over-spraying, control only where it encroaches circles or harvesting (Agro 1/2026)
-Fertiliser programme (this year) FY2026/27:
+Fertiliser programme (this year) 2027:
   - Jun (Sect.1): Mix B 2,000 g/palm (Agro 1/2026)
   - Sep (Sect.1): Mix A 2,000 g/palm (Agro 1/2026)
   - Jan (Sect.1): RP 1,500 g/palm (Agro 1/2026)
@@ -1071,6 +1407,16 @@ Fertiliser programme (this year) FY2026/27:
   - Jan (Sect.2): RP 1,000 g/palm (Agro 1/2026)
   - Total: Section 1: 9,500 g/palm per year; section 2: 9,000 g/palm per year (Agro 1/2026)
   - Note: Section 1: 31.95 ha, 4,717 palms, 148 SPH, 44.81 t; compost 10 t/ha in Nov 2026. Section 2 (flood-prone): 2.37 ha, 351 palms, 148 SPH, 3.16 t; no compost; Mix B buried in 3–4 pockets, 1,500–2,000 g per pocket (Agro 1/2026)
+Fertiliser programme (previous year) 2026:
+  - Jun (Sect.1): Mix B 2,000 g/palm (Agro 1/2025)
+  - Jul (Sect.1): Kieserite 1,000 g/palm (Agro 1/2025)
+  - Sep (Sect.1): Mix B 2,000 g/palm (Agro 1/2025)
+  - Jan (Sect.1): RP 1,500 g/palm (Agro 1/2025)
+  - Feb (Sect.1): Mix B 2,000 g/palm (Agro 1/2025)
+  - Apr (Sect.1): Mix B 2,000 g/palm (Agro 1/2025)
+  - Jul (Sect.2): Mix B 6,000 g/palm, sub-soil (Agro 1/2025)
+  - Jan (Sect.2): RP 1,500 g/palm (Agro 1/2025)
+  - Note: 34.32 ha, 5,068 palms, 148 SPH. Compost 10.0 t/ha (Nov). Sect.2 (flood-prone): no compost; Mix B buried in 3–4 pockets, 1.50–2.00 kg per pocket. Section areas not printed; both sections listed against the whole block. Appendix carries old note "EFB Compost is scheduled to be applied in ..'24" (Agro 1/2025)
 Pests & diseases:
   - Rat damage census Jan–Mar 2026: Not yet censused by Mar 2026 (Q1 census covered 850.35 of 1,522.07 ha, 55.86%) (Agro 1/2026)
 Yield:
@@ -1084,11 +1430,11 @@ Nutrients:
 
 BLOCK P07K (52.06 ha, planted 2007, Mature)
 Manuring progress:
-  - Compost FY2025/26 (May 2025–Apr 2026): 397.84 t on 44.55 ha (section 1 area), 9 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
-  - Manuring delayed by floods FY2025/26 (May 2025–Apr 2026): Fertiliser application delayed by flooding Nov 2025–Feb 2026; estate to complete the FY2025/26 programme by end Jun 2026 (PA: completed by the Jun 2026 visit, estate-wide) (Agro 1/2026)
+  - Compost FY2025/26: 397.84 t on 44.55 ha (section 1 area), 9 t/ha, 100% of area (as of Nov 2025) (Agro 1/2026)
+  - Manuring delayed by floods FY2025/26: Fertiliser application delayed by flooding Nov 2025–Feb 2026; estate to complete the FY2025/26 programme by end Jun 2026 (PA: completed by the Jun 2026 visit, estate-wide) (Agro 1/2026)
 Spraying & weeding:
   - Ground cover (May 2026 visit): Interrow predominantly soft fern Nephrolepis (photo): beneficial cover; avoid over-spraying, control only where it encroaches circles or harvesting (Agro 1/2026)
-Fertiliser programme (this year) FY2026/27:
+Fertiliser programme (this year) 2027:
   - Jun (Sect.1): Mix B 2,000 g/palm (Agro 1/2026)
   - Sep (Sect.1): Mix A 2,000 g/palm (Agro 1/2026)
   - Feb (Sect.1): Mix B 2,000 g/palm (Agro 1/2026)
@@ -1096,6 +1442,15 @@ Fertiliser programme (this year) FY2026/27:
   - Jul (Sect.2): Mix B 8,000 g/palm, sub-soil (Agro 1/2026)
   - Total: Section 1: 8,000 g/palm per year; section 2: 8,000 g/palm per year (Agro 1/2026)
   - Note: Section 1: 44.07 ha, 6,624 palms, 150 SPH, 52.99 t; compost 10 t/ha in Nov 2026. Section 2 (flood-prone): 8.00 ha, 1,198 palms, 150 SPH, 9.58 t; no compost; Mix B buried in 3–4 pockets, 1,500–2,000 g per pocket (Agro 1/2026)
+Fertiliser programme (previous year) 2026:
+  - Jun (Sect.1): Mix B 2,500 g/palm (Agro 1/2025)
+  - Sep (Sect.1): Mix B 2,000 g/palm (Agro 1/2025)
+  - Jan (Sect.1): RP 1,500 g/palm (Agro 1/2025)
+  - Feb (Sect.1): Mix B 2,500 g/palm (Agro 1/2025)
+  - Apr (Sect.1): Mix B 2,000 g/palm (Agro 1/2025)
+  - Jul (Sect.2): Mix B 8,000 g/palm, sub-soil (Agro 1/2025)
+  - Jan (Sect.2): RP 1,500 g/palm (Agro 1/2025)
+  - Note: 52.06 ha, 7,822 palms, 150 SPH. Compost 10.0 t/ha (Nov). Sect.2 (flood-prone): no compost; Mix B buried in 3–4 pockets, 1.50–2.00 kg per pocket. Section areas not printed; both sections listed against the whole block. Appendix carries old note "EFB Compost is scheduled to be applied in ..'24" (Agro 1/2025)
 Pests & diseases:
   - Rat damage census Jan–Mar 2026: Not yet censused by Mar 2026 (Q1 census covered 850.35 of 1,522.07 ha, 55.86%) (Agro 1/2026)
 Yield:
